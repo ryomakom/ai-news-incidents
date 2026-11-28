@@ -21,6 +21,7 @@
   "notes": "CNET自身の説明記事（cnet.com/tech/cnet-is-testing-an-ai-engine-heres-what-weve-learned-mistakes-and-all/）は取得できず、二次報道とPress Gazetteの一覧で確認。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "記事の生成",
   "source_status": [
@@ -54,6 +55,7 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "記事の生成",
   "source_status": [
@@ -86,6 +88,7 @@
   "audit_note": "2026-11-28 独立した点検を2回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "原稿の手直し",
   "source_status": [
@@ -118,6 +121,7 @@
   "audit_note": "2026-11-28 独立した点検を2回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "外部の書き手がAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "画像・映像の加工",
   "source_status": [
@@ -154,6 +158,7 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "偽物の取り違え",
+  "edited_from": {},
   "border": "",
   "use_tag": "偽物の取り違え",
   "source_status": [
@@ -186,6 +191,7 @@
   "audit_note": "2026-11-28 独立した点検を2回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "日本",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "誤報ではなく、AI製の人物を写真集として売った使い方の問題",
   "use_tag": "画像・映像の加工",
   "source_status": [
@@ -216,6 +222,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "記事の生成",
   "source_status": [
@@ -246,6 +253,7 @@
   "audit_note": "2026-11-28 独立した点検を2回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "日本",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "記事の生成",
   "source_status": [
@@ -276,6 +284,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "記事の生成",
   "source_status": [
@@ -306,6 +315,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "ニュースを配る側のAI",
+  "edited_from": {},
   "border": "",
   "use_tag": "記事の生成",
   "source_status": [
@@ -334,6 +344,7 @@
   "audit_note": "2026-11-28 独立した点検を2回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "ニュースを配る側のAI",
+  "edited_from": {},
   "border": "",
   "use_tag": "原稿の手直し",
   "source_status": [
@@ -366,6 +377,7 @@
   "verify_note": "裏取り(2026-11-28)：Adobe Stockで「AI生成」として売られていた画像「Conflict between Israel and Palestine generative AI」を、小規模なニュースサイト、ブログ、ニュースレターがAI製と示さずに使っていたことを、最初に報じたCrikey（2023年11月1日）本文と、Vice、The Registerで確認した。Futurismの記事は使用例として blueridgechristiannews.com、newsbit.de、ambimed-group.com の3サイトにリンクしている。 残る点：Crikey自身が「これらの媒体が偽物と知っていたかは分からない」と書いており、媒体が本物と思って使ったのかは確かめられない。媒体名もリンク先の3サイト以外は不明で、Nordhessen-Journalの名は確認できなかった。「報道機関の取り違え」というより「表示なしでの使用」の例。アドビはCrikeyにはコメントせず、説明は後の他社報道に出たもの。",
   "region": "海外",
   "group": "偽物の取り違え",
+  "edited_from": {},
   "border": "",
   "use_tag": "偽物の取り違え",
   "source_status": [
@@ -398,6 +410,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "日本",
   "group": "偽物の取り違え",
+  "edited_from": {},
   "border": "本物をAI製と取り違えた逆向きの例",
   "use_tag": "偽物の取り違え",
   "source_status": [
@@ -430,6 +443,7 @@
   "verify_note": "裏取り(2026-11-28)：Futurismが2023年11月27日、筆者「Drew Ortiz」の顔写真がAI生成の顔写真を売るサイトのもので、ネット上に実在の痕跡がないと報じた。翌28日、Arena Groupは「報道は正確でない」とし、委託先AdVonは「人が書き、編集した」と説明したが、筆者の一部が仮名だったことは認め、記事を削除し契約を解除した（CBS）。Sports Illustrated労組は「Futurismの報道にぞっとした」として経営陣に説明を求めた（Fortune）。 残る点：本文をAIで書いたかどうかは決着していない。Futurismの匿名の関係者2人は「記事も大半がAI生成」と述べ、会社とAdVonは否定している。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "架空の書き手",
   "source_status": [
@@ -460,6 +474,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "ニュースを配る側のAI",
+  "edited_from": {},
   "border": "",
   "use_tag": "記事の生成",
   "source_status": [
@@ -493,6 +508,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "画像・映像の加工",
   "source_status": [
@@ -524,6 +540,7 @@
   "notes": "Mashableの元記事は未確認。実際のイランによるイスラエル攻撃は約10日後の4月13日。",
   "region": "海外",
   "group": "ニュースを配る側のAI",
+  "edited_from": {},
   "border": "",
   "use_tag": "見出しの生成",
   "source_status": [
@@ -553,6 +570,7 @@
   "audit_note": "2026-11-28 独立した点検を2回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "ニュースを配る側のAI",
+  "edited_from": {},
   "border": "",
   "use_tag": "要約・取材の補助",
   "source_status": [
@@ -583,6 +601,7 @@
   "audit_note": "2026-11-28 独立した点検を2回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "架空の書き手",
   "source_status": [
@@ -616,6 +635,7 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "ニュースを配る側のAI",
+  "edited_from": {},
   "border": "",
   "use_tag": "要約・取材の補助",
   "source_status": [
@@ -650,6 +670,7 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "ニュースを配る側のAI",
+  "edited_from": {},
   "border": "",
   "use_tag": "要約・取材の補助",
   "source_status": [
@@ -681,6 +702,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "ニュースを配る側のAI",
+  "edited_from": {},
   "border": "",
   "use_tag": "要約・取材の補助",
   "source_status": [
@@ -711,6 +733,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "記事の生成",
   "source_status": [
@@ -743,6 +766,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "翻訳・字幕・音声",
   "source_status": [
@@ -774,6 +798,7 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "ニュースを配る側のAI",
+  "edited_from": {},
   "border": "",
   "use_tag": "要約・取材の補助",
   "source_status": [
@@ -803,6 +828,7 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "日本",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "報道機関ではなく企業が運営する地域PRメディア",
   "use_tag": "画像・映像の加工",
   "source_status": [
@@ -832,6 +858,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "ニュースを配る側のAI",
+  "edited_from": {},
   "border": "",
   "use_tag": "要約・取材の補助",
   "source_status": [
@@ -866,6 +893,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "記事の生成",
   "source_status": [
@@ -899,6 +927,7 @@
   "audit_note": "2026-11-28 独立した点検を2回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "要約・取材の補助",
   "source_status": [
@@ -931,6 +960,7 @@
   "audit_note": "2026-11-28 独立した点検を2回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "日本",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "翻訳・字幕・音声",
   "source_status": [
@@ -963,6 +993,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "要約・取材の補助",
   "source_status": [
@@ -993,6 +1024,7 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "偽物の取り違え",
+  "edited_from": {},
   "border": "",
   "use_tag": "偽物の取り違え",
   "source_status": [
@@ -1026,6 +1058,7 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "要約・取材の補助",
   "source_status": [
@@ -1057,6 +1090,7 @@
   "notes": "台湾の事例（日本ではないため収録）。",
   "region": "海外",
   "group": "偽物の取り違え",
+  "edited_from": {},
   "border": "",
   "use_tag": "偽物の取り違え",
   "source_status": [
@@ -1092,6 +1126,7 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "画像・映像の加工",
   "source_status": [
@@ -1126,6 +1161,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "偽物の取り違え",
+  "edited_from": {},
   "border": "",
   "use_tag": "偽物の取り違え",
   "source_status": [
@@ -1158,6 +1194,7 @@
   "audit_note": "2026-11-28 独立した点検を2回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "外部の書き手がAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "記事の生成",
   "source_status": [
@@ -1188,6 +1225,7 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "偽物の取り違え",
+  "edited_from": {},
   "border": "",
   "use_tag": "偽物の取り違え",
   "source_status": [
@@ -1220,6 +1258,7 @@
   "verify_note": "裏取り(2026-11-28)：仲裁人は2025年11月26日、ポリティコが労働協約のAI導入の歯止めに違反したと判断した。2024年の民主党大会などで使ったAI速報要約は「かなりの事実の誤り」を生み訂正もなかったこと、Pro会員向け報告書作成機能は「誤った、ばかげた」内容を出したことを認めた（Nieman Lab、12月1日）。ロー対ウェイド判決の誤りは労組員が示した例だが、会社も「製品チームが修正済み」と答えていた（Semafor、2025年6月8日）。 残る点：仲裁判断の全文は見ていない。2つの機能の停止は、仲裁判断のあとの話し合いで決まり、労組が2026年5月22日に発表した。実際に止まった日付は不明。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "要約・取材の補助",
   "source_status": [
@@ -1251,6 +1290,7 @@
   "audit_note": "2026-11-28 独立した点検を2回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "ニュースを配る側のAI",
+  "edited_from": {},
   "border": "",
   "use_tag": "真偽の判定",
   "source_status": [
@@ -1279,6 +1319,7 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "ニュースを配る側のAI",
+  "edited_from": {},
   "border": "",
   "use_tag": "要約・取材の補助",
   "source_status": [
@@ -1307,6 +1348,7 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "ニュースを配る側のAI",
+  "edited_from": {},
   "border": "",
   "use_tag": "真偽の判定",
   "source_status": [
@@ -1337,6 +1379,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "架空の書き手",
   "source_status": [
@@ -1370,6 +1413,7 @@
   "verify_note": "裏取り(2026-11-28)：ヤンコウィッツ氏本人が2025年7月23日の寄稿で、エコノミック・タイムズの「Global Desk」名義の記事に載った自分の談話について、同紙と話したことも連絡を取ったこともないと述べ、削除を求めた。ニック・ドーズ氏の論評（Newslaundry／The News Minute、8月8日）は、更新版で談話が消えたが訂正や謝罪の表示はないと報じた。 残る点：AIで書いたかどうかは推測の段階。本人も「可能性がある」とするにとどまり、同紙は何も説明していない。言い分の食い違いではなく、同紙が黙っている状態。Newslaundryと The News Minuteは同じ論評の共同掲載で、独立した2本ではない。BiharprabhaとThe Quintの件は確認していない。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "画像・映像の加工",
   "source_status": [
@@ -1405,6 +1449,7 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "記事の生成",
   "source_status": [
@@ -1436,6 +1481,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "偽物の取り違え",
+  "edited_from": {},
   "border": "",
   "use_tag": "偽物の取り違え",
   "source_status": [
@@ -1467,6 +1513,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "外部の書き手がAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "架空の書き手",
   "source_status": [
@@ -1498,6 +1545,7 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "ニュースを配る側のAI",
+  "edited_from": {},
   "border": "",
   "use_tag": "真偽の判定",
   "source_status": [
@@ -1529,6 +1577,7 @@
   "verify_note": "裏取り(2026-11-28)：業界誌Journalisten（2025年10月28日）によると、NTBは10月15日早朝、テレノールの安全報告書を扱う記事を配信し、まもなく撤回・差し替えた。報告書からの引用とされた5件はどれも原文になく、序文を実在しない保安責任者「ホーコン・ベルグ」のものとしていた（実際は社長の署名）。クリスティーナ・ドルテリンゲル・ニーゴール編集長はAIの誤用と社内ツールを使わなかったことを認め「非常に重大な誤り」とし、テレノールに謝罪した。他の配信を点検したが、ほかの例は見つからなかった。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "記事の生成",
   "source_status": [
@@ -1563,6 +1612,7 @@
   "audit_note": "2026-11-28 独立した点検を2回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "偽物の取り違え",
+  "edited_from": {},
   "border": "",
   "use_tag": "偽物の取り違え",
   "source_status": [
@@ -1597,6 +1647,7 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "外部の書き手がAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "記事の生成",
   "source_status": [
@@ -1628,6 +1679,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "日本",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "画像・映像の加工",
   "source_status": [
@@ -1657,6 +1709,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "偽物の取り違え",
+  "edited_from": {},
   "border": "",
   "use_tag": "偽物の取り違え",
   "source_status": [
@@ -1686,6 +1739,7 @@
   "notes": "内容の誤りではなくAIの痕跡が出た例。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "原稿の手直し",
   "source_status": [
@@ -1721,6 +1775,7 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "記事の生成",
   "source_status": [
@@ -1753,6 +1808,7 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "日本",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "画像・映像の加工",
   "source_status": [
@@ -1783,6 +1839,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "ニュースを配る側のAI",
+  "edited_from": {},
   "border": "",
   "use_tag": "見出しの生成",
   "source_status": [
@@ -1814,6 +1871,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "翻訳・字幕・音声",
   "source_status": [
@@ -1844,6 +1902,7 @@
   "audit_note": "2026-11-28 独立した点検を2回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "ニュースを配る側のAI",
+  "edited_from": {},
   "border": "",
   "use_tag": "要約・取材の補助",
   "source_status": [
@@ -1878,6 +1937,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "偽物の取り違え",
+  "edited_from": {},
   "border": "",
   "use_tag": "偽物の取り違え",
   "source_status": [
@@ -1912,6 +1972,7 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "要約・取材の補助",
   "source_status": [
@@ -1945,6 +2006,7 @@
   "audit_note": "2026-11-28 独立した点検を2回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "偽物の取り違え",
+  "edited_from": {},
   "border": "",
   "use_tag": "偽物の取り違え",
   "source_status": [
@@ -1980,6 +2042,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "ニュースを配る側のAI",
+  "edited_from": {},
   "border": "",
   "use_tag": "真偽の判定",
   "source_status": [
@@ -2012,6 +2075,7 @@
   "audit_note": "2026-11-28 独立した点検を2回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "要約・取材の補助",
   "source_status": [
@@ -2044,6 +2108,7 @@
   "verify_note": "裏取り(2026-11-28)：Crikey自身の説明（2026年3月19日）によると、AI研究者トビー・ウォルシュ氏の指摘を受けて筆者に確かめたところ、ChatGPTの使用を認めたため、3月18日の記事と同じ連載の過去3本、計4本を削除した。筆者は丸ごと書かせたのではなく、点検、校正、小見出しや言い回しの案に使ったと説明した。ソフィー・ブラック編集長は、寄稿前に編集方針を筆者に送るべきだったと認めた。Press Gazetteも同じ内容を報じ、The Saturday Paperの同じ筆者の記事にAI使用の注記がついたと伝えた。 残る点：削除した記事に事実の誤りがあったかは示されていない。方針違反としての削除。",
   "region": "海外",
   "group": "外部の書き手がAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "見出しの生成",
   "source_status": [
@@ -2075,6 +2140,7 @@
   "audit_note": "2026-11-28 独立した点検を2回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "外部の書き手がAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "記事の生成",
   "source_status": [
@@ -2107,6 +2173,7 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "翻訳・字幕・音声",
   "source_status": [
@@ -2138,6 +2205,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "外部の書き手がAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "架空の書き手",
   "source_status": [
@@ -2169,6 +2237,7 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "要約・取材の補助",
   "source_status": [
@@ -2204,6 +2273,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "要約・取材の補助",
   "source_status": [
@@ -2235,6 +2305,7 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "偽物の取り違え",
+  "edited_from": {},
   "border": "",
   "use_tag": "偽物の取り違え",
   "source_status": [
@@ -2266,6 +2337,7 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "日本",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "報道機関ではなくNPOのファクトチェック団体",
   "use_tag": "要約・取材の補助",
   "source_status": [
@@ -2299,6 +2371,7 @@
   "audit_note": "2026-11-28 独立した点検を2回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "記事の生成",
   "source_status": [
@@ -2336,6 +2409,7 @@
   "audit_note": "2026-11-28 独立した点検を2回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "外部の書き手がAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "架空の書き手",
   "source_status": [
@@ -2369,6 +2443,7 @@
   "audit_note": "2026-11-28 独立した点検を2回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "日本",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "誤報ではなく著作権侵害",
   "use_tag": "画像・映像の加工",
   "source_status": [
@@ -2399,6 +2474,7 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
+  "edited_from": {},
   "border": "",
   "use_tag": "原稿の手直し",
   "source_status": [
@@ -2431,6 +2507,7 @@
   "verify_note": "裏取り(2026-11-28)：テレビ朝日の公式サイト「テレ朝POST」で、11月4日（水）午後7〜9時にテレビ朝日系24局で特番を放送し、「ブラジルに生息するスマートな世界最大のニワトリ」を紹介すると予告していたことは確認した。 残る点：放送した画像がAI製だという根拠は愛好家1人のX投稿だけで、報じたのはまとめサイト2つ。大手の報道も局の説明も見つからなかった。まとめサイトが引く同じ愛好家の投稿には「AI画像ではなく本物」とする投稿もあり、主張が一貫していない。報道番組ではなくバラエティー特番でもある。",
   "region": "日本",
   "group": "偽物の取り違え",
+  "edited_from": {},
   "published": false
  }
 ]

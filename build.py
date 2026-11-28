@@ -45,6 +45,19 @@ for r in rows:
     if r['id'] in EXTERNAL:
         r['group'] = '外部の書き手がAIを使った'
 
+# 人の確認で書き換えた記述。確認ページ review.html から human_edits.json に保存される。
+# raw/ の元の記述は残し、ここで上書きする。元の記述は edited_from に持たせる。
+EDITABLE = {'title_ja': '題', 'outlet': '媒体', 'what_happened': '何が起きたか', 'ai_role': 'AIの使われ方',
+            'human_check': '媒体側の確認', 'discovered_by': '見つけた人', 'response': '媒体の対応', 'harm': '被害・影響'}
+EDIT_PATH = os.path.join(BASE, 'human_edits.json')
+edits = json.load(open(EDIT_PATH, encoding='utf-8-sig')) if os.path.exists(EDIT_PATH) else {}
+for r in rows:
+    r['edited_from'] = {}
+    for k, v in edits.get(r['id'], {}).items():
+        if k in EDITABLE and v != r.get(k, ''):
+            r['edited_from'][k] = r.get(k, '')
+            r[k] = v
+
 excluded = [r for r in rows if r.get('excluded')]
 rows = [r for r in rows if not r.get('excluded')]
 
@@ -127,6 +140,8 @@ for r in rows:
             t += f"。{h['直した点・メモ']}"
     else:
         t = f"まだ（確認の優先順位 {h.get('優先順位', '')}番、優先度{h.get('優先度', '')}）"
+    if r['edited_from']:
+        t += '。人が書き換えた項目：' + '、'.join(EDITABLE[k] for k in EDITABLE if k in r['edited_from'])
     r['human_text'] = t
 
 # ---------- HTML ----------
