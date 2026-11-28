@@ -333,8 +333,7 @@ async function save(c, vals, isUndo, ch){
       const row = rows.find((r, i) => i > 0 && r[ix('ID')] === c.id);
       if (!row) throw { status: 'norow' };
       HCOLS.forEach(k => row[ix(k)] = vals[k]);
-      const body = { message: (isUndo ? '確認を取り消し: ' : '確認結果: ') + c.id + (isUndo ? '' : ' ' + vals['結果']), content: b64encode('﻿' + toCSV(rows)), sha, branch: CFG.branch };
-      const r = await fetch(API, { method: 'PUT', headers: Object.assign({ 'Content-Type': 'application/json' }, headers()), body: JSON.stringify(body) });
+      const r = await putFile(CFG.path, '﻿' + toCSV(rows), sha, (isUndo ? '確認を取り消し: ' : '確認結果: ') + c.id + (isUndo ? '' : ' ' + vals['結果']));
       if (r.status === 409 || r.status === 422) { continue; }
       if (!r.ok) throw { status: r.status };
       S.h[c.id] = vals; S.busy = false;
