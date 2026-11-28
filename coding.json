@@ -80,7 +80,7 @@
   "PF-02": {
    "form": "S",
    "breach": "platform",
-   "finder": "読者・視聴者"
+   "finder": "当事者"
   },
   "FK-02": {
    "form": "F",
@@ -90,7 +90,7 @@
   "JP-03": {
    "form": "R",
    "breach": "outside",
-   "finder": "読者・視聴者"
+   "finder": "不明"
   },
   "OS-07": {
    "form": "W",
@@ -176,7 +176,7 @@
   },
   "OS-13": {
    "form": "S",
-   "breach": "auto",
+   "breach": "trust",
    "finder": "他媒体・調査者"
   },
   "JP-05": {
@@ -194,7 +194,8 @@
   "FK-03": {
    "form": "F",
    "breach": "outside",
-   "finder": "他媒体・調査者"
+   "finder": "他媒体・調査者",
+   "policy_broken": true
   },
   "OS-14": {
    "form": "S",
@@ -290,12 +291,13 @@
    "sub": "E",
    "breach": "rogue",
    "finder": "当事者",
-   "policy_broken": true
+   "policy_broken": true,
+   "assist_quote": true
   },
   "FK-08": {
    "form": "F",
    "breach": "outside",
-   "finder": "読者・視聴者"
+   "finder": "不明"
   },
   "OS-24": {
    "form": "Q",
@@ -305,7 +307,8 @@
   "JP-06": {
    "form": "P",
    "breach": "outside",
-   "finder": "他媒体・調査者"
+   "finder": "他媒体・調査者",
+   "policy_broken": true
   },
   "FK-09": {
    "form": "F",
@@ -339,7 +342,8 @@
    "form": "Q",
    "sub": "S",
    "breach": "auto",
-   "finder": "社内"
+   "finder": "社内",
+   "assist_quote": true
   },
   "PF-16": {
    "form": "S",
@@ -356,12 +360,13 @@
    "form": "Q",
    "breach": "trust",
    "finder": "当事者",
-   "person": true
+   "person": true,
+   "assist_quote": true
   },
   "FK-11": {
    "form": "F",
    "breach": "outside",
-   "finder": "読者・視聴者",
+   "finder": "不明",
    "person": true
   },
   "PF-17": {
@@ -373,7 +378,8 @@
    "form": "Q",
    "breach": "trust",
    "finder": "他媒体・調査者",
-   "person": true
+   "person": true,
+   "assist_quote": true
   },
   "OS-32": {
    "form": "L",
@@ -399,7 +405,8 @@
   "OS-35": {
    "form": "Q",
    "breach": "trust",
-   "finder": "不明"
+   "finder": "不明",
+   "assist_quote": true
   },
   "OS-36": {
    "form": "Q",
@@ -408,7 +415,8 @@
    "finder": "他媒体・調査者",
    "person": true,
    "system": "continued",
-   "policy_broken": true
+   "policy_broken": true,
+   "assist_quote": true
   },
   "FK-12": {
    "form": "F",
@@ -419,7 +427,8 @@
    "form": "Q",
    "breach": "trust",
    "finder": "読者・視聴者",
-   "policy_broken": true
+   "policy_broken": true,
+   "assist_quote": true
   },
   "OS-37": {
    "form": "W",
@@ -446,6 +455,7 @@
  "outcome_labels": {
   "person": "書き手・担当者が辞めた・外された・職務停止・自宅待機・召還",
   "system": "会社の仕組み・企画を続けた（continued）か止めた（stopped）",
-  "policy_broken": "社内にAIの決まりがあったのに破れたと台帳に書かれている"
+  "policy_broken": "社内にAIの決まりがあったのに破れたと台帳に書かれている",
+  "assist_quote": "AIに要約や抜き出しを任せ、元と照らさずに引用にした（記事ごと書かせた例と区別）"
  }
 }

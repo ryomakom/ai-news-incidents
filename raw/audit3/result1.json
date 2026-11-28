@@ -1,0 +1,206 @@
+[
+ {
+  "id": "OS-12",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "title_ja", "problem": "言い過ぎ", "current": "今年のオランダ小説5選", "evidence": "Press Gazetteは「top five Dutch books of 2024」。The Low Countriesによれば一覧にはオランダのユダヤ人潜伏の歴史書も含まれ、小説だけではない。掲載は2024年12月で、記録の日付（2025-01）から見て「今年の」は2024年を指さない", "source": "https://the-low-countries.com/article/artificial-intelligence", "suggest": "2024年のオランダの本5選"}
+  ],
+  "sources_checked": [
+   {"url": "https://nos.nl/l/2551766", "status": "開けた"},
+   {"url": "https://the-low-countries.com/article/artificial-intelligence", "status": "開けた"},
+   {"url": "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/", "status": "開けた"},
+   {"url": "https://nos.nl/artikel/2551766-ai-gebruiken-voor-artikelen-belangrijk-dat-redacties-transparant-zijn", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-28",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://404media.co/ars-technica-pulls-article-with-ai-fabricated-quotes-about-ai-generated-article", "status": "開けた"},
+   {"url": "https://thewrap.com/media-platforms/journalism/ars-technica-fires-ai-reporter-fabricated-quotes", "status": "開けた"},
+   {"url": "https://futurism.com/artificial-intelligence/ars-technica-fires-reporter-ai-quotes", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-07",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "date", "problem": "出典と違う", "current": "2025-08-15", "evidence": "番組の放送は「Wednesday evening」、ゲーツ氏の謝罪は翌「Thursday evening」。8月15日（金）はCNN記事の掲載日で、放送日は8月13日、謝罪は8月14日", "source": "https://kesq.com/money/cnn-business-consumer/2025/08/15/a-trump-favored-maga-network-praised-an-increase-in-women-soldiers-its-images-were-fake/", "suggest": "2025-08-13"}
+  ],
+  "sources_checked": [
+   {"url": "https://kesq.com/money/cnn-business-consumer/2025/08/15/a-trump-favored-maga-network-praised-an-increase-in-women-soldiers-its-images-were-fake/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-38",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://policyoptions.irpp.org/2026/09/daniel-robson-article-withdrawn/", "status": "開けた"},
+   {"url": "https://cp24.com/news/canada/2026/10/03/byline-or-bot-ai-generated-journalists-start-to-appear-in-canada", "status": "開けた"},
+   {"url": "https://turkiyetoday.com/world/exclusivefake-ai-columnist-dupes-canadian-press-to-target-moroccan-dissidents-and-a-t-3229120", "status": "開けた"},
+   {"url": "https://incidentdatabase.ai/cite/1725", "status": "開けた"},
+   {"url": "https://thehub.ca/2026/09/30/a-statement-on-articles-by-daniel-robson/", "status": "開けた"},
+   {"url": "https://globalnews.ca/news/12086525/ai-journalists-canada/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "JP-02",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.j-cast.com/2023/09/19469129.html?p=all", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-21",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://isthmus.com/opinion/from-the-editor/this-column-was-not-written-by-ai/", "status": "開けた"},
+   {"url": "https://ethics.sjmc.wisc.edu/2026/01/05/as-ai-changes-the-media-landscape-how-can-local-news-keep-pace/", "status": "開けた"},
+   {"url": "https://isthmus.com/api/pv/T4TqRmBzswpow1CkFbg6rN0trqCC8gEAkGQ40uXldN7cG9xE1OZOm4fRwozogupg/++/news/news/wisconsin-state-journal-re-reports-brayton-lot-story/", "status": "開けた"},
+   {"url": "https://www.dailycardinal.com/article/2025/11/uw-research-examines-ais-role-in-journalism", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-19",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "date", "problem": "出典に無い", "current": "2025-06-26", "evidence": "3出典（NOS、Brussels Times、La Libre）はいずれも2025年6月28日付。6月26日という日付はどの出典にも無い", "source": "https://www.lalibre.be/culture/medias-tele/2025/06/28/plus-de-la-moitie-des-articles-publies-au-cours-des-3-derniers-mois-sur-le-site-flamand-du-magazine-elle-auraient-ete-generes-par-lia-25DVMCUISRH3VLXTPKLMPI2HPY/", "suggest": "2025-06-28"}
+  ],
+  "sources_checked": [
+   {"url": "https://nos.nl/l/2572829", "status": "開けた"},
+   {"url": "https://www.brusselstimes.com/belgium/1650005/felmish-broadcasters-discovers-massive-ai-use-in-popular-magazines/", "status": "開けた"},
+   {"url": "https://www.lalibre.be/culture/medias-tele/2025/06/28/plus-de-la-moitie-des-articles-publies-au-cours-des-3-derniers-mois-sur-le-site-flamand-du-magazine-elle-auraient-ete-generes-par-lia-25DVMCUISRH3VLXTPKLMPI2HPY/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-02",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.theregister.com/2023/11/08/adobe_ai_israel_hamas_war_pics/", "status": "開けた"},
+   {"url": "https://www.crikey.com.au/2023/11/01/israel-gaza-adobe-artificial-intelligence-images-fake-news/", "status": "開けた"},
+   {"url": "https://www.vice.com/en/article/adobe-is-selling-fake-ai-generated-images-of-violence-in-gaza-and-israel/", "status": "開けた"},
+   {"url": "https://futurism.com/adobe-caught-selling-ai-generated-images-israel-palestine-violence", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "JP-07",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.itmedia.co.jp/news/articles/2511/27/news105.html", "status": "開けた"},
+   {"url": "https://www.dailyshincho.jp/article/2025/11140600/?all=1", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-14",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.engadget.com/ai/grok-claimed-the-charlie-kirk-assassination-video-was-a-meme-edit-175640641.html", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-16",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://chicago.suntimes.com/press-room/2025/05/20/chicago-sun-times-response-to-may-18-special-section", "status": "開けた"},
+   {"url": "https://www.npr.org/2025/05/20/nx-s1-5405022/fake-summer-reading-list-ai", "status": "開けた"},
+   {"url": "https://www.nbcnews.com/tech/tech-news/chicago-sun-admits-summer-book-guide-included-fake-ai-generated-titles-rcna208325", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-16",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.engadget.com/ai/grok-is-spreading-inaccurate-info-again-this-time-about-the-bondi-beach-shooting-203946515.html", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-26",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.elcolombiano.com/tecnologia/la-ia-inventa-frases-y-datos-casos-de-alucionaciones-en-la-inteligencia-artificial-LB31120865", "status": "開けた"},
+   {"url": "https://www.merca20.com/?p=12535861", "status": "開けた"},
+   {"url": "https://www.lasillavacia.com/?p=386964", "status": "開けた"},
+   {"url": "https://www.elheraldo.co/columnas-de-opinion/2025/11/28/el-desafio-es-humano/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-30",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.cjr.org/tow_center/did-i-really-say-that-dutch-journalist-ai-fabricate-quotes-vandermeersch-mediahuis.php", "status": "開けた"},
+   {"url": "https://www.thejournal.ie/mediahaus-suspends-senior-journalist-for-using-fabricated-quotes-produced-by-ai-6990092-Mar2026/", "status": "開けた"},
+   {"url": "https://www.euronews.com/2026/03/23/senior-european-journalist-suspended-for-publishing-ai-generated-quotes", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-10",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "harm", "problem": "誤記", "current": "報道機関の名で偽の速報が届き、信用を傷つけた。、信用を傷つけた。", "evidence": "「、信用を傷つけた。」が重複している（出典照合ではなく文面の誤り）", "source": "", "suggest": "報道機関の名で偽の速報が届き、信用を傷つけた。"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.theregister.com/2024/12/20/apple_ai_headline_summaries/", "status": "開けた"},
+   {"url": "https://www.rnz.co.nz/news/top/539230/apple-pulls-ai-generated-news-notifications-after-generating-fake-headlines", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-36",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "title_ja", "problem": "出典に無い", "current": "デンマーク最古の日刊紙", "evidence": "4出典のどれにも、Berlingskeがデンマーク最古の日刊紙だという記述は無い", "source": "https://journalisten.dk/berlingske-hjemsender-journalist-for-forkerte-og-opdigtede-ai-citater/", "suggest": "デンマークの有力紙ベアリンスケ"},
+   {"field": "response", "problem": "出典と違う", "current": "「信頼を損なう」と述べた", "evidence": "イェンセン氏の発言は「Det ville være et selvbedrag ikke at erkende, at en sag som denne svækker Berlingskes omdømme og troværdighed」（このような件が同紙の評判と信頼性を弱めると認めないのは自己欺瞞だ）", "source": "https://videnskab.dk/kultur-samfund/berlingske-citerede-fiktive-eksperter-og-brugte-ai-i-artikel-om-sproejteforbud/", "suggest": "「この件が同紙の評判と信頼性を弱めることを認めないのは自己欺瞞だ」と述べた"}
+  ],
+  "sources_checked": [
+   {"url": "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/", "status": "開けた"},
+   {"url": "https://vibegraveyard.ai/story/berlingske-ai-fabricated-quotes-fake-professor/", "status": "開けた"},
+   {"url": "https://journalisten.dk/berlingske-hjemsender-journalist-for-forkerte-og-opdigtede-ai-citater/", "status": "開けた"},
+   {"url": "https://videnskab.dk/kultur-samfund/berlingske-citerede-fiktive-eksperter-og-brugte-ai-i-artikel-om-sproejteforbud/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-22",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "what_happened", "problem": "出典と違う", "current": "記事中の人物や「グレーブモント」という町も確認できなかった", "evidence": "「Gravemont」は掲載記事ではなく、Dispatch誌の編集者ジェイコブ・フレディ氏に届いた企画提案に出てきたコロラド州の架空の町。掲載記事の取材相手はPress Gazetteが実在を確認できなかった", "source": "https://pressgazette.co.uk/publishers/digital-journalism/wired-and-business-insider-remove-ai-written-freelance-articles/", "suggest": "記事中の取材相手は実在を確認できず、Dispatch誌への企画提案に出てきた「グレーブモント」という町も実在しなかった"}
+  ],
+  "sources_checked": [
+   {"url": "https://pressgazette.co.uk/publishers/digital-journalism/wired-and-business-insider-remove-ai-written-freelance-articles/", "status": "開けた"},
+   {"url": "https://www.thewrap.com/wired-business-insider-take-down-fake-articles-ai-freelance-writer-margaux-blanchard/", "status": "開けた"},
+   {"url": "https://talkingbiznews.com/media-news/business-insider-eic-weve-removed-some-first-person-essays/", "status": "開けた"},
+   {"url": "https://www.niemanlab.org/reading/business-insider-yanked-40-essays-with-suspect-bylines-are-they-related/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-06",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "human_check", "problem": "出典と違う", "current": "出典は公開前に人が確認したかどうかに触れていない。", "evidence": "Futurismは「Gannettは公開前に人が確認したかを答えなかった」と書き、誤りや事後修正から人の確認は「unlikely」だったとみている", "source": "https://futurism.com/usa-today-updates-ai-generated-sports", "suggest": "Gannettは公開前に人が確認したかを明らかにしなかった（Futurismは確認は行われていなかったとみる）。"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.axios.com/local/columbus/2023/08/28/dispatch-gannett-ai-newsroom-tool", "status": "開けず"},
+   {"url": "https://www.ksl.com/article/50720151/gannett-to-pause-ai-experiment-after-botched-high-school-sports-articles", "status": "開けた"},
+   {"url": "https://futurism.com/usa-today-updates-ai-generated-sports", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-23",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://incidentdatabase.ai/cite/1265/", "status": "開けた"},
+   {"url": "https://vibegraveyard.ai/story/ntb-telenor-ai-fabricated-quotes/", "status": "開けた"},
+   {"url": "https://www.journalisten.no/ntb-trakk-sak-med-falske-sitater-og-falsk-kilde-en-veldig-alvorlig-feil/655558", "status": "開けた"}
+  ]
+ }
+]

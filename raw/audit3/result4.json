@@ -1,0 +1,199 @@
+[
+ {
+  "id": "FK-11",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.zdfheute.de/politik/ausland/falsche-bilder-zdf-heute-journal-ice-usa-100.html", "status": "開けた"},
+   {"url": "https://heise.de/-11179873", "status": "開けた"},
+   {"url": "https://heise.de/-11184937", "status": "開けた"},
+   {"url": "https://orf.at/stories/3420794/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-37",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://futurism.com/artificial-intelligence/journalist-accuses-local-newspaper-ai-article", "status": "開けた"},
+   {"url": "https://www.poynter.org/commentary/2026/cleveland-plain-dealer-ai-use-fact-checkers-italy/", "status": "中身が合わない"},
+   {"url": "https://cjr.org/news/cleveland-newsroom-ai-rewrite-desk-chris-quinn-plain-dealer.php", "status": "中身が合わない"}
+  ]
+ },
+ {
+  "id": "FK-12",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "human_check", "problem": "言い過ぎ", "current": "警察の公式アカウントの投稿だったため、各紙は確認なく信用した。", "evidence": "Press Gazetteは各紙が確認しなかったとは書いていない。サンは警察提供の写真を「善意で」（in good faith）本物として報じた、と更新記事で説明", "source": "https://pressgazette.co.uk/news/thai-police-in-drag/", "suggest": "警察の公式アカウントの投稿で、サンは「警察提供の写真を善意で」本物として報じたと説明した。"}
+  ],
+  "sources_checked": [
+   {"url": "https://pressgazette.co.uk/news/thai-police-in-drag/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-05",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "response", "problem": "誤記", "current": "一部を訂正。一部を訂正したが、残る誤りについて会社は質問に答えなかった。", "evidence": "文の重複。Futurism：最も重大な誤りの一部は訂正されたが誤りが残り、G/O Mediaは残る誤りについての質問に答えなかった", "source": "https://futurism.com/gizmodo-ai-star-wars-article-google", "suggest": "一部を訂正したが、残る誤りについて会社は質問に答えなかった。"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.thewrap.com/ai-gizmodo-io9-star-wars-article-retraction", "status": "開けた"},
+   {"url": "https://futurism.com/gizmodo-ai-star-wars-article-google", "status": "開けた"},
+   {"url": "https://www.mediaite.com/media/tech/fcking-dogsht-g-o-media-editor-tears-into-management-over-embarrassing-ai-generated-article-riddled-with-basic-errors/", "status": "開けず"}
+  ]
+ },
+ {
+  "id": "FK-09",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "discovered_by", "problem": "誤記", "current": "X上の指摘（TheWrapはアンドルー・カジンスキー氏の投稿を紹介）、TheWrapが報道、TheWrapが報道", "evidence": "「TheWrapが報道」が重複。TheWrapは11月1日のカジンスキー氏の投稿を埋め込んでいる", "source": "https://www.thewrap.com/fox-news-falls-for-ai-videos-snap-beneficiaries-complaints-ransack-stores", "suggest": "X上の指摘（TheWrapはアンドルー・カジンスキー氏の投稿を紹介）、TheWrapが報道"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.thewrap.com/fox-news-falls-for-ai-videos-snap-beneficiaries-complaints-ransack-stores", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-09",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.niemanlab.org/2024/06/whats-in-a-byline-for-hoodlines-ai-generated-local-news-everything-and-nothing/", "status": "開けた"},
+   {"url": "https://abc17news.com/money/cnn-business-consumer/2024/05/30/a-national-network-of-local-news-sites-is-publishing-ai-written-articles-under-fake-bylines-experts-are-raising-alarm/", "status": "開けた"},
+   {"url": "https://incidentdatabase.ai/cite/749/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-03",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "harm", "problem": "誤記", "current": "他に地域の福祉団体などが誤記事で迷惑を受けた。他に地域の福祉団体などが誤記事で迷惑を受けた。", "evidence": "同じ文の重複。NBC（ロイター配信）はコロラドのフードバンクFood to Powerなどが誤った記事で迷惑を受けたと記載", "source": "https://www.nbcnews.com/tech/tech-news/top-news-app-us-chinese-origins-writes-fiction-help-ai-rcna155567", "suggest": "他に地域の福祉団体などが誤記事で迷惑を受けた。"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.nbcnews.com/tech/tech-news/top-news-app-us-chinese-origins-writes-fiction-help-ai-rcna155567", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-02",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://futurism.com/microsoft-ai-poll-guardian", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-01",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://futurism.com/the-byte/cnet-ai-errors", "status": "開けた"},
+   {"url": "https://www.engadget.com/cnet-corrected-41-of-its-77-ai-written-articles-201519489.html", "status": "開けた"},
+   {"url": "https://www.theregister.com/2023/01/19/cnet_reviewing_ai_authored_stories/", "status": "開けた"},
+   {"url": "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-15",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "response", "problem": "出典と違う", "current": "約1か月後、別の構想だったAIの偏り判定機能は見送られた。", "evidence": "TheWrap（4月14日）：オーナーが望んだ「偏り判定（bias meter）」は一度も導入されず、編集局長ヘクター・ベセラ氏が4月4日の社内会議で「もう先に進んだ」と述べた。見送りの時期は書かれていない", "source": "https://www.thewrap.com/la-times-bias-meter-ai-kkk-hector-becerra", "suggest": "約1か月後、編集局長は、別の構想だったAIの偏り判定機能について「もう先に進んだ」と述べ、導入しないことを明らかにした。"}
+  ],
+  "sources_checked": [
+   {"url": "https://thewrap.com/la-times-pulls-ai-tool-for-kkk-gaffe", "status": "開けた"},
+   {"url": "https://www.thewrap.com/la-times-bias-meter-ai-kkk-hector-becerra", "status": "開けた"},
+   {"url": "https://incidentdatabase.ai/cite/964/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-15",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "title_ja", "problem": "出典と違う", "current": "1か月後に正式機能に", "evidence": "Engadgetの報道は2025年12月2日、正式機能化の報道（9to5Google）は2026年1月23日で、約7週間後", "source": "https://9to5google.com/2026/01/23/google-discover-ai-headlines-feature/", "suggest": "翌月に正式機能に"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.engadget.com/ai/google-discover-is-testing-ai-generated-headlines-and-they-arent-good-234700720.html", "status": "開けた"},
+   {"url": "https://9to5google.com/2026/01/23/google-discover-ai-headlines-feature/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-17",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "discovered_by", "problem": "出典と違う", "current": "アイルランド公共放送RTÉ（Prime Time）、BBC Verify、ガーディアン", "evidence": "Wikipediaによれば、BBC Verifyが報じたのはGrokが「AI製の動画や写真を本物と誤認した」こと（逆向きの誤り）で、本物の映像を別の場所・古い映像とした本件の誤りではない。グラスゴー・テヘラン・ミナブの誤判定はRTÉ（ミナブは3Catの分析を引用）、墓地写真はガーディアン", "source": "https://en.wikipedia.org/wiki/Misinformation_during_the_2026_Iran_war", "suggest": "アイルランド公共放送RTÉ（Prime Time）、ガーディアン"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.rte.ie/news/primetime/2026/0310/1562599-grok-iran", "status": "開けた"},
+   {"url": "https://en.wikipedia.org/wiki/Misinformation_during_the_2026_Iran_war", "status": "開けた"},
+   {"url": "https://www.theguardian.com/global-development/2026/mar/17/atrocity-ai-slop-verify-facts-iran-minab-graves", "status": "開けず"}
+  ]
+ },
+ {
+  "id": "OS-25",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.campaignasia.com/article/pakistan-english-daily-dawn-accidentally-prints-chatgpt-prompt-in-business-report/505932", "status": "開けず"},
+   {"url": "https://www.tribuneindia.com/news/trending/digital-age-embarrassment-for-pakistan-as-newspaper-prints-chatgpt-note", "status": "開けた"},
+   {"url": "https://www.bandt.com.au/a-false-dawn-newspaper-prints-ai-prompt-in-embarrassing-gaffe/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-13",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://techcrunch.com/2025/01/27/quartz-has-been-quietly-publishing-ai-generated-news-articles", "status": "開けた"},
+   {"url": "https://futurism.com/quartz-ai-generated-article-boeing-astronauts", "status": "開けた"},
+   {"url": "https://futurism.com/quartz-ai-generated-articles-slop-errors", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-07",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://futurism.com/sports-illustrated-ai-generated-writers", "status": "開けた"},
+   {"url": "https://fortune.com/2023/11/28/sports-illustrated-ai-written-articles-reporters-who-dont-exist/", "status": "開けた"},
+   {"url": "https://www.cbsnews.com/news/sports-illustrated-denies-using-ai-fake-writers-to-produce-stories", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-31",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://thewrap.com/media-platforms/journalism/new-york-times-cuts-ties-with-writer-ai", "status": "開けた"},
+   {"url": "https://www.kirkusreviews.com/news-and-features/articles/nyt-drops-book-reviewer-who-admits-to-ai-use", "status": "開けた"},
+   {"url": "https://futurism.com/artificial-intelligence/nyt-cuts-ties-with-writer-ai", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-32",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/", "status": "開けた"},
+   {"url": "https://www.crikey.com.au/2026/03/19/crikey-responds-to-ai-claim-about-article-published-on-march-18/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-11",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://bgr.com/tech/google-ai-overviews-strike-again-following-the-fatal-air-india-crash", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-08",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "what_happened", "problem": "言い過ぎ", "current": "服が露出の多いものに変わり、体形も変えられていた。", "evidence": "CBS：白いワンピースが腹部の見えるトップとスカートに変わった。胸が大きくされた点は本人の訴え（\"enlarged boobs\"）として紹介され、確認された事実とはされていない", "source": "https://www.cbsnews.com/news/georgie-purcell-altered-image-9news-melbourne-apology", "suggest": "服が腹部の見える露出の多いものに変わり、本人は胸も大きくされたと訴えた。"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.cbsnews.com/news/georgie-purcell-altered-image-9news-melbourne-apology", "status": "開けた"},
+   {"url": "https://www.rnz.co.nz/news/world/507960/nine-apologises-for-using-digitally-altered-image-of-animal-justice-party-mp-georgie-purcell", "status": "開けた"},
+   {"url": "https://www.thenewdaily.com.au/news/state/vic/2024/01/31/georgie-purcell-photoshop-image", "status": "開けず"},
+   {"url": "https://www.bandt.com.au/any-changes-would-have-required-human-intervention-adobe-fires-back-at-nine-over-georgie-purcell-photoshopping/", "status": "開けず"}
+  ]
+ }
+]

@@ -1,0 +1,218 @@
+[
+ {
+  "id": "PF-12",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.politifact.com/factchecks/2025/jun/10/social-media/Gavin-Newsom-photos-los-angeles-troops/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-35",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://simonwillison.net/2026/May/10/new-york-times-editors-note/", "status": "開けた"},
+   {"url": "https://pxlnv.com/linklog/times-poilievre-fabricated-quote/", "status": "開けず"},
+   {"url": "https://futurism.com/artificial-intelligence/new-york-times-freelancers-ai-rules", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-17",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/", "status": "開けた"},
+   {"url": "https://www.f-b.no/ki-genererte-bilder-samferdselsminister-jon-ivar-nygard/s/5-59-3609764", "status": "開けた"},
+   {"url": "https://www.tv2.no/nyheter/innenriks/lokalavis-med-ki-glipp/17766106/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-05",
+  "verdict": "要修正",
+  "issues": [
+   {
+    "field": "what_happened",
+    "problem": "言い過ぎ",
+    "current": "AIで作られた偽動画だったが",
+    "evidence": "Bellingcatは2024年の記者会見の映像に別の音声を重ねたものと特定。Alt Newsも映像は2024年12月27日のISPR会見で大半が本物、音声がAI生成とみられるとした",
+    "source": "https://www.altnews.in/news-outlets-first-publish-then-delete-reports-based-on-fake-video-of-paks-ahmed-sharif-confirming-loss-of-jets/",
+    "suggest": "2024年の記者会見の映像にAIで作ったとみられる音声を重ねた偽動画だったが"
+   }
+  ],
+  "sources_checked": [
+   {"url": "https://www.boomlive.in/fact-check/indian-media-misreporting-operation-sindoor-pakistan-pahalgam-kashmir-jammu-army-28517", "status": "開けた"},
+   {"url": "https://www.bellingcat.com/news/rest-of-world/2025/05/09/india-pakistan-conflict-how-a-deepfake-video-made-it-mainstream", "status": "開けた"},
+   {"url": "https://www.altnews.in/news-outlets-first-publish-then-delete-reports-based-on-fake-video-of-paks-ahmed-sharif-confirming-loss-of-jets/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "JP-01",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.j-cast.com/2023/06/07462926.html", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-06",
+  "verdict": "要修正",
+  "issues": [
+   {
+    "field": "response",
+    "problem": "出典に無い",
+    "current": "5州の州務長官が8月5日、マスク氏に公開書簡でGrokの修正を要求。",
+    "evidence": "TechCrunch（8月5日付）は書簡の日付を書いていない。リンク先のワシントン・ポストのURLは2024年8月4日付",
+    "source": "https://techcrunch.com/2024/08/05/secretaries-of-state-urge-x-to-stop-its-grok-chatbot-from-spreading-election-misinformation",
+    "suggest": "5州の州務長官がマスク氏に公開書簡でGrokの修正を要求（TechCrunchが8月5日に報道）。"
+   }
+  ],
+  "sources_checked": [
+   {"url": "https://techcrunch.com/2024/08/05/secretaries-of-state-urge-x-to-stop-its-grok-chatbot-from-spreading-election-misinformation", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-01",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.dawn.com/news/1755234", "status": "開けた"},
+   {"url": "https://www.npr.org/2023/05/22/1177590231/fake-viral-images-of-an-explosion-at-the-pentagon-were-probably-created-by-ai", "status": "開けず"},
+   {"url": "https://www.aljazeera.com/news/2023/5/23/fake-pentagon-explosion-photo-goes-viral-how-to-spot-an-ai-image", "status": "開けた"},
+   {"url": "https://gizmodo.com/pentagon-explosion-twitter-rt-news-elon-musk-1850461869", "status": "開けた"},
+   {"url": "https://www.newslaundry.com/2023/05/23/is-it-real-or-is-it-ai-indian-news-outlets-run-fake-image-of-pentagon-fire-as-breaking-news", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "JP-09",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://serai.jp/news/1281884", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-14",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://talkingbiznews.com/media-news/bloomberg-has-a-rocky-start-with-ai-summaries/", "status": "開けた"},
+   {"url": "https://m.washingtontimes.com/news/2025/mar/29/bloombergs-use-ai-summaries-articles-leads-numerous-corrections/", "status": "開けず"},
+   {"url": "https://www.niemanlab.org/2025/06/lets-get-to-the-point-three-newsrooms-on-generating-ai-summaries-for-news", "status": "開けた"},
+   {"url": "https://news.slashdot.org/story/25/03/30/1946224/bloombergs-ai-generated-news-summaries-had-at-least-36-errors-since-january", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-09",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.engadget.com/ai/wall-street-journal-and-new-york-post-are-suing-perplexity-ai-for-copyright-infringement-050135219.html", "status": "開けた"},
+   {"url": "https://techcrunch.com/2024/10/21/content-kleptocracy-news-corp-outlets-sue-perplexity-over-scraped-stories", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-08",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://futurism.com/artificial-intelligence/newsmax-airs-ai-video-real", "status": "開けた"},
+   {"url": "https://ca.news.yahoo.com/now-ai-fakes-fooling-news-203523513.html", "status": "開けた"},
+   {"url": "https://ryanmcbeth.substack.com/p/how-an-ai-deepfake-fooled-the-pros", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-10",
+  "verdict": "要修正",
+  "issues": [
+   {
+    "field": "response",
+    "problem": "出典と違う",
+    "current": "編集長が「自分の責任」と謝罪し",
+    "evidence": "編集長ベーコン氏はAIの文章と偽の談話を「見抜けなかった（failed to catch）」とし「It was my job（それが私の仕事だった）」と書いて謝罪。「my fault」の語は無い",
+    "source": "https://www.nbcnews.com/news/us-news/wyoming-reporter-caught-using-artificial-intelligence-create-fake-quot-rcna166518",
+    "suggest": "編集長が「見抜くのが自分の仕事だった」と謝罪し"
+   }
+  ],
+  "sources_checked": [
+   {"url": "https://www.nbcnews.com/news/us-news/wyoming-reporter-caught-using-artificial-intelligence-create-fake-quot-rcna166518", "status": "開けた"},
+   {"url": "https://www.wyomingpublicmedia.org/2024-08-16/wyoming-journalist-resigns-after-using-ai-generated-quotes", "status": "開けた"},
+   {"url": "https://fortune.com/2024/08/14/aaron-pelczar-cody-enterprise-reporter-ai-artificial-intelligence-fake-stories-quotes-wyoming/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-04",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://computing.co.uk/news/4194162/musks-pushed-fake-iran-israel-headline-generated-ai-chatbot-grok", "status": "開けた"},
+   {"url": "https://www.euronews.com/2024/04/11/no-iran-has-not-started-attacking-tel-aviv", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "JP-04",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.itmedia.co.jp/aiplus/articles/2411/08/news167.html", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "JP-08",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://factcheckcenter.jp/info/others/incident-report-and-recurrence-prevention-plan", "status": "開けた"},
+   {"url": "https://www.daily.co.jp/society/national/2026/11/27/0021079222.shtml", "status": "開けた"},
+   {"url": "https://news.yahoo.co.jp/articles/902937bb3e1e4dba5c110dab64d5c038faf49385", "status": "開けた"},
+   {"url": "https://news.yahoo.co.jp/articles/65b150faa4dd9b54b357f86c00aef882ba68c3b1", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-08",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://niemanlab.org/2024/09/a-courts-reporter-wrote-about-a-few-trials-then-an-ai-decided-he-was-actually-the-culprit", "status": "開けた"},
+   {"url": "https://heise.de/-9840612", "status": "開けた"},
+   {"url": "https://www.theregister.com/2024/08/26/microsoft_bing_copilot_ai_halluciation/", "status": "開けた"},
+   {"url": "https://www.niemanlab.org/2024/09/a-courts-reporter-wrote-about-a-few-trials-then-an-ai-decided-he-was-actually-the-culprit/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-34",
+  "verdict": "要修正",
+  "issues": [
+   {
+    "field": "human_check",
+    "problem": "言い過ぎ",
+    "current": "筆者の身元確認をしていなかった。",
+    "evidence": "編集注記は掲載前の身元確認の有無を明記していない。「請求書の名前が合わず初めて疑った」「今回の誤りは私の責任」とある",
+    "source": "https://www.mississippifreepress.org/editors-note-we-unknowingly-published-an-ai-column-by-a-fake-author-heres-what-happened/",
+    "suggest": "掲載前に偽の筆者だと気づかなかった。"
+   }
+  ],
+  "sources_checked": [
+   {"url": "https://www.mississippifreepress.org/editors-note-we-unknowingly-published-an-ai-column-by-a-fake-author-heres-what-happened/", "status": "開けた"},
+   {"url": "https://www.plagiarismtoday.com/2026/04/27/mississippi-publication-accidentally-publishes-ai-article/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-03",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://pressgazette.co.uk/publishers/wires_and_agencies/fake-ai-generated-video-newsflare-cat-in-bird-nest/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-20",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.newslaundry.com/2025/08/08/why-this-indian-newsroom-ai-story-scandal-should-terrify-readers", "status": "開けた"},
+   {"url": "https://www.thenewsminute.com/news/why-this-indian-newsroom-ai-story-scandal-should-terrify-readers", "status": "開けた"},
+   {"url": "https://www.thewayfinder.net/p/i-got-trapped-in-the-ai-ouroboros", "status": "開けた"}
+  ]
+ }
+]
