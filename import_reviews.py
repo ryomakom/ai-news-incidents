@@ -30,5 +30,5 @@ for r in rows:
         r.update(new); changed += 1
 unknown = sorted(set(rev) - {r['ID'] for r in rows})
 with open(PATH, 'w', encoding='utf-8-sig', newline='') as f:
-    w = csv.DictWriter(f, fieldnames=cols); w.writeheader(); w.writerows(rows)
+    w = csv.DictWriter(f, fieldnames=cols, lineterminator=chr(10)); w.writeheader(); w.writerows(rows)
 print('records', len(rev), 'changed', changed, 'unknown ids', unknown)
