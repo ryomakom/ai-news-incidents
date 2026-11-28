@@ -1,0 +1,129 @@
+[
+ {
+  "id": "FK-01",
+  "verdict": "確認済",
+  "confirmed": "ロシア国営RTがXに画像を投稿し、数時間後に削除したこと（閲覧3万8千超）、インドのRepublic TVがRTの投稿を根拠に「速報」としてニュース全体を放送したことを、米ギズモード（2023年5月22日）とインドの報道監視サイトNewslaundry（5月23日）で確認した。Newslaundryによると、Republicは動画を消し、Xで「速報を取り下げた」と表明した。News18 MP、Times Now Navbharat、Zee Newsなども報じた。",
+  "remaining": "画像がAI製であることは専門家の見立てで、正式には確定していない。",
+  "fixes": {
+   "response": "当局が爆発を否定。RTは数時間後に投稿を削除し、Republic TVは動画を消してXで「速報を取り下げた」と表明した（ギズモード、Newslaundry）。"
+  },
+  "add_sources": [
+   "https://gizmodo.com/pentagon-explosion-twitter-rt-news-elon-musk-1850461869",
+   "https://www.newslaundry.com/2023/05/23/is-it-real-or-is-it-ai-indian-news-outlets-run-fake-image-of-pentagon-fire-as-breaking-news",
+   "https://www.aljazeera.com/news/2023/5/23/fake-pentagon-explosion-photo-goes-viral-how-to-spot-an-ai-image"
+  ],
+  "dead_sources": []
+ },
+ {
+  "id": "FK-02",
+  "verdict": "一部未確認",
+  "confirmed": "Adobe Stockで「AI生成」として売られていた画像「Conflict between Israel and Palestine generative AI」を、小規模なニュースサイト、ブログ、ニュースレターがAI製と示さずに使っていたことを、最初に報じたCrikey（2023年11月1日）本文と、Vice、The Registerで確認した。Futurismの記事は使用例として blueridgechristiannews.com、newsbit.de、ambimed-group.com の3サイトにリンクしている。",
+  "remaining": "Crikey自身が「これらの媒体が偽物と知っていたかは分からない」と書いており、媒体が本物と思って使ったのかは確かめられない。媒体名もリンク先の3サイト以外は不明で、Nordhessen-Journalの名は確認できなかった。「報道機関の取り違え」というより「表示なしでの使用」の例。アドビはCrikeyにはコメントせず、説明は後の他社報道に出たもの。",
+  "fixes": {
+   "outlet": "アドビの画像販売サイトAdobe Stock経由で、小規模なニュースサイト・ブログ（Futurismがリンクした例：blueridgechristiannews.com、newsbit.de、ambimed-group.com）",
+   "ai_role": "AI生成画像を表示なしで使用（本物と誤認したかは不明）"
+  },
+  "add_sources": [
+   "https://www.crikey.com.au/2023/11/01/israel-gaza-adobe-artificial-intelligence-images-fake-news/",
+   "https://www.vice.com/en/article/adobe-is-selling-fake-ai-generated-images-of-violence-in-gaza-and-israel/",
+   "https://futurism.com/adobe-caught-selling-ai-generated-images-israel-palestine-violence"
+  ],
+  "dead_sources": []
+ },
+ {
+  "id": "PF-07",
+  "verdict": "確認済",
+  "confirmed": "メタのカプラン氏の公式ブログ（2024年7月30日）に加え、独立した報道としてエンガジェット（7月31日）本文で、Meta AIが当初は事件に答えない設定で、一部で暗殺未遂は起きていないと答えたこと、メタが「ハルシネーション」と説明し回答を更新したことを確認した。",
+  "remaining": "",
+  "fixes": {},
+  "add_sources": [
+   "https://www.engadget.com/meta-explains-why-its-ai-claimed-trumps-assassination-attempt-didnt-happen-120002196.html"
+  ],
+  "dead_sources": []
+ },
+ {
+  "id": "PF-08",
+  "verdict": "確認済",
+  "confirmed": "独heise（2024年8月20日）は、ベルンクラウ氏が南西ドイツ放送（SWR）に語った内容として、Copilotが同氏を児童虐待事件の被告と答え、住所や電話番号まで示したと報じた。英The Register（8月26日）も同じ内容を報じ、マイクロソフトの「調査し、適切かつ即座に対処した」との声明を載せた。The Conversation転載のNieman Lab記事（9月23日、保存版）で、マイクロソフトが本人は無実と示す自動回答を用意したことも確認した。",
+  "remaining": "SWRの元記事は公開期限切れで消えたとされ、本文は確認できなかった。",
+  "fixes": {
+   "response": "マイクロソフトは「調査し、適切かつ即座に対処した」と声明（The Register）。この件を尋ねると「誤った情報で本人は無実」と示す自動回答を用意し、「利用者の声を取り入れ改善を続ける」とした。バイエルン州のデータ保護当局の働きかけで一時は表示されなくなったが、数日後に同じ誤りが再び出た（heise）。"
+  },
+  "add_sources": [
+   "https://heise.de/-9840612",
+   "https://www.theregister.com/2024/08/26/microsoft_bing_copilot_ai_halluciation/",
+   "https://web.archive.org/web/2024/https://www.niemanlab.org/2024/09/a-courts-reporter-wrote-about-a-few-trials-then-an-ai-decided-he-was-actually-the-culprit/"
+  ],
+  "dead_sources": []
+ },
+ {
+  "id": "FK-05",
+  "verdict": "確認済",
+  "confirmed": "パキスタン軍報道官が戦闘機2機の喪失を認めたように見せたAI加工動画を、NDTV（ウェブの動画記事）、The Statesman、Free Press Journal、Firstpostが報じたことをベリングキャット（2025年5月9日）で確認した。インドのファクトチェック団体Alt News（5月31日）によると、5月8日にNews18 Bangla（テレビ放送とYouTube）、タイムズ・オブ・インディアなども報じた。NDTVとThe Statesmanは説明なしに記事を削除し、FPJも削除、タイムズ・オブ・インディアは同じURLのまま見出しと中身を差し替えた。",
+  "remaining": "訂正やおわびを出した社は確認できなかった。NDTVがテレビで放送したかは確認できない（確認できたのはウェブの動画記事）。",
+  "fixes": {
+   "date": "2025-05-08",
+   "outlet": "インドのNDTV（ウェブ）、The Statesman、Free Press Journal、Firstpost、タイムズ・オブ・インディア、News18 Bangla（テレビ）など",
+   "response": "NDTVとThe Statesmanは説明なしに記事を削除。Free Press Journalも削除し、タイムズ・オブ・インディアは見出しと中身を差し替えた。訂正やおわびは確認できない（ベリングキャット、Alt News）。"
+  },
+  "add_sources": [
+   "https://www.bellingcat.com/news/rest-of-world/2025/05/09/india-pakistan-conflict-how-a-deepfake-video-made-it-mainstream",
+   "https://www.altnews.in/news-outlets-first-publish-then-delete-reports-based-on-fake-video-of-paks-ahmed-sharif-confirming-loss-of-jets/"
+  ],
+  "dead_sources": []
+ },
+ {
+  "id": "FK-08",
+  "verdict": "一部未確認",
+  "confirmed": "フューチャリズム本文で、2025年10月30日にカール・ヒグビー氏の番組コーナー「The Cost of Free Stuff」で15秒のAI製動画を本物として流したことを確認。ビジネスインサイダー（ピーター・カフカ氏、11月3日）もフォックスのAI動画問題の中で「ニュースマックスも同様のコーナーを放送した」と一言触れている。",
+  "remaining": "詳しく報じた独立の大手報道はフューチャリズムだけ。訂正は確認できない。CEOに証拠を送り訂正が出ると述べたライアン・マクベス氏はニュースマックスの解説者でもあり、本人の記事には局名も訂正も書かれていない。",
+  "fixes": {},
+  "add_sources": [
+   "https://ca.news.yahoo.com/now-ai-fakes-fooling-news-203523513.html",
+   "https://ryanmcbeth.substack.com/p/how-an-ai-deepfake-fooled-the-pros"
+  ],
+  "dead_sources": []
+ },
+ {
+  "id": "FK-10",
+  "verdict": "確認済",
+  "confirmed": "スノープス（2026年1月29日）は、1月26日の番組「デッドライン・ホワイトハウス」がAI加工写真をテレビ、ウェブ、YouTubeで使ったと「真実」と判定した。親会社ヴァーサント・メディア・グループの広報は電話で「ネットから入手し、加工を知らなかった。局が加工したのではない」と説明した。YouTubeは差し替えて編集者注を付けたが、29日時点でウェブとMSNの版は残り、番組内の訂正は見つからなかった。フォックス・ニュースも差し替えと編集者注を報じ、ペタピクセル（保存版）は英デイリー・メールなども同じ画像を使ったと報じた。",
+  "remaining": "",
+  "fixes": {
+   "date": "2026-01-26",
+   "response": "親会社ヴァーサントの広報が、画像はネットから取ったもので加工を知らなかった、局が加工したのではないと説明（スノープス）。YouTubeの動画はサムネイルを差し替えて編集者注を付けたが、1月29日時点で番組内の訂正は確認されず、ウェブとMSNの版には画像が残っていた。"
+  },
+  "add_sources": [
+   "https://www.snopes.com/fact-check/alex-pretti-photo-ai-msnbc/",
+   "https://www.foxnews.com/media/ms-now-changes-ai-altered-image-minnesota-shooting-victim-alex-pretti-after-backlash",
+   "https://web.archive.org/web/2026/https://petapixel.com/2026/01/30/this-ai-enhanced-photo-of-alex-pretti-was-aired-by-major-news-outlets/"
+  ],
+  "dead_sources": []
+ },
+ {
+  "id": "PF-17",
+  "verdict": "確認済",
+  "confirmed": "ガーディアン（テス・マクルーア記者、2026年3月17日、保存版）本文で、ミナブの女子校攻撃の犠牲者のために掘られた墓地の写真を、Geminiが「2023年のトルコ・カフラマンマラシュ地震の集団埋葬地」と答えたことを確認した。同じ写真をGrokは「2021年のジャカルタのコロナ集団埋葬」とした。RTÉ（3月10日）で、Grokの誤判定と、X製品責任者ニキータ・ビア氏がコミュニティーノートに従うよう求めた後も改めなかったことを確認した。",
+  "remaining": "",
+  "fixes": {
+   "what_happened": "2026年3月、イラン戦争の映像について利用者がGrokに真偽を尋ねると、グラスゴー駅の火災映像を「テルアビブの消火活動」とし、テヘランの本物の火災映像を「2017年のロサンゼルスの山火事」と答えた。コミュニティーノートやX幹部の指摘後も改めなかった。ミナブの女子校攻撃（少なくとも160人死亡）の映像を「2021年のカブールの事件」とした。ガーディアンによれば、同校の犠牲者のために掘られた墓地の写真を、Geminiは2023年のトルコ地震の集団埋葬地、Grokは2021年のジャカルタのコロナ集団埋葬と誤った。"
+  },
+  "add_sources": [
+   "https://web.archive.org/web/2026/https://www.theguardian.com/global-development/2026/mar/17/atrocity-ai-slop-verify-facts-iran-minab-graves"
+  ],
+  "dead_sources": []
+ },
+ {
+  "id": "JP-10",
+  "verdict": "外す",
+  "confirmed": "テレビ朝日の公式サイト「テレ朝POST」で、11月4日（水）午後7〜9時にテレビ朝日系24局で特番を放送し、「ブラジルに生息するスマートな世界最大のニワトリ」を紹介すると予告していたことは確認した。",
+  "remaining": "放送した画像がAI製だという根拠は愛好家1人のX投稿だけで、報じたのはまとめサイト2つ。大手の報道も局の説明も見つからなかった。まとめサイトが引く同じ愛好家の投稿には「AI画像ではなく本物」とする投稿もあり、主張が一貫していない。報道番組ではなくバラエティー特番でもある。",
+  "fixes": {
+   "date": "2026-11-04"
+  },
+  "add_sources": [
+   "https://post.tv-asahi.co.jp/post-887306/"
+  ],
+  "dead_sources": []
+ }
+]

@@ -1,0 +1,2270 @@
+[
+ {
+  "id": "OS-01",
+  "date": "2023-01-17",
+  "country": "米国",
+  "outlet": "CNET（Red Ventures）",
+  "title_ja": "CNET、AIで書いた金融解説77本のうち41本を訂正",
+  "what_happened": "CNETが社内開発のAIで個人向け金融の解説記事を「CNET Money Staff」名義でひそかに出していたことが分かった。利息の計算例で金額を取り違えるなど基本的な誤りがあり、他社記事とほぼ同じ言い回しも見つかった。",
+  "ai_role": "記事生成",
+  "human_check": "編集者が目を通した上で公開していたとされるが、計算の誤りや盗用に近い表現を見逃した。盗用チェックの道具も「正しく使われていなかった」と社側が説明。",
+  "discovered_by": "他媒体（Futurismなど）の指摘",
+  "response": "全77本を見直し41本に訂正を付けた。編集長が説明文を出し、AIによる記事作成を一時停止。",
+  "harm": "読者の金銭判断を誤らせるおそれ、媒体への信頼の低下",
+  "sources": [
+   "https://futurism.com/the-byte/cnet-ai-errors",
+   "https://www.engadget.com/cnet-corrected-41-of-its-77-ai-written-articles-201519489.html",
+   "https://www.theregister.com/2023/01/19/cnet_reviewing_ai_authored_stories/",
+   "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/"
+  ],
+  "confidence": "確認済",
+  "notes": "CNET自身の説明記事（cnet.com/tech/cnet-is-testing-an-ai-engine-heres-what-weve-learned-mistakes-and-all/）は取得できず、二次報道とPress Gazetteの一覧で確認。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "記事の生成",
+  "source_status": [
+   "200",
+   "200",
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-02",
+  "date": "2023-02-09",
+  "country": "米国",
+  "outlet": "Men's Journal（Arena Group）",
+  "title_ja": "男性誌がAIで書いた健康記事、専門医が誤り18か所を指摘",
+  "what_happened": "Men's JournalがAIで作った「男性が知るべき低テストステロン」という医療記事を掲載。ワシントン大学医療センターの医師が読んだところ、事実の誤りや誤解を招く記述が18か所あった。",
+  "ai_role": "記事生成",
+  "human_check": "記事は「専門家が確認」と示していたが、誤りが残っていた。",
+  "discovered_by": "他媒体（Futurism）が専門医に検証を依頼",
+  "response": "指摘後に誤りを順次直し、最終的に大幅に書き直した。会社は「初期の試み」と説明。",
+  "harm": "健康情報の誤り（読者の健康被害のおそれ）、信頼",
+  "sources": [
+   "https://futurism.com/neoscope/magazine-mens-journal-errors-ai-health-article",
+   "https://www.niemanlab.org/reading/mens-journal-publishes-serious-errors-in-first-ai-generated-health-article/",
+   "https://www.thedailybeast.com/mens-journal-corrects-errors-in-ai-generated-health-story/"
+  ],
+  "confidence": "確認済",
+  "notes": "18か所はFuturismが依頼した1人の専門医の数え方。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "記事の生成",
+  "source_status": [
+   "200",
+   "403",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-03",
+  "date": "2023-04",
+  "country": "ドイツ",
+  "outlet": "Die Aktuelle（Funke Mediengruppe）",
+  "title_ja": "独週刊誌、AIで作ったシューマッハ氏の「初インタビュー」掲載し編集長解任",
+  "what_happened": "2013年のスキー事故以来、公の場に出ていないF1元王者ミハエル・シューマッハ氏の「世界初インタビュー」を表紙でうたい、中身はAIの対話サービス（Character.AI）に答えさせた作り物だった。記事の末尾近くでAI製であることを明かしていた。",
+  "ai_role": "記事生成（架空のインタビュー）",
+  "human_check": "編集部が意図して作ったもの。確認ではなく判断の誤り。",
+  "discovered_by": "読者・当事者家族・他媒体",
+  "response": "発行元Funkeが謝罪し、2009年から務めた編集長を解任。家族は法的措置を予告。",
+  "harm": "本人と家族の名誉・プライバシー侵害、信頼",
+  "sources": [
+   "https://africa.espn.com/f1/story/_/id/36278209/editor-sacked-fake-michael-schumacher-article",
+   "https://www.si.com/racing/2023/04/23/michael-schumacher-magazine-editor-fired-fake-interview",
+   "https://www.rte.ie/sport/die-aktuelle"
+  ],
+  "confidence": "確認済",
+  "notes": "誤りというより捏造。家族の提訴後の結果は今回未確認。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "原稿の手直し",
+  "source_status": [
+   "200",
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-04",
+  "date": "2023-05-14",
+  "country": "アイルランド",
+  "outlet": "The Irish Times",
+  "title_ja": "アイリッシュ・タイムズ、AIで作られた偽寄稿を掲載し謝罪",
+  "what_happened": "「アイルランド女性の日焼けメーク熱は問題だ」という論説を、エクアドル出身の若い女性を名乗る人物の寄稿として電子版に載せた。筆者写真も文章も生成AIで作られた疑いがあり、名乗った人物は実在しなかった。投稿者は後に文章の約8割をGPT-4で、写真をDALL-E 2で作ったと語ったと報じられた。",
+  "ai_role": "記事生成・画像生成（外部投稿者による）",
+  "human_check": "数日間メールでやりとりし、修正にも応じていたため善意で扱った。本人確認の手順に穴があったと社が認めた。",
+  "discovered_by": "読者・記者が筆者写真に疑問",
+  "response": "掲載から1日以内に削除。編集長が「読者の信頼を裏切った」と謝罪し、掲載前の手順を強めると表明。",
+  "harm": "信頼、特定の集団への偏見を広めるおそれ",
+  "sources": [
+   "https://www.irishtimes.com/ireland/2023/05/14/a-message-from-the-editor",
+   "https://www.rte.ie/news/ireland/2023/0514/1383566-irish-times",
+   "https://thejournal.ie/irish-times-apologises-for-hoax-article-6067904-May2023"
+  ],
+  "confidence": "確認済",
+  "notes": "媒体自身がAIを使ったのではなく、AIで作られた投稿にだまされた例。",
+  "region": "海外",
+  "group": "外部の書き手がAIを使った",
+  "border": "",
+  "use_tag": "画像・映像の加工",
+  "source_status": [
+   "200",
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "FK-01",
+  "date": "2023-05-22",
+  "country": "米国（インド、ロシアの媒体）",
+  "outlet": "インドのテレビ局Republic TV、ロシア国営RT（X上の認証済みアカウント多数）",
+  "title_ja": "「米国防総省近くで爆発」の偽画像、インドのテレビが速報 株価も一時下落",
+  "what_happened": "国防総省の近くで爆発が起きたように見える画像がXで拡散。AIで作られたとみられる。ロシア国営RTがXで「爆発の報道がある」と投稿し、インドのRepublic TVは速報として放送、専門家を招いて解説までした。米株価は一時小幅に下がった。",
+  "ai_role": "偽物の取り違え（AI生成とみられる画像）",
+  "human_check": "Republic TVは「公式発表はまだ」と断りつつ放送した。",
+  "discovered_by": "アーリントン郡消防、国防総省、記者・利用者が画像の不自然さを指摘",
+  "response": "当局が爆発を否定。RTは数時間後に投稿を削除し、Republic TVは動画を消してXで「速報を取り下げた」と表明した（ギズモード、Newslaundry）。",
+  "harm": "市場が一時動揺。報道機関が偽画像の拡散に加わった。",
+  "sources": [
+   "https://www.dawn.com/news/1755234",
+   "https://www.npr.org/2023/05/22/1177590231/fake-viral-images-of-an-explosion-at-the-pentagon-were-probably-created-by-ai",
+   "https://www.aljazeera.com/news/2023/5/23/fake-pentagon-explosion-photo-goes-viral-how-to-spot-an-ai-image",
+   "https://gizmodo.com/pentagon-explosion-twitter-rt-news-elon-musk-1850461869",
+   "https://www.newslaundry.com/2023/05/23/is-it-real-or-is-it-ai-indian-news-outlets-run-fake-image-of-pentagon-fire-as-breaking-news"
+  ],
+  "confidence": "確認済",
+  "notes": "AI製であることは正式には確定していない（専門家の見立て）。RTの削除とRepublicの取り下げは検索結果（NPR等）で確認、開いた記事（Dawn/AFP）には記載なし。NPR本文は開けず。 突き合わせ（11/28）：NPR等で偽画像と株価の一時下落は確認。Republic TVが速報したことは独立した報道でまだ確かめられていない。",
+  "dead_sources": [],
+  "verify_note": "裏取り(2026-11-28)：ロシア国営RTがXに画像を投稿し、数時間後に削除したこと（閲覧3万8千超）、インドのRepublic TVがRTの投稿を根拠に「速報」としてニュース全体を放送したことを、米ギズモード（2023年5月22日）とインドの報道監視サイトNewslaundry（5月23日）で確認した。Newslaundryによると、Republicは動画を消し、Xで「速報を取り下げた」と表明した。News18 MP、Times Now Navbharat、Zee Newsなども報じた。 残る点：画像がAI製であることは専門家の見立てで、正式には確定していない。",
+  "region": "海外",
+  "group": "偽物の取り違え",
+  "border": "",
+  "use_tag": "偽物の取り違え",
+  "source_status": [
+   "403",
+   "200",
+   "",
+   "",
+   ""
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "JP-01",
+  "date": "2023-06-07",
+  "country": "日本",
+  "outlet": "集英社「週刊プレイボーイ」編集部",
+  "title_ja": "週プレ、画像生成AIで作った「グラビアアイドル」の写真集を発売9日で販売終了",
+  "what_happened": "週刊プレイボーイ編集部が画像生成AIで作った架空のグラビアアイドル「さつきあい」を誌面に載せ、2023年5月29日にデジタル写真集『生まれたて。』を発売した。SNSで権利上の問題などを指摘する声が上がり、編集部は6月7日に販売終了を発表した。",
+  "ai_role": "画像生成・加工",
+  "human_check": "編集部が企画として制作。編集部は「生成AIをとりまく様々な論点・問題点についての検討が十分ではなかった」と説明。",
+  "discovered_by": "読者・SNS利用者の批判",
+  "response": "写真集の販売終了。公式サイトで説明し、AI生成物の商品化はより慎重に考えるべきだったとした。",
+  "harm": "誤報ではないが、AI生成画像の商品化をめぐる権利・倫理面の批判。実在のモデルの仕事との関係も議論になった。",
+  "sources": [
+   "https://www.j-cast.com/2023/06/07462926.html"
+  ],
+  "confidence": "確認済",
+  "notes": "事実の誤りではなく「不適切な使い方」の型。集英社の公式お知らせ原文は未確認（J-CASTの報道で確認）。",
+  "region": "日本",
+  "group": "媒体が自分でAIを使った",
+  "border": "誤報ではなく、AI製の人物を写真集として売った使い方の問題",
+  "use_tag": "画像・映像の加工",
+  "source_status": [
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-05",
+  "date": "2023-07-05",
+  "country": "米国",
+  "outlet": "Gizmodo／io9（G/O Media）",
+  "title_ja": "ギズモード、AIで書いた「スター・ウォーズ」年表に誤り多数",
+  "what_happened": "「Gizmodo Bot」名義でスター・ウォーズの映画・ドラマを時系列順に並べた記事を出したが、順番を取り違え、主要作品も抜け落ちていた。編集部には直前に告知されただけだった。",
+  "ai_role": "記事生成",
+  "human_check": "担当編集部の確認を経ずに公開された。副編集長が18項目の問題点を会社に送った。",
+  "discovered_by": "社内（io9の副編集長）と読者",
+  "response": "一部を訂正。会社はAI記事を続ける方針を示した。",
+  "harm": "信頼、編集部と経営の対立",
+  "sources": [
+   "https://www.thewrap.com/ai-gizmodo-io9-star-wars-article-retraction",
+   "https://futurism.com/gizmodo-ai-star-wars-article-google",
+   "https://www.mediaite.com/media/tech/fcking-dogsht-g-o-media-editor-tears-into-management-over-embarrassing-ai-generated-article-riddled-with-basic-errors/"
+  ],
+  "confidence": "確認済",
+  "notes": "",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "記事の生成",
+  "source_status": [
+   "200",
+   "200",
+   "403"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "JP-02",
+  "date": "2023-08-23",
+  "country": "日本",
+  "outlet": "The HEADLINE（ネットメディア）",
+  "title_ja": "生成AIで作った記事49本に日経などからの盗用、ネットメディアが謝罪",
+  "what_happened": "ネットメディアのThe HEADLINEが開発・試験中の生成AIで作った記事を2023年8月18日から22日にかけて公開したところ、日本経済新聞や日経クロステックの記事の文章をそのまま使った箇所が見つかった。調べた結果49本が対象で、うち15本で明らかな盗用・剽窃を確認した。",
+  "ai_role": "記事生成",
+  "human_check": "試験中の仕組みで公開まで流れた。問題の確認は公開後に人の目視調査で行った。",
+  "discovered_by": "公開後に問題記事が見つかり社内調査（指摘者は報道では不明）",
+  "response": "8月23日にAIの仕組みを停止し、AI生成記事と収集データを全削除。9月15日に「お詫びとお知らせ」を公表し、編集長がXで謝罪。同様の機能は今後作らないとした。",
+  "harm": "他社記事の盗用（著作権・報道倫理上の問題）。",
+  "sources": [
+   "https://www.j-cast.com/2023/09/19469129.html?p=all"
+  ],
+  "confidence": "確認済",
+  "notes": "媒体自身のおわび（theheadline.jp/articles/937）は403で開けず、J-CASTの報道で確認。誤報ではなく盗用の型。",
+  "region": "日本",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "記事の生成",
+  "source_status": [
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-06",
+  "date": "2023-08-28",
+  "country": "米国",
+  "outlet": "Gannett系各紙（Columbus Dispatchなど。委託先LedeAI）",
+  "title_ja": "ガネット、AIの高校スポーツ記事が不自然で停止",
+  "what_happened": "LedeAIが自動で書いた高校フットボールの試合記事が各地の地方紙サイトに載り、「運動的な接近遭遇」といった奇妙な表現や、名前の入れ忘れを示す記号がそのまま出た。選手名もなく同じ言い回しが繰り返された。",
+  "ai_role": "記事生成（試合結果からの自動作成）",
+  "human_check": "公開前の人の確認はほとんどなかったとみられる。",
+  "discovered_by": "読者（SNSで嘲笑が広がる）",
+  "response": "Gannettが全地域で実験を一時停止。記事を更新・訂正。LedeAIは「千本超のうちごく一部の誤り」と説明。",
+  "harm": "信頼、地域報道の質",
+  "sources": [
+   "https://www.axios.com/local/columbus/2023/08/28/dispatch-gannett-ai-newsroom-tool",
+   "https://www.ksl.com/article/50720151/gannett-to-pause-ai-experiment-after-botched-high-school-sports-articles",
+   "https://futurism.com/usa-today-updates-ai-generated-sports"
+  ],
+  "confidence": "確認済",
+  "notes": "",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "記事の生成",
+  "source_status": [
+   "403",
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "PF-01",
+  "date": "2023-09-14",
+  "country": "米国",
+  "outlet": "マイクロソフトのニュース配信サイトMSN（転載元は「Race Track」というサイト。元ネタはTMZ Sportsの記事とみられる）",
+  "title_ja": "MSN、急死した元NBA選手を「役立たず」と書いたAI記事を配信",
+  "what_happened": "元NBA選手ブランドン・ハンター氏が42歳で亡くなった直後、MSNに「Brandon Hunter useless at 42」という見出しの記事が載った。本文も意味の通らない文章で、TMZ Sportsの記事を機械的に書き換えたものとみられる。MSNは配信元の記事を自動で選び載せる仕組みで、AIの使用が疑われた。",
+  "ai_role": "自動生成（書き換え）記事の自動配信",
+  "human_check": "MSNは編集者を減らし、記事の選択を自動化していた。掲載前に人が見た形跡はない。",
+  "discovered_by": "読者（SNSでの批判）、Futurismの報道",
+  "response": "マイクロソフトは記事を削除し、「提携先から載せる記事の正確さは大事」とコメント。Race Trackの記事はMSNから全て消えた。正式な謝罪は報じられていない。",
+  "harm": "故人と遺族の名誉を傷つけた。誤った・不適切な記事が大手ポータルで広く読まれた。",
+  "sources": [
+   "https://futurism.com/msn-ai-brandon-hunter-useless"
+  ],
+  "confidence": "確認済",
+  "notes": "AIが書いたことを運営側は明言していない（「AIとみられる」）。同時期にCNNがMSNのAI運用全体を批判している。",
+  "region": "海外",
+  "group": "ニュースを配る側のAI",
+  "border": "",
+  "use_tag": "記事の生成",
+  "source_status": [
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "PF-02",
+  "date": "2023-10-31",
+  "country": "米国（記事は豪州の事件）",
+  "outlet": "マイクロソフトのMSN／Microsoft Start（ゆがめられた側：英ガーディアン）",
+  "title_ja": "MSN、ガーディアンの女性死亡記事の横に「死因当てAI投票」を自動で付ける",
+  "what_happened": "シドニーで21歳の水球コーチの女性が遺体で見つかったというガーディアンの記事をMSNが転載した際、AIが「死因は殺人、事故、自殺のどれだと思うか」という読者投票を自動で横に付けた。読者はガーディアンが作った投票だと思い、記者が批判された。",
+  "ai_role": "自動編集（記事に付ける投票の自動生成）",
+  "human_check": "なし。ガーディアンは以前から、自社記事に実験的なAI機能を承諾なしに付けないよう求めていた。",
+  "discovered_by": "読者の苦情、ガーディアン",
+  "response": "ガーディアンのアンナ・ベイトソンCEOがマイクロソフトのブラッド・スミス社長に抗議の書簡。マイクロソフトは投票機能を停止し、原因を調べると表明。",
+  "harm": "遺族を傷つけるおそれ。ガーディアンと記者の信用に「大きな傷」（同社CEO）。",
+  "sources": [
+   "https://futurism.com/microsoft-ai-poll-guardian"
+  ],
+  "confidence": "確認済",
+  "notes": "ガーディアン自身の記事（theguardian.com/media/2023/oct/31/…）は今回の環境では開けず。",
+  "region": "海外",
+  "group": "ニュースを配る側のAI",
+  "border": "",
+  "use_tag": "原稿の手直し",
+  "source_status": [
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "FK-02",
+  "date": "2023-11-01",
+  "country": "オーストラリア（調査）／各国の小規模媒体",
+  "outlet": "アドビの画像販売サイトAdobe Stock経由で、小規模なニュースサイト・ブログ（Futurismがリンクした例：blueridgechristiannews.com、newsbit.de、ambimed-group.com）",
+  "title_ja": "ガザ戦争のAI製画像、表示なしでニュースサイトが使用",
+  "what_happened": "アドビの画像販売サイトで「AI生成」と表示されて売られていたイスラエル・パレスチナ紛争の画像を、一部の小規模なニュースサイトやブログが、AI製と示さずに記事に使っていた。豪州の媒体Crikeyが報じた。",
+  "ai_role": "AI生成画像を表示なしで使用（本物と誤認したかは不明）",
+  "human_check": "販売サイトではAI表示があったが、使った媒体側で表示が落ちていた。",
+  "discovered_by": "Crikey（オーストラリア）",
+  "response": "アドビは「AI製品には表示を義務づけ、この画像も表示していた」と説明し、来歴情報の技術を進めると表明。",
+  "harm": "戦争の写真記録に作り物が紛れ込んだ。",
+  "sources": [
+   "https://www.theregister.com/2023/11/08/adobe_ai_israel_hamas_war_pics/",
+   "https://www.crikey.com.au/2023/11/01/israel-gaza-adobe-artificial-intelligence-images-fake-news/",
+   "https://www.vice.com/en/article/adobe-is-selling-fake-ai-generated-images-of-violence-in-gaza-and-israel/",
+   "https://futurism.com/adobe-caught-selling-ai-generated-images-israel-palestine-violence"
+  ],
+  "confidence": "一部未確認",
+  "notes": "使った媒体の名前は開いた記事に無い。検索結果ではドイツの地域ニュースサイトNordhessen-Journalの名が挙がるが未確認。媒体が本物と誤認したのかは不明。",
+  "dead_sources": [],
+  "verify_note": "裏取り(2026-11-28)：Adobe Stockで「AI生成」として売られていた画像「Conflict between Israel and Palestine generative AI」を、小規模なニュースサイト、ブログ、ニュースレターがAI製と示さずに使っていたことを、最初に報じたCrikey（2023年11月1日）本文と、Vice、The Registerで確認した。Futurismの記事は使用例として blueridgechristiannews.com、newsbit.de、ambimed-group.com の3サイトにリンクしている。 残る点：Crikey自身が「これらの媒体が偽物と知っていたかは分からない」と書いており、媒体が本物と思って使ったのかは確かめられない。媒体名もリンク先の3サイト以外は不明で、Nordhessen-Journalの名は確認できなかった。「報道機関の取り違え」というより「表示なしでの使用」の例。アドビはCrikeyにはコメントせず、説明は後の他社報道に出たもの。",
+  "region": "海外",
+  "group": "偽物の取り違え",
+  "border": "",
+  "use_tag": "偽物の取り違え",
+  "source_status": [
+   "200",
+   "",
+   "",
+   ""
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "JP-03",
+  "date": "2023-11-07",
+  "country": "日本",
+  "outlet": "TBS「サンデーモーニング」",
+  "title_ja": "サンデーモーニング、本物の画像を「生成AIのフェイク」と誤って紹介し謝罪",
+  "what_happened": "2023年11月5日の放送で生成AIの危うさを取り上げ、ハマス幹部とされる画像や灰にまみれたパレスチナの子どもの画像を「生成AIでつくられたフェイク画像」と紹介した。ハマス幹部の画像は2014年以前から海外のネットニュースに出回っていた可能性が高く、子どもの画像もAI製と断定する根拠はなかった。",
+  "ai_role": "偽物の取り違え（本物をAI製と誤認）",
+  "human_check": "番組は確認が極めて不十分だったと認めた。",
+  "discovered_by": "放送後、視聴者・SNS利用者が画像の出どころを調べて指摘",
+  "response": "11月7日（報道によっては8日）に番組サイトで「お詫びと訂正」を掲載。12日の放送でもアナウンサーが謝罪した。",
+  "harm": "本物の報道写真をフェイク扱いし、戦地の被害の信用を損ねかねない誤報。",
+  "sources": [
+   "https://www.itmedia.co.jp/news/articles/2311/08/news180.html",
+   "https://www.nikkan-gendai.com/articles/view/geino/331805"
+  ],
+  "confidence": "確認済",
+  "notes": "(2)の逆向き。AI偽物を本物と取り違えたのではなく、本物をAI偽物と断じた例。",
+  "region": "日本",
+  "group": "偽物の取り違え",
+  "border": "本物をAI製と取り違えた逆向きの例",
+  "use_tag": "偽物の取り違え",
+  "source_status": [
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-07",
+  "date": "2023-11-27",
+  "country": "米国",
+  "outlet": "Sports Illustrated／TheStreet（Arena Group。委託先AdVon Commerce）",
+  "title_ja": "スポーツ・イラストレイテッド、実在しない記者名と顔写真で商品記事",
+  "what_happened": "商品紹介記事の筆者「Drew Ortiz」らが実在せず、顔写真はAI生成の顔写真を売るサイトのものだった。記事にも「ボールなしで練習すると難しい」など不自然な文があった。指摘後、筆者名は予告なく別名に替わったり消えたりした。",
+  "ai_role": "記事生成（とされる）・架空の記者名と顔写真",
+  "human_check": "外部委託の記事で、社内の確認は不十分。会社は委託先の「人が書いた」との説明に頼った。",
+  "discovered_by": "他媒体（Futurism）",
+  "response": "Arena Groupは「報道は正確でない」とし、委託先AdVonから「人が書き編集した」との説明を受けたとしたが、筆者の一部が仮名だったことは認め、委託先の記事を削除して契約を解除。労組は「ぞっとした」として経営陣に説明を要求。",
+  "harm": "読者への欺き、信頼、記者の雇用",
+  "sources": [
+   "https://futurism.com/sports-illustrated-ai-generated-writers",
+   "https://fortune.com/2023/11/28/sports-illustrated-ai-written-articles-reporters-who-dont-exist/",
+   "https://www.cbsnews.com/news/sports-illustrated-denies-using-ai-fake-writers-to-produce-stories"
+  ],
+  "confidence": "争いあり",
+  "notes": "AIで本文を書いたかどうかは会社が否定しており争いがある。架空の筆者名・AI顔写真は確認済。",
+  "dead_sources": [],
+  "verify_note": "裏取り(2026-11-28)：Futurismが2023年11月27日、筆者「Drew Ortiz」の顔写真がAI生成の顔写真を売るサイトのもので、ネット上に実在の痕跡がないと報じた。翌28日、Arena Groupは「報道は正確でない」とし、委託先AdVonは「人が書き、編集した」と説明したが、筆者の一部が仮名だったことは認め、記事を削除し契約を解除した（CBS）。Sports Illustrated労組は「Futurismの報道にぞっとした」として経営陣に説明を求めた（Fortune）。 残る点：本文をAIで書いたかどうかは決着していない。Futurismの匿名の関係者2人は「記事も大半がAI生成」と述べ、会社とAdVonは否定している。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "架空の書き手",
+  "source_status": [
+   "200",
+   "200",
+   "406"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "PF-03",
+  "date": "2023-12-27",
+  "country": "米国",
+  "outlet": "ニュースアプリ NewsBreak",
+  "title_ja": "米で最も読まれるニュースアプリ、起きていない「クリスマスの銃撃事件」をAIで記事に",
+  "what_happened": "NewsBreakが2023年12月24日、ニュージャージー州ブリッジトンでクリスマスに銃撃事件があったとする記事を配信したが、事件は起きていなかった。地元警察はAIで作られた「全くの虚偽」と発表。ロイターの調べでは、2021年以降少なくとも40件、AIによる誤った記事や架空の記者名での記事が見つかった。",
+  "ai_role": "記事の自動生成・書き換え",
+  "human_check": "掲載前の確認は働かなかった。削除まで4日かかった。",
+  "discovered_by": "ブリッジトン市警（Facebookで発表）、のちにロイターが調査報道",
+  "response": "12月28日に記事を削除。会社は「誤りは情報源のサイトから来た」と説明。2024年3月、サイトに「内容に誤りがありうる」との注意書きを追加。",
+  "harm": "存在しない殺人事件が地域住民に配信された。他に地域の福祉団体などが誤記事で迷惑を受けた。",
+  "sources": [
+   "https://www.nbcnews.com/tech/tech-news/top-news-app-us-chinese-origins-writes-fiction-help-ai-rcna155567"
+  ],
+  "confidence": "確認済",
+  "notes": "出典はロイター配信をNBCが転載したもの（2024-06-05）。",
+  "region": "海外",
+  "group": "ニュースを配る側のAI",
+  "border": "",
+  "use_tag": "記事の生成",
+  "source_status": [
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-08",
+  "date": "2024-01-30",
+  "country": "オーストラリア",
+  "outlet": "Nine News Melbourne（Nine Network）",
+  "title_ja": "豪テレビ、女性州議員の写真を加工し胸元・腹部をあらわに",
+  "what_happened": "動物正義党のジョージー・パーセル州議員の写真をニュースで使った際、服が露出の多いものに変わり、体形も変えられていた。本人が元写真と並べてSNSで抗議した。",
+  "ai_role": "画像加工（画面に合わせて写真を広げる際の自動生成とされる）",
+  "human_check": "局は「人は関わっていない、自動処理の結果」と説明したが、ソフト会社のAdobeは人の操作と承認が必要だと疑問を示した。",
+  "discovered_by": "当事者（議員本人）",
+  "response": "Nine Newsメルボルンのヒュー・ネイロン報道責任者が「Photoshopの自動処理で元と違う画像ができた」と説明し、「編集基準に達していなかった」と無条件で謝罪。Adobeは「変更には人の操作と承認が必要だったはず」と反論。",
+  "harm": "本人の名誉、性的な扱い、信頼",
+  "sources": [
+   "https://www.cbsnews.com/news/georgie-purcell-altered-image-9news-melbourne-apology",
+   "https://www.rnz.co.nz/news/world/507960/nine-apologises-for-using-digitally-altered-image-of-animal-justice-party-mp-georgie-purcell",
+   "https://www.thenewdaily.com.au/news/state/vic/2024/01/31/georgie-purcell-photoshop-image",
+   "https://www.bandt.com.au/any-changes-would-have-required-human-intervention-adobe-fires-back-at-nine-over-georgie-purcell-photoshopping/"
+  ],
+  "confidence": "争いあり",
+  "notes": "AIが自動で変えたのか、人が操作したのかは争いがあり未決着。",
+  "dead_sources": [],
+  "verify_note": "裏取り(2026-11-28)：2024年1月29日夜のニュースでパーセル議員の加工写真が流れ、Nine Newsメルボルンのヒュー・ネイロン報道責任者が「画面に合わせて写真の大きさを変えた際、Photoshopの自動処理で元と違う画像ができた」と説明し、無条件で謝罪した（RNZ）。これに対しAdobeの広報担当は「この画像の変更には人の操作と承認が必要だったはずだ」と反論した（B&T、1月31日）。 残る点：Nine側（自動処理のせい）とAdobe側（人の操作が必要）の言い分が食い違ったまま。Nineはその後、追加の説明をしていない。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "画像・映像の加工",
+  "source_status": [
+   "406",
+   "200",
+   "403",
+   ""
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "PF-04",
+  "date": "2024-04-04",
+  "country": "米国（X、世界向け）",
+  "outlet": "X（旧ツイッター）のAI「Grok」によるトレンド欄の要約",
+  "title_ja": "XのAI、「イランがテルアビブをミサイル攻撃」という偽ニュースの見出しを作成",
+  "what_happened": "認証済みの複数アカウントが真偽不明の爆発映像とともに「イランがテルアビブを攻撃」と投稿。これをXの仕組みが話題として拾い、Grokが「Iran Strikes Tel Aviv with Heavy Missiles」というもっともらしい見出しと記事風の要約を作って「話題」欄に載せた。実際の攻撃は起きていなかった。",
+  "ai_role": "見出し・要約の自動生成（話題欄）",
+  "human_check": "なし。Grokが初期段階で誤りがありうるとの注意書きのみ。",
+  "discovered_by": "Mashableの調査（Computing等が後追い）",
+  "response": "Xの声明は報じられていない。翌日、Grokを有料会員全員に広げた。",
+  "harm": "中東の緊張が高まる時期に、戦争の開始という重大な偽ニュースをプラットフォーム自身が見出しにして広めた。",
+  "sources": [
+   "https://computing.co.uk/news/4194162/musks-pushed-fake-iran-israel-headline-generated-ai-chatbot-grok",
+   "https://www.euronews.com/2024/04/11/no-iran-has-not-started-attacking-tel-aviv"
+  ],
+  "confidence": "確認済",
+  "notes": "Mashableの元記事は未確認。実際のイランによるイスラエル攻撃は約10日後の4月13日。",
+  "region": "海外",
+  "group": "ニュースを配る側のAI",
+  "border": "",
+  "use_tag": "見出しの生成",
+  "source_status": [
+   "403",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "PF-05",
+  "date": "2024-04-17",
+  "country": "米国",
+  "outlet": "XのAI「Grok」によるトレンド欄の要約",
+  "title_ja": "XのAI、NBA選手が「れんがで住宅を壊した」と誤って記事化",
+  "what_happened": "ウォリアーズのクレイ・トンプソン選手が試合でシュートを10本全部外した翌日、Grokが話題欄に「トンプソン選手がサクラメントで複数の住宅をれんがで壊したと非難されている」との要約を載せた。外れたシュートを指すバスケット用語「brick（れんが）」を文字通りに受け取ったとみられる。",
+  "ai_role": "要約・記事の自動生成（話題欄）",
+  "human_check": "なし。「Grokは初期の機能で誤りがありうる」との注意書きのみ。",
+  "discovered_by": "Xの利用者、Engadget等",
+  "response": "Xの反応は報じられていない。",
+  "harm": "実在の人物を犯罪者のように描いた。一時は話題ランキングの上位に入った。",
+  "sources": [
+   "https://www.engadget.com/xs-ai-bot-is-so-dumb-it-cant-tell-the-difference-between-a-bad-game-and-vandalism-172707401.html"
+  ],
+  "confidence": "確認済",
+  "notes": "",
+  "region": "海外",
+  "group": "ニュースを配る側のAI",
+  "border": "",
+  "use_tag": "要約・取材の補助",
+  "source_status": [
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-09",
+  "date": "2024-05-30",
+  "country": "米国",
+  "outlet": "Hoodline（Impress3）",
+  "title_ja": "地域ニュース網フードライン、AI記事を架空の多様な記者名で配信",
+  "what_happened": "全米の地域ニュースサイト網が、AIで書いた記事を人間らしい名前と顔写真の「記者」名義で出していた。地域の人口構成に合わせたような名前がそろえられていた。",
+  "ai_role": "記事生成・架空の記者名（筆名）",
+  "human_check": "会社は人の編集者が関わると説明。小さな「AI」表示はあった。",
+  "discovered_by": "他媒体（CNN、Nieman Labなど）",
+  "response": "CEOは「筆名」と説明し継続。AIによる顔写真や経歴の表示は後に減ったと報じられた。",
+  "harm": "読者への誤認、地域報道への信頼",
+  "sources": [
+   "https://www.niemanlab.org/2024/06/whats-in-a-byline-for-hoodlines-ai-generated-local-news-everything-and-nothing/",
+   "https://abc17news.com/money/cnn-business-consumer/2024/05/30/a-national-network-of-local-news-sites-is-publishing-ai-written-articles-under-fake-bylines-experts-are-raising-alarm/",
+   "https://incidentdatabase.ai/cite/749/"
+  ],
+  "confidence": "確認済",
+  "notes": "個別の事実誤りより、筆者の偽装が問題の中心。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "架空の書き手",
+  "source_status": [
+   "403",
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "PF-07",
+  "date": "2024-07-30",
+  "country": "米国",
+  "outlet": "メタのAIアシスタント「Meta AI」",
+  "title_ja": "メタのAI、トランプ氏暗殺未遂を「起きていない」と回答 メタが釈明",
+  "what_happened": "2024年7月13日のトランプ氏銃撃事件の後、Meta AIは当初この件に答えない設定だったが、一部では「暗殺未遂はなかった」と誤って答えた。同時期に、事件直後の本物の写真に誤って「加工写真」の警告ラベルが付く問題もあった。",
+  "ai_role": "回答生成（速報ニュース）",
+  "human_check": "事件後に「答えない」設定にしたが、誤答は防げなかった。",
+  "discovered_by": "利用者のスクリーンショットがSNSで拡散",
+  "response": "メタのジョエル・カプラン氏が7月30日に公式ブログで説明。誤答を「ハルシネーション（もっともらしい作り話）」と呼び、回答を更新したと説明し、「もっと早くすべきだった」と認めた。",
+  "harm": "重大な政治暴力事件について事実を否定する回答。陰謀論を後押しするおそれ。",
+  "sources": [
+   "https://about.fb.com/news/2024/07/review-of-fact-checking-label-and-meta-ai-responses/",
+   "https://www.engadget.com/meta-explains-why-its-ai-claimed-trumps-assassination-attempt-didnt-happen-120002196.html"
+  ],
+  "confidence": "確認済",
+  "notes": "当事者（メタ）の声明のみ開いた。独立報道（Engadget等）は検索結果で内容を確認したが本文は未読。",
+  "dead_sources": [],
+  "verify_note": "裏取り(2026-11-28)：メタのカプラン氏の公式ブログ（2024年7月30日）に加え、独立した報道としてエンガジェット（7月31日）本文で、Meta AIが当初は事件に答えない設定で、一部で暗殺未遂は起きていないと答えたこと、メタが「ハルシネーション」と説明し回答を更新したことを確認した。",
+  "region": "海外",
+  "group": "ニュースを配る側のAI",
+  "border": "",
+  "use_tag": "要約・取材の補助",
+  "source_status": [
+   "200",
+   ""
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "PF-08",
+  "date": "2024-08",
+  "country": "ドイツ",
+  "outlet": "マイクロソフトのAI「Copilot」（Bing）（ゆがめられた側：裁判記者マルティン・ベルンクラウ氏の記事）",
+  "title_ja": "マイクロソフトのAI、裁判を取材した記者を「被告本人」と取り違え 児童虐待犯などと回答",
+  "what_happened": "テュービンゲンで長年裁判を取材してきた記者ベルンクラウ氏が自分の名前をCopilotで調べると、精神科施設からの逃走者、児童虐待の有罪者、詐欺師などと答えた。いずれも同氏が記事で書いた事件の被告の話で、記者と被告を取り違えたとみられる。",
+  "ai_role": "回答生成（報道記事の誤読）",
+  "human_check": "なし",
+  "discovered_by": "本人（自分の名前を検索）。独The Registerなどが報道",
+  "response": "マイクロソフトは「調査し、適切かつ即座に対処した」と声明（The Register）。この件を尋ねると「誤った情報で本人は無実」と示す自動回答を用意し、「利用者の声を取り入れ改善を続ける」とした。バイエルン州のデータ保護当局の働きかけで一時は表示されなくなったが、数日後に同じ誤りが再び出た（heise）。",
+  "harm": "実在の記者の名誉を深刻に傷つけた。本人は「人間の尊厳を侵された」と述べている。",
+  "sources": [
+   "https://niemanlab.org/2024/09/a-courts-reporter-wrote-about-a-few-trials-then-an-ai-decided-he-was-actually-the-culprit",
+   "https://heise.de/-9840612",
+   "https://www.theregister.com/2024/08/26/microsoft_bing_copilot_ai_halluciation/",
+   "https://web.archive.org/web/2024/https://www.niemanlab.org/2024/09/a-courts-reporter-wrote-about-a-few-trials-then-an-ai-decided-he-was-actually-the-culprit/"
+  ],
+  "confidence": "確認済",
+  "notes": "報道の中身（事件記事）を取り込んだAIが、記者本人を犯人に作り変えた例。 突き合わせ（11/28）：唯一の出典Nieman Labはこちらから開けず、SWR・heise・The Registerの元記事も未確認。",
+  "dead_sources": [],
+  "verify_note": "裏取り(2026-11-28)：独heise（2024年8月20日）は、ベルンクラウ氏が南西ドイツ放送（SWR）に語った内容として、Copilotが同氏を児童虐待事件の被告と答え、住所や電話番号まで示したと報じた。英The Register（8月26日）も同じ内容を報じ、マイクロソフトの「調査し、適切かつ即座に対処した」との声明を載せた。The Conversation転載のNieman Lab記事（9月23日、保存版）で、マイクロソフトが本人は無実と示す自動回答を用意したことも確認した。 残る点：SWRの元記事は公開期限切れで消えたとされ、本文は確認できなかった。",
+  "region": "海外",
+  "group": "ニュースを配る側のAI",
+  "border": "",
+  "use_tag": "要約・取材の補助",
+  "source_status": [
+   "403",
+   "",
+   "",
+   ""
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "PF-06",
+  "date": "2024-08-05",
+  "country": "米国",
+  "outlet": "XのAI「Grok」",
+  "title_ja": "XのAI、「ハリス氏は9州で投票用紙に載れない」と誤答 5州の州務長官が是正要求",
+  "what_happened": "バイデン大統領が撤退を表明した2024年7月21日から、Grokは「いくつかの州で投票用紙の登録期限が過ぎた」と答え、ハリス氏が9州で候補になれないかのように伝えた。実際は期限は過ぎていなかった。誤りは7月31日に直るまで約10日続いた。",
+  "ai_role": "回答生成（選挙情報）",
+  "human_check": "なし。利用者に確認を促す注意書きのみ。",
+  "discovered_by": "ミネソタ、ペンシルベニア、ワシントン、ミシガン、ニューメキシコの5州の州務長官",
+  "response": "5州の州務長官が8月5日、マスク氏に公開書簡でGrokの修正と、選挙情報は公的サイトCanIVote.orgへ案内するよう要求。誤りは7月31日に修正された。",
+  "harm": "大統領選の候補者資格という基本的な選挙情報について誤った内容が数百万人に届いたと州側は指摘。",
+  "sources": [
+   "https://techcrunch.com/2024/08/05/secretaries-of-state-urge-x-to-stop-its-grok-chatbot-from-spreading-election-misinformation"
+  ],
+  "confidence": "確認済",
+  "notes": "報道機関の記事をゆがめた例ではなく、配信側AIが誤った選挙ニュースを作った例。",
+  "region": "海外",
+  "group": "ニュースを配る側のAI",
+  "border": "",
+  "use_tag": "要約・取材の補助",
+  "source_status": [
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-10",
+  "date": "2024-08-13",
+  "country": "米国",
+  "outlet": "Cody Enterprise（ワイオミング州）",
+  "title_ja": "米地方紙の新人記者、AIで知事らの架空談話を記事に",
+  "what_happened": "新人記者がAIを使って記事を書き、州知事を含む6〜7人の談話を作り上げていた。社の点検で7本の記事に架空の談話が見つかった。",
+  "ai_role": "記事生成・談話の捏造",
+  "human_check": "編集長がAIの文章と偽の談話を見抜けなかったと認めた。",
+  "discovered_by": "他媒体（競合紙Powell Tribuneの記者が不自然な言い回しに気づき調査）",
+  "response": "記者は退社。編集長が「自分の責任」と謝罪し、AI使用の方針と検出の仕組みを導入。",
+  "harm": "当事者の名誉（知事らに言っていない発言）、信頼",
+  "sources": [
+   "https://www.nbcnews.com/news/us-news/wyoming-reporter-caught-using-artificial-intelligence-create-fake-quot-rcna166518",
+   "https://www.wyomingpublicmedia.org/2024-08-16/wyoming-journalist-resigns-after-using-ai-generated-quotes",
+   "https://fortune.com/2024/08/14/aaron-pelczar-cody-enterprise-reporter-ai-artificial-intelligence-fake-stories-quotes-wyoming/"
+  ],
+  "confidence": "確認済",
+  "notes": "Cody Enterprise自身の謝罪文は直接は開いていない（AP配信で引用を確認）。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "記事の生成",
+  "source_status": [
+   "200",
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-11",
+  "date": "2024-10",
+  "country": "ポーランド",
+  "outlet": "OFF Radio Kraków（ポーランド公共ラジオのクラクフ局）",
+  "title_ja": "ポーランドのラジオ局、AI司会者で故ノーベル賞詩人の「インタビュー」放送",
+  "what_happened": "人間の司会者との契約を打ち切り、AIで作った3人の若者風の司会者に番組を任せた。2012年に亡くなったノーベル賞詩人シンボルスカ氏にAIで答えさせる「インタビュー」も放送し、強い反発を招いた。",
+  "ai_role": "音声生成・架空の司会者・架空のインタビュー",
+  "human_check": "局が意図して作った企画。詩人の財団は許可していたと報じられた。",
+  "discovered_by": "聴取者・元司会者（2万3千人超の署名）",
+  "response": "3か月の予定だった「実験」を約1週間で打ち切り。",
+  "harm": "故人の言葉の捏造、雇用、公共放送への信頼",
+  "sources": [
+   "https://abcnews.go.com/Technology/wireStory/polish-radio-station-abandons-ai-presenters-outcry-115234983",
+   "https://notesfrompoland.com/2024/10/28/polish-broadcaster-shuts-down-ai-run-radio-station-after-a-week-following-backlash/",
+   "https://www.euronews.com/2024/10/24/radio-station-in-poland-fired-its-journalists-and-replaced-them-with-ai-presenters"
+  ],
+  "confidence": "確認済",
+  "notes": "",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "翻訳・字幕・音声",
+  "source_status": [
+   "404",
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "PF-09",
+  "date": "2024-10-21",
+  "country": "米国",
+  "outlet": "AI検索 Perplexity（ゆがめられた側：ウォール・ストリート・ジャーナル、ニューヨーク・ポスト）",
+  "title_ja": "Perplexity、WSJ記事に無い引用を「WSJが報じた」と回答 ダウ・ジョーンズ等が提訴",
+  "what_happened": "ダウ・ジョーンズ（WSJ発行元）とニューヨーク・ポストが著作権侵害などでPerplexityを提訴。訴状は、Perplexityが作り話の文章をWSJやポストの記事のものとして示し、ブランドを傷つけたと主張した。例として、ウクライナ向けF16戦闘機に関するWSJ記事に存在しない引用を付けたことを挙げた。",
+  "ai_role": "回答生成（記事の要約と出典表示）",
+  "human_check": "なし",
+  "discovered_by": "報道機関側（ダウ・ジョーンズ、ニューヨーク・ポスト）",
+  "response": "提訴前の7月に報道側が書面で問題を伝えたがPerplexityは応じなかったと原告は主張。Perplexityは原告が示したやりとりは4件だけだと反論（報道による）。",
+  "harm": "報道機関が書いていない内容がその報道機関の名で広まり、信用が傷つく。",
+  "sources": [
+   "https://www.engadget.com/ai/wall-street-journal-and-new-york-post-are-suing-perplexity-ai-for-copyright-infringement-050135219.html",
+   "https://techcrunch.com/2024/10/21/content-kleptocracy-news-corp-outlets-sue-perplexity-over-scraped-stories"
+  ],
+  "confidence": "確認済",
+  "notes": "訴訟の主な争点は著作権。誤った帰属（商標侵害）は請求の一部。同年6月にはForbesが記事の無断流用を批判している。訴訟のその後は未確認。",
+  "region": "海外",
+  "group": "ニュースを配る側のAI",
+  "border": "",
+  "use_tag": "要約・取材の補助",
+  "source_status": [
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "JP-04",
+  "date": "2024-11-07",
+  "country": "日本",
+  "outlet": "「福岡つながり応援」公式Webメディア（運営：ファーストイノベーション、福岡市・飯塚市後援）",
+  "title_ja": "生成AIで書いた福岡の観光記事に架空の祭りや他県の施設、開始1週間で全削除",
+  "what_happened": "2024年11月1日に始まった地域紹介のWebメディアが、ネット上の情報を基に生成AIで記事を作っていたところ、実在しない祭りの開催や、他県の施設を福岡のものとして紹介する誤りが見つかった。記事内のイラストも実際の景色と違っていた。",
+  "ai_role": "記事生成／画像生成・加工",
+  "human_check": "運営側は「人による確認を経て発信していた」と説明していたが、誤りは素通りした。",
+  "discovered_by": "11月6日ごろからXの利用者が指摘",
+  "response": "11月7日に公式Xで謝罪し、全記事を削除して発信を停止。今後は生成AIによる記事作成を一切行わず、複数人の確認体制を強めるとした。",
+  "harm": "架空の観光情報の発信。自治体の後援付きで信頼性があるように見えた。",
+  "sources": [
+   "https://www.itmedia.co.jp/aiplus/articles/2411/08/news167.html"
+  ],
+  "confidence": "確認済",
+  "notes": "報道機関ではなく企業運営の地域PRメディア。対象に含めるかは要判断（境界例）。毎日新聞が報じて広く知られた。",
+  "region": "日本",
+  "group": "媒体が自分でAIを使った",
+  "border": "報道機関ではなく企業が運営する地域PRメディア",
+  "use_tag": "画像・映像の加工",
+  "source_status": [
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "PF-10",
+  "date": "2024-12",
+  "country": "英国・米国",
+  "outlet": "アップルのApple Intelligence（通知の要約）（ゆがめられた側：BBC、ニューヨーク・タイムズ、ワシントン・ポスト）",
+  "title_ja": "アップルのAI通知要約、BBCの名で「容疑者が自殺」と誤報 機能を一時停止",
+  "what_happened": "英国で12月11日に始まったiPhoneのAI通知要約が、米保険会社CEO殺害事件のマンジョーネ容疑者について「自殺した」とBBCの名で伝えた。11月にはNYTの記事3本をまとめて「ネタニヤフ首相が逮捕された」と誤って要約。ワシントン・ポストの通知で「ヘグセス氏が解任」とした誤りもあった。",
+  "ai_role": "要約（通知の自動要約）",
+  "human_check": "なし。端末上で自動に要約され、報道機関のロゴの下に表示された。",
+  "discovered_by": "BBC（苦情を申し立て）、利用者",
+  "response": "BBCが12月に正式に苦情。国境なき記者団（RSF）と英全国ジャーナリスト組合（NUJ）は機能の撤去を要求。アップルは当初、AIの要約と分かる表示にすると説明したが、2025年1月16日ごろ、試験版でニュース・娯楽アプリの要約を一時停止。要約は斜体で表示し、アプリごとに切れるようにした。",
+  "harm": "報道機関の名とロゴで偽の速報が届き、信用を傷つけた。",
+  "sources": [
+   "https://www.theregister.com/2024/12/20/apple_ai_headline_summaries/",
+   "https://www.rnz.co.nz/news/top/539230/apple-pulls-ai-generated-news-notifications-after-generating-fake-headlines"
+  ],
+  "confidence": "確認済",
+  "notes": "BBCの記事は今回の環境では開けず、独立報道で確認。マンジョーネ誤要約の正確な日付（12月13日ごろとされる）は未確認。ダーツのリトラー選手が決勝前に「優勝」とした誤りもBBCが指摘（検索結果のみ）。",
+  "region": "海外",
+  "group": "ニュースを配る側のAI",
+  "border": "",
+  "use_tag": "要約・取材の補助",
+  "source_status": [
+   "200",
+   "308"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-12",
+  "date": "2025-01",
+  "country": "オランダ",
+  "outlet": "Harper's Bazaar NL（フリーランス編集者）",
+  "title_ja": "ハーパーズ・バザー蘭版、AIで書いた「今年のオランダ小説5選」に誤り",
+  "what_happened": "2024年の優れたオランダ文学5冊を紹介する記事で、作家トーマス・ヘールマ・ファン・フォス氏の小説の内容が誤って紹介された。作家がChatGPTで同じ文章をほぼ再現でき、AI製と気づいた。",
+  "ai_role": "記事生成",
+  "human_check": "フリーの編集者がChatGPTの文章をそのまま信じた。",
+  "discovered_by": "当事者（紹介された作家本人）",
+  "response": "記事をいったん取り下げ、正しい内容に差し替えて再掲したが、当初は訂正文もAI使用の説明もなかった。NOSの取材に対し、発行元がAI使用を認め「社内規定に反し遺憾。適切な措置を取った」と回答。",
+  "harm": "作家と作品の誤った紹介、信頼",
+  "sources": [
+   "https://nos.nl/l/2551766",
+   "https://the-low-countries.com/article/artificial-intelligence",
+   "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/",
+   "https://nos.nl/artikel/2551766-ai-gebruiken-voor-artikelen-belangrijk-dat-redacties-transparant-zijn"
+  ],
+  "confidence": "確認済",
+  "notes": "発覚日はPress Gazetteの一覧の「2025年1月」による。NOS記事本文は直接開いていない。",
+  "dead_sources": [],
+  "verify_note": "裏取り(2026-11-28)：NOS（2025年1月14日）によると、ハーパーズ・バザー蘭版の「2024年のオランダ文学5選」で、ヘールマ・ファン・フォス氏の小説『Het Archief』などの紹介が誤っていた。同誌は当初、正しい内容に差し替えただけで訂正文もAI使用の説明もなかったが、NOSの問い合わせに「残念ながら記事を書くのにAIが使われていた」と認め、社内規定違反で遺憾だと答えた。作家本人の寄稿（The Low Countries、1月28日）では、担当はフリーのデジタル編集者で、ChatGPTに尋ねるとほぼ同じ文が出たという。 残る点：「訂正まで1週間余り」という期間は確認できなかった。作家の寄稿は当事者の側の言い分。",
+  "region": "海外",
+  "group": "外部の書き手がAIを使った",
+  "border": "",
+  "use_tag": "記事の生成",
+  "source_status": [
+   "308",
+   "200",
+   "200",
+   ""
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-13",
+  "date": "2025-01-27",
+  "country": "米国",
+  "outlet": "Quartz（G/O Media→売却後も継続）",
+  "title_ja": "クオーツ、「Quartz Intelligence Newsroom」名義のAI記事で誤報",
+  "what_happened": "AIが他のニュースをまとめて書く記事を出し始め、NASAの宇宙飛行士が船外活動をしたと見出しから誤って伝えた記事などがあった。引用元はAIで作られたとみられる要約サイトが多かった。",
+  "ai_role": "記事生成（他媒体記事の要約）",
+  "human_check": "広報は「編集者が公開前に確認する」と説明したが誤りが出た。",
+  "discovered_by": "他媒体（TechCrunch、Futurism、Aftermath）",
+  "response": "大きな方針変更は確認できず。のちに記者を解雇しAI中心の運営になったと報じられた。",
+  "harm": "誤情報の拡散、信頼",
+  "sources": [
+   "https://techcrunch.com/2025/01/27/quartz-has-been-quietly-publishing-ai-generated-news-articles",
+   "https://futurism.com/quartz-ai-generated-article-boeing-astronauts",
+   "https://futurism.com/quartz-ai-generated-articles-slop-errors"
+  ],
+  "confidence": "確認済",
+  "notes": "",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "要約・取材の補助",
+  "source_status": [
+   "200",
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "JP-05",
+  "date": "2025-02-12",
+  "country": "日本",
+  "outlet": "NHK（国際放送の多言語字幕）",
+  "title_ja": "NHK国際放送のAI翻訳字幕が尖閣諸島を「釣魚島」と表示、サービス終了",
+  "what_happened": "NHKは英語の国際放送のネット配信で、Googleの翻訳APIを使った多言語の自動字幕を出していた。2025年2月10日の放送で英語の「沖縄県の尖閣諸島」が中国語字幕で中国側の呼び名「釣魚島」と表示された。",
+  "ai_role": "翻訳",
+  "human_check": "リアルタイムの自動翻訳で、人が出す前に直す仕組みはなく、誤りを修正できなかった。",
+  "discovered_by": "報道では明らかにされていない",
+  "response": "NHKは2月12日、AI自動翻訳による多言語字幕サービスを終了したと発表。理事は「NHKのサービスとしては適さないと判断した」と述べた。",
+  "harm": "領土問題で中国側の呼称を公共放送の字幕に流した。",
+  "sources": [
+   "https://www.itmedia.co.jp/news/articles/2502/14/news159.html",
+   "https://www.nikkei.com/article/DGXZQOUC129220S5A210C2000000/",
+   "https://www.sanyonews.jp/article/1679231"
+  ],
+  "confidence": "確認済",
+  "notes": "2020年4月開始、終了時は9言語10種。2024年8月のNHKラジオ中国語ニュースの「釣魚島」発言は外部スタッフ（人）の問題でAIとは無関係なので別扱い。日経・山陽の記事は検索結果の見出しでの確認。",
+  "region": "日本",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "翻訳・字幕・音声",
+  "source_status": [
+   "200",
+   "200",
+   "404"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-15",
+  "date": "2025-03",
+  "country": "米国",
+  "outlet": "Los Angeles Times（AI機能「Insights」。Perplexityと提携）",
+  "title_ja": "LAタイムズのAI「異なる視点」機能、KKKを擁護するような説明",
+  "what_happened": "論説に自動で「異なる見方」を添える新機能が、KKK（クー・クラックス・クラン）のアナハイム市議会からの追放100年を扱ったコラムに付き、KKKを「憎悪だけの運動ではなく社会の変化への反応」とする趣旨の文を表示した。",
+  "ai_role": "論点の要約・反論の自動生成",
+  "human_check": "AIの出力は掲載前に編集者が確認しない仕組みだった。",
+  "discovered_by": "他媒体の記者（NYTの記者がSNSで指摘）",
+  "response": "当該コラムから機能を外した。編集幹部は約1か月後、この機能は事実上使わないと述べた。",
+  "harm": "人種差別団体の矮小化、信頼",
+  "sources": [
+   "https://thewrap.com/la-times-pulls-ai-tool-for-kkk-gaffe",
+   "https://www.thewrap.com/la-times-bias-meter-ai-kkk-hector-becerra",
+   "https://incidentdatabase.ai/cite/964/"
+  ],
+  "confidence": "確認済",
+  "notes": "コラム筆者のアレヤノ氏は「擁護まではしていない、表現が雑だった」と書いている。機能全体を止めたかどうかは報道に差。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "要約・取材の補助",
+  "source_status": [
+   "200",
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "FK-03",
+  "date": "2025-03-26",
+  "country": "英国",
+  "outlet": "英国の動画配信会社Newsflare（顧客にNYT、BBC、Mail Onlineなど）",
+  "title_ja": "報道向け動画配信会社が、AI製の「フクロウの巣の子猫」動画などを配信 撤回",
+  "what_happened": "報道機関に視聴者投稿の動画を売るNewsflareが、AIで作られたとみられる動画を配信していた。フクロウの巣にいる子猫の動画は同社のFacebookページで780万回再生された。中国の遊具の動画なども含まれていた。",
+  "ai_role": "偽物の取り違え（AI生成動画を実写として配信）",
+  "human_check": "同社はAI製なら表示する方針だったが、確認をすり抜けた。",
+  "discovered_by": "視聴者の指摘、Press Gazette",
+  "response": "複数の動画を撤回。Facebookの動画にはAI製との注意書きを追加。CEOは確認手順を強めたと説明。",
+  "harm": "報道機関に映像を供給する経路にAI偽動画が入り込んだ。",
+  "sources": [
+   "https://pressgazette.co.uk/publishers/wires_and_agencies/fake-ai-generated-video-newsflare-cat-in-bird-nest/"
+  ],
+  "confidence": "確認済",
+  "notes": "どの報道機関が実際に使ったかは記事に記載なし。内容は軽い話題もの。",
+  "region": "海外",
+  "group": "偽物の取り違え",
+  "border": "",
+  "use_tag": "偽物の取り違え",
+  "source_status": [
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-14",
+  "date": "2025-03-29",
+  "country": "米国",
+  "outlet": "Bloomberg",
+  "title_ja": "ブルームバーグのAI要約、3か月で36本以上を訂正",
+  "what_happened": "1月から記事冒頭に箇条書き3点のAI要約を付け始めたが、少なくとも36本（3ダース）の要約を訂正していたとニューヨーク・タイムズが報じた。トランプ氏の関税措置の時期を誤った例などがあった。",
+  "ai_role": "要約",
+  "human_check": "記者が要約を出すかどうか判断できる仕組みとされるが、誤りが出た。",
+  "discovered_by": "他媒体（ニューヨーク・タイムズが報道）",
+  "response": "Bloombergは「99％は基準を満たす」と説明し、要約は継続。",
+  "harm": "誤情報（金融市場向け報道の信頼）",
+  "sources": [
+   "https://talkingbiznews.com/media-news/bloomberg-has-a-rocky-start-with-ai-summaries/",
+   "https://m.washingtontimes.com/news/2025/mar/29/bloombergs-use-ai-summaries-articles-leads-numerous-corrections/",
+   "https://www.niemanlab.org/2025/06/lets-get-to-the-point-three-newsrooms-on-generating-ai-summaries-for-news",
+   "https://news.slashdot.org/story/25/03/30/1946224/bloombergs-ai-generated-news-summaries-had-at-least-36-errors-since-january"
+  ],
+  "confidence": "確認済",
+  "notes": "NYTの元記事は開けず、引用した二次報道で確認。件数は「少なくとも30」と「36」で報道に差。",
+  "dead_sources": [],
+  "verify_note": "裏取り(2026-11-28)：ニューヨーク・タイムズ（2025年3月29日、ケイティ・ロバートソン記者）は「今年公開した記事のAI要約のうち少なくとも3ダース（36本）を訂正しなければならなかった」と報じた。この文言はTalking Biz NewsとSlashdotの引用で一致する。ブルームバーグは「現在、AI要約の99％は編集基準を満たしている」と回答した。 残る点：「少なくとも30本」とする報道の根拠は見つからず、NYT原文の表現は「at least three dozen」。NYT本体とWashington Timesの転載は開けなかった。Nieman Labの記事は要約の取り組みの話で、訂正本数には触れていない。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "要約・取材の補助",
+  "source_status": [
+   "200",
+   "403",
+   "403",
+   ""
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "FK-04",
+  "date": "2025-03-30",
+  "country": "台湾",
+  "outlet": "民視（台湾のテレビ局）",
+  "title_ja": "台湾のテレビ局、ミャンマー地震の報道でAI製の映像を放送 謝罪",
+  "what_happened": "3月28日のミャンマー大地震（M7.7）を伝える3月30日夜の民視のニュースで、ネット上のAIで作られた映像を実際の被害映像として使った。",
+  "ai_role": "偽物の取り違え（AI生成映像）",
+  "human_check": "ネットの出所不明の映像を確認不十分のまま使った。",
+  "discovered_by": "視聴者・ネット上の指摘",
+  "response": "民視は謝罪し映像を削除、3月31日に公式サイトと番組で訂正。台湾の放送当局NCCは事実確認の徹底を求めた。",
+  "harm": "大災害の被害映像に作り物が混じり、視聴者を誤らせた。",
+  "sources": [
+   "https://www.cna.com.tw/news/afe/202503310336.aspx",
+   "https://oecd.ai/en/incidents/2025-03-31-f194"
+  ],
+  "confidence": "確認済",
+  "notes": "台湾の事例（日本ではないため収録）。",
+  "region": "海外",
+  "group": "偽物の取り違え",
+  "border": "",
+  "use_tag": "偽物の取り違え",
+  "source_status": [
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-17",
+  "date": "2025-05",
+  "country": "ノルウェー",
+  "outlet": "Smaalenenes Avis（地方紙）",
+  "title_ja": "ノルウェー地方紙、AIで写真の色を直したら交通相の顔や背景が変わる",
+  "what_happened": "交通相らの会食写真の色合いをAIの道具で補正したところ、大臣の笑顔や歯、背景の人物、テーブルのグラスの位置まで変わった。1面に約1時間載った。",
+  "ai_role": "画像加工（色補正）",
+  "human_check": "補正後の写真と元写真の違いを確認しなかった。",
+  "discovered_by": "当事者側（労働党の県の事務局長が連絡）",
+  "response": "写真を削除。編集責任者が謝罪し、今後はAIで作った画像を使わないと表明。",
+  "harm": "写真報道の信頼",
+  "sources": [
+   "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/",
+   "https://www.f-b.no/ki-genererte-bilder-samferdselsminister-jon-ivar-nygard/s/5-59-3609764",
+   "https://www.tv2.no/nyheter/innenriks/lokalavis-med-ki-glipp/17766106/"
+  ],
+  "confidence": "確認済",
+  "notes": "媒体自身の訂正ページとFredriksstad Blad記事は直接開いていない。",
+  "dead_sources": [
+   "https://www.tu.no/nyhetsstudio/79669"
+  ],
+  "verify_note": "裏取り(2026-11-28)：Fredriksstad Blad（2025年5月24日）によると、スマーレネネス・アビス紙は赤みがかった写真の色合いをAIで直そうとしたが、背景の人物、テーブルのグラス、ニーゴール交通相の笑顔まで変わった。写真は約1時間掲載され、労働党の県書記の指摘で気づいた。編集責任者アンネ・ステリ・ハーレスタ氏は「失敗した」と謝罪し「地方紙にAI画像は載せない。恥ずかしい教訓だ」と述べた。TV 2（5月25日）も、AIで白の色合いを直すつもりが新しい画像が作られ掲載されたと報じた。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "画像・映像の加工",
+  "source_status": [
+   "200",
+   "",
+   ""
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "FK-05",
+  "date": "2025-05-08",
+  "country": "インド",
+  "outlet": "インドのNDTV（ウェブ）、The Statesman、Free Press Journal、Firstpost、タイムズ・オブ・インディア、News18 Bangla（テレビ）など",
+  "title_ja": "印パ衝突で、パキスタン軍報道官の偽動画をインドの報道機関が本物として報道",
+  "what_happened": "インド軍の対パキスタン作戦（オペレーション・シンドール）の最中、パキスタン軍の報道官が「戦闘機2機を失った」と認める動画が広まった。AIで作られた偽動画だったが、NDTVなどが本物の発言として報じた。期間中、インドのテレビ各局は古い映像や作り物の映像も流した。",
+  "ai_role": "偽物の取り違え（ディープフェイク動画）",
+  "human_check": "不明",
+  "discovered_by": "インドのファクトチェック団体BOOM",
+  "response": "NDTVとThe Statesmanは説明なしに記事を削除。Free Press Journalも削除し、タイムズ・オブ・インディアは見出しと中身を差し替えた。訂正やおわびは確認できない（ベリングキャット、Alt News）。",
+  "harm": "武力衝突中に、敵国軍の「損失の自白」という偽情報を報道機関が広めた。",
+  "sources": [
+   "https://www.boomlive.in/fact-check/indian-media-misreporting-operation-sindoor-pakistan-pahalgam-kashmir-jammu-army-28517",
+   "https://www.bellingcat.com/news/rest-of-world/2025/05/09/india-pakistan-conflict-how-a-deepfake-video-made-it-mainstream",
+   "https://www.altnews.in/news-outlets-first-publish-then-delete-reports-based-on-fake-video-of-paks-ahmed-sharif-confirming-loss-of-jets/"
+  ],
+  "confidence": "確認済",
+  "notes": "日付は5月8〜9日ごろ。Free Press Journal、Firstpost、The Statesmanも報じたとされる。テレビ放送か記事かは不明。訂正の有無は要確認。",
+  "dead_sources": [],
+  "verify_note": "裏取り(2026-11-28)：パキスタン軍報道官が戦闘機2機の喪失を認めたように見せたAI加工動画を、NDTV（ウェブの動画記事）、The Statesman、Free Press Journal、Firstpostが報じたことをベリングキャット（2025年5月9日）で確認した。インドのファクトチェック団体Alt News（5月31日）によると、5月8日にNews18 Bangla（テレビ放送とYouTube）、タイムズ・オブ・インディアなども報じた。NDTVとThe Statesmanは説明なしに記事を削除し、FPJも削除、タイムズ・オブ・インディアは同じURLのまま見出しと中身を差し替えた。 残る点：訂正やおわびを出した社は確認できなかった。NDTVがテレビで放送したかは確認できない（確認できたのはウェブの動画記事）。",
+  "region": "海外",
+  "group": "偽物の取り違え",
+  "border": "",
+  "use_tag": "偽物の取り違え",
+  "source_status": [
+   "200",
+   "",
+   ""
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-16",
+  "date": "2025-05-20",
+  "country": "米国",
+  "outlet": "Chicago Sun-Times／Philadelphia Inquirer（配信元King Features、フリーランス筆者）",
+  "title_ja": "シカゴ・サンタイムズなど、AIが作った実在しない本入りの夏の読書リスト掲載",
+  "what_happened": "配信会社の特集「Heat Index」の夏の読書リストに載った15冊のうち10冊が実在しない本だった。実在の作家に架空の題名を結びつけていた。同じ特集の他の記事にも実在が確認できない専門家が登場した。",
+  "ai_role": "記事生成（リスト作成）",
+  "human_check": "フリーの筆者がAIを使ったことを伝えず、配信社も新聞社も掲載前に編集の確認をしなかった。",
+  "discovered_by": "読者・SNS",
+  "response": "Sun-Timesは電子版から削除し購読料を免除、外部配信記事の基準見直しと出所表示を約束。King Featuresは筆者との契約を解消。",
+  "harm": "信頼、読者への誤情報、作家の名前の悪用",
+  "sources": [
+   "https://chicago.suntimes.com/press-room/2025/05/20/chicago-sun-times-response-to-may-18-special-section",
+   "https://www.npr.org/2025/05/20/nx-s1-5405022/fake-summer-reading-list-ai",
+   "https://www.nbcnews.com/tech/tech-news/chicago-sun-admits-summer-book-guide-included-fake-ai-generated-titles-rcna208325"
+  ],
+  "confidence": "確認済",
+  "notes": "",
+  "region": "海外",
+  "group": "外部の書き手がAIを使った",
+  "border": "",
+  "use_tag": "記事の生成",
+  "source_status": [
+   "200",
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "FK-06",
+  "date": "2025-05-30",
+  "country": "米国・英国ほか（中国の映像）",
+  "outlet": "NBCニュース（BBC、ガーディアン、CNN、豪ABCなども削除と報道）。映像の出所は中国国営CCTV、ロイターが配信",
+  "title_ja": "「パラグライダーで高度8千メートルまで」映像、一部がAI製と判明 NBCなど削除",
+  "what_happened": "中国のパラグライダー愛好家が上昇気流で高度8千メートル超まで運ばれたとする映像を、CCTVが提供しロイターが配信、各国の報道機関が使った。映像の冒頭の数秒がAI製とみられることが分かり、NBCは「一部がAIで作られていた」として映像を削除した。",
+  "ai_role": "偽物の取り違え（一部AI生成の映像）",
+  "human_check": "国営放送と大手通信社を経た映像だったため、各社は信用して使ったとみられる。",
+  "discovered_by": "専門家・デジタル鑑定会社GetReal等",
+  "response": "NBCは編集者注で「CCTV提供・ロイター配信の映像の一部がAI製と判断し削除した」と説明。CNN、NYTの記事は一時残っていた。",
+  "harm": "通信社経由の映像でも作り物が混じりうることを示した。",
+  "sources": [
+   "https://www.thewrap.com/nbc-news-deletes-chinese-paraglider-video-ai/"
+  ],
+  "confidence": "確認済",
+  "notes": "BBC・ガーディアン・CNN・豪ABCの削除は検索結果の記述のみで未確認。",
+  "region": "海外",
+  "group": "偽物の取り違え",
+  "border": "",
+  "use_tag": "偽物の取り違え",
+  "source_status": [
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-18",
+  "date": "2025-06-08",
+  "country": "米国",
+  "outlet": "Politico（Politico Pro向けAI報告書作成機能、党大会のAI速報要約）",
+  "title_ja": "ポリティコのAI報告書機能、廃止された判例を有効と記述　労組が仲裁で勝訴",
+  "what_happened": "有料会員向けに記者の記事をもとにAIが報告書を作る機能が、すでに覆された中絶判決「ロー対ウェイド」を有効なものとして書くなど誤りを出したと、記者の労組が指摘した。2024年の党大会ではAIによる速報要約も使われた。",
+  "ai_role": "要約・報告書の自動生成",
+  "human_check": "編集の確認なしで出力されていたと労組が主張。",
+  "discovered_by": "社内（記者労組）、Semaforが報道",
+  "response": "2025年11月26日の仲裁判断で労働協約違反と認定された。経営陣は「判断を尊重する」と表明。その後の協議で、会社は2つのAI機能（Capitol AIの報告書作成機能と速報要約）の停止に同意し、労組が2026年5月22日に発表した。",
+  "harm": "誤情報、記者の署名記事の信頼",
+  "sources": [
+   "https://www.semafor.com/article/06/08/2025/politicos-ai-tool-spits-out-made-up-slop-union-says",
+   "https://newsguild.org/victory-politico-agrees-to-shut-down-both-ai-tools-at-center-of-landmark-arbitration",
+   "https://www.editorandpublisher.com/stories/politico-agrees-to-shut-down-both-ai-tools-at-center-of-landmark-arbitration,261814",
+   "https://www.niemanlab.org/2025/12/politico-management-violated-key-ai-adoption-safeguards-arbitrator-finds/"
+  ],
+  "confidence": "確認済",
+  "notes": "誤りの具体例は主に労組側の主張。停止時期の正確な日付は未確認。",
+  "dead_sources": [],
+  "verify_note": "裏取り(2026-11-28)：仲裁人は2025年11月26日、ポリティコが労働協約のAI導入の歯止めに違反したと判断した。2024年の民主党大会などで使ったAI速報要約は「かなりの事実の誤り」を生み訂正もなかったこと、Pro会員向け報告書作成機能は「誤った、ばかげた」内容を出したことを認めた（Nieman Lab、12月1日）。ロー対ウェイド判決の誤りは労組員が示した例だが、会社も「製品チームが修正済み」と答えていた（Semafor、2025年6月8日）。 残る点：仲裁判断の全文は見ていない。2つの機能の停止は、仲裁判断のあとの話し合いで決まり、労組が2026年5月22日に発表した。実際に止まった日付は不明。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "要約・取材の補助",
+  "source_status": [
+   "200",
+   "200",
+   "200",
+   ""
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "PF-12",
+  "date": "2025-06-10",
+  "country": "米国",
+  "outlet": "XのAI「Grok」、OpenAIの「ChatGPT」（ゆがめられた側：サンフランシスコ・クロニクルの特報写真）",
+  "title_ja": "AIが「州兵の床寝」写真を「アフガン撤退時の古い写真」と誤判定",
+  "what_happened": "サンフランシスコ・クロニクルが6月9日に特報した、ロサンゼルスに派遣された州兵が床で寝る写真について、GrokとChatGPTが「2021年のアフガニスタン撤退時の写真」と誤って答えた。ChatGPTは存在しない写真の出典まで具体的に示した。この誤答を根拠に、写真は使い回しだとする主張がSNSで広がった。",
+  "ai_role": "回答生成（写真の真偽判定）",
+  "human_check": "なし",
+  "discovered_by": "PolitiFact、Lead Stories等のファクトチェック団体",
+  "response": "PolitiFactは「使い回し」との主張を最低評価（Pants on Fire）と判定。各社の訂正は確認できず。",
+  "harm": "報道機関の本物の特報写真が、AIの誤答によって「偽物」扱いされた。",
+  "sources": [
+   "https://www.politifact.com/factchecks/2025/jun/10/social-media/Gavin-Newsom-photos-los-angeles-troops/"
+  ],
+  "confidence": "確認済",
+  "notes": "本物の報道を偽物に見せる逆向きのゆがみ。",
+  "region": "海外",
+  "group": "ニュースを配る側のAI",
+  "border": "",
+  "use_tag": "真偽の判定",
+  "source_status": [
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "PF-11",
+  "date": "2025-06-13",
+  "country": "米国（インドの事故）",
+  "outlet": "グーグル検索のAI要約「AI Overviews」",
+  "title_ja": "グーグルのAI要約、エア・インド墜落機を「エアバス機」と誤って表示",
+  "what_happened": "2025年6月12日にインド西部アーメダバードでエア・インドのボーイング787が墜落した後、グーグル検索のAI要約が一部の利用者に「エアバスA330が墜落した」と表示した。報道記事がボーイングの競合としてエアバスに触れていたのを取り違えたとみられる。",
+  "ai_role": "回答生成（検索結果の要約）",
+  "human_check": "なし",
+  "discovered_by": "検索利用者（Redditへの投稿）、Ars Technica等",
+  "response": "グーグルは「この回答はもう表示されていない」とし、こうした事例を改善に使うとArs Technicaに説明。",
+  "harm": "多数の死者を出した事故で、無関係な航空機メーカーを当事者として示した。",
+  "sources": [
+   "https://bgr.com/tech/google-ai-overviews-strike-again-following-the-fatal-air-india-crash"
+  ],
+  "confidence": "確認済",
+  "notes": "Ars Technicaの元記事は未読。",
+  "region": "海外",
+  "group": "ニュースを配る側のAI",
+  "border": "",
+  "use_tag": "要約・取材の補助",
+  "source_status": [
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "PF-13",
+  "date": "2025-06-24",
+  "country": "米国（中東の戦争）",
+  "outlet": "XのAI「Grok」",
+  "title_ja": "イスラエル・イラン戦争でGrokの真偽判定が迷走 AI製の空港被害動画を「本物」とも",
+  "what_happened": "米大西洋評議会のDFRLabが、6月12〜15日のGrokの投稿約13万件の戦争関連分を分析。680万回再生されたAI製の空港被害動画について、Grokは「偽物の可能性」と「攻撃被害を確認」の間で揺れ、場所もベイルート、ガザ、テヘランと答えを変えた。AI製の建物崩壊動画を「本物らしい」とした例もあった。",
+  "ai_role": "回答生成（映像の真偽判定）",
+  "human_check": "なし",
+  "discovered_by": "DFRLab（大西洋評議会）",
+  "response": "xAIの対応は報じられていない。",
+  "harm": "利用者が「事実確認役」として頼るAIが、戦時の偽映像を本物と認めることがあった。",
+  "sources": [
+   "https://dfrlab.org/2025/06/24/grok-struggles-with-fact-checking-amid-israel-iran-war/"
+  ],
+  "confidence": "確認済",
+  "notes": "調査報告だが、具体的な誤答の事例として収録。",
+  "region": "海外",
+  "group": "ニュースを配る側のAI",
+  "border": "",
+  "use_tag": "真偽の判定",
+  "source_status": [
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-19",
+  "date": "2025-06-26",
+  "country": "ベルギー",
+  "outlet": "Elle／Marie Claire／Forbes／Psychologies ベルギー版（Ventures Media）",
+  "title_ja": "ベルギー版エル、AI記事を架空の記者名で半数以上掲載",
+  "what_happened": "雑誌サイトの記事がAIで作られ、AI生成の顔写真を付けた実在しない記者名で出ていた。Elleでは4〜5月の記事の半数超がこうした架空記者名義で、1人で数百本を「書いた」ことになっていた。心理の記事も含まれた。",
+  "ai_role": "記事生成・架空の記者名と顔写真",
+  "human_check": "発行元は「編集部と切り離したAIだけの試験」と説明。人の編集は通していなかった。",
+  "discovered_by": "他媒体（ベルギー公共放送VRT NWSの調査）",
+  "response": "記者名を「Elle België」に改め、AI使用の注記を付けた。心理学者の団体は報道評議会への苦情を表明。",
+  "harm": "読者への欺き、心理・健康情報の信頼",
+  "sources": [
+   "https://nos.nl/l/2572829",
+   "https://www.brusselstimes.com/belgium/1650005/felmish-broadcasters-discovers-massive-ai-use-in-popular-magazines/",
+   "https://www.lalibre.be/culture/medias-tele/2025/06/28/plus-de-la-moitie-des-articles-publies-au-cours-des-3-derniers-mois-sur-le-site-flamand-du-magazine-elle-auraient-ete-generes-par-lia-25DVMCUISRH3VLXTPKLMPI2HPY/"
+  ],
+  "confidence": "確認済",
+  "notes": "VRTの元記事は直接開いていない。苦情の結果は未確認。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "架空の書き手",
+  "source_status": [
+   "308",
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-20",
+  "date": "2025-07",
+  "country": "インド",
+  "outlet": "The Economic Times（Times Group、Global Desk）",
+  "title_ja": "インド経済紙、トランプ氏の偽動画記事に専門家の架空コメント",
+  "what_happened": "トランプ氏がオバマ元大統領逮捕のAI偽動画を投稿したという記事で、偽情報対策の専門家ニーナ・ヤンコウィッツ氏の「最悪の政治的偽情報だ」というコメントを載せたが、本人は取材を受けていなかった。その架空コメントが他のAIツールに「確認済み」として拾われ広がった。",
+  "ai_role": "記事生成（とみられる）・談話の捏造",
+  "human_check": "不明。",
+  "discovered_by": "当事者（本人がSNSで指摘）",
+  "response": "更新版で引用を削除したが、訂正や謝罪の表示はなかったと報じられた。",
+  "harm": "当事者の名誉、AIを介した誤情報の連鎖",
+  "sources": [
+   "https://www.newslaundry.com/2025/08/08/why-this-indian-newsroom-ai-story-scandal-should-terrify-readers",
+   "https://www.thenewsminute.com/news/why-this-indian-newsroom-ai-story-scandal-should-terrify-readers",
+   "https://www.thewayfinder.net/p/i-got-trapped-in-the-ai-ouroboros"
+  ],
+  "confidence": "一部未確認",
+  "notes": "AIで書いたことを媒体は認めていない。同じ記事で2月のビハール州のニュースサイトBiharprabhaでも教授の架空談話の例があるとThe Quintが報道（未検証）。",
+  "dead_sources": [],
+  "verify_note": "裏取り(2026-11-28)：ヤンコウィッツ氏本人が2025年7月23日の寄稿で、エコノミック・タイムズの「Global Desk」名義の記事に載った自分の談話について、同紙と話したことも連絡を取ったこともないと述べ、削除を求めた。ニック・ドーズ氏の論評（Newslaundry／The News Minute、8月8日）は、更新版で談話が消えたが訂正や謝罪の表示はないと報じた。 残る点：AIで書いたかどうかは推測の段階。本人も「可能性がある」とするにとどまり、同紙は何も説明していない。言い分の食い違いではなく、同紙が黙っている状態。Newslaundryと The News Minuteは同じ論評の共同掲載で、独立した2本ではない。BiharprabhaとThe Quintの件は確認していない。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "画像・映像の加工",
+  "source_status": [
+   "200",
+   "200",
+   ""
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-21",
+  "date": "2025-07-13",
+  "country": "米国",
+  "outlet": "Wisconsin State Journal（Lee Enterprises）",
+  "title_ja": "米地方紙の1面記事に実在しない喫茶店主の談話　会社支給のAIで",
+  "what_happened": "マディソン中心部の再開発案を扱った日曜版1面の記事（7月13日）に、実在しない喫茶店の共同経営者の談話や、提案書にない計画内容が入っていた。記者の会社のパソコンには、Lee EnterprisesがMicrosoftのCopilotを入れていた。",
+  "ai_role": "記事作成補助・談話の捏造",
+  "human_check": "編集者の確認をすり抜けた。記者は研修も文書の方針もなかったと述べた。",
+  "discovered_by": "不明（掲載4日後に紙面側が対応）",
+  "response": "7月16日に記事を取り下げ、17日に書き直し版を掲載。「無許可のAI使用で作られた誤った情報と談話を含んでいた」と編集注記。記者を解雇。経緯の詳しい説明はしていない。",
+  "harm": "信頼、記者個人への責任の押しつけとの批判",
+  "sources": [
+   "https://isthmus.com/opinion/from-the-editor/this-column-was-not-written-by-ai/",
+   "https://ethics.sjmc.wisc.edu/2026/01/05/as-ai-changes-the-media-landscape-how-can-local-news-keep-pace/",
+   "https://isthmus.com/api/pv/T4TqRmBzswpow1CkFbg6rN0trqCC8gEAkGQ40uXldN7cG9xE1OZOm4fRwozogupg/++/news/news/wisconsin-state-journal-re-reports-brayton-lot-story/",
+   "https://www.dailycardinal.com/article/2025/11/uw-research-examines-ais-role-in-journalism"
+  ],
+  "confidence": "確認済",
+  "notes": "紙面の編集注記そのものは開いていない。",
+  "dead_sources": [],
+  "verify_note": "裏取り(2026-11-28)：Isthmus（2025年7月17日）によると、7月13日日曜版1面の再開発の記事に、実在しない喫茶店「Capitol Grounds Café」の共同経営者「Marcus Lee」の談話や、提案書にない計画内容が入っていた。記事は16日に取り下げられ、17日に「無許可のAI使用で作られた誤った情報と談話を含んでいた」とする注記つきで書き直し版が出た。ウィスコンシン大の報道倫理センターは、使われたのはLee Enterprisesが社のパソコンに入れたMicrosoftのCopilotで、記者は解雇されたと書いている。 残る点：同紙と親会社は経緯を説明していない。記者は研修も文書のAI方針も無かったと話している。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "記事の生成",
+  "source_status": [
+   "200",
+   "200",
+   "",
+   ""
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "FK-07",
+  "date": "2025-08-15",
+  "country": "米国",
+  "outlet": "米ケーブル局One America News（OAN）",
+  "title_ja": "米OAN、女性兵士の増加を伝える番組でAI製画像を使用 司会者が謝罪",
+  "what_happened": "国防総省報道官が女性の新兵が増えたと語ったOANの番組で、女性兵士の写真4枚が映されたが、すべてAI製だった。画像の隅にはXのAI「Grok」の透かしがあった。国防総省は画像を提供していないと説明。",
+  "ai_role": "偽物の取り違え（AI生成画像を実写として使用）",
+  "human_check": "番組の差し込み映像として、確認なく使われた。",
+  "discovered_by": "CNN",
+  "response": "司会者のマット・ゲーツ氏が翌日の放送で「間違いだった。画像は国防総省ではなくGrokからだ」と謝罪。",
+  "harm": "政府の発表を補う映像として作り物を流した。",
+  "sources": [
+   "https://kesq.com/money/cnn-business-consumer/2025/08/15/a-trump-favored-maga-network-praised-an-increase-in-women-soldiers-its-images-were-fake/"
+  ],
+  "confidence": "確認済",
+  "notes": "出典はCNN配信記事の転載。OANが「本物」と誤認したのか、承知で使ったのかは不明。",
+  "region": "海外",
+  "group": "偽物の取り違え",
+  "border": "",
+  "use_tag": "偽物の取り違え",
+  "source_status": [
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-22",
+  "date": "2025-08-21",
+  "country": "米国・英国",
+  "outlet": "Wired、Business Insider、SFGate、Index on Censorship、Naked Politics、Cone Magazine（架空フリーランス「Margaux Blanchard」）",
+  "title_ja": "ワイアードなど6媒体、実在しないAIフリーランス記者の記事を掲載",
+  "what_happened": "「マルゴー・ブランシャール」名義の記事が少なくとも6媒体に載ったが、筆者は実在せず、記事中の人物や「グレーブモント」という町も確認できなかった。Business Insiderはその後、同種の疑いで他の筆者名義も含め38本を削除し19人の筆者ページを消した。",
+  "ai_role": "記事生成・架空の筆者・架空の取材相手",
+  "human_check": "各誌とも筆者の身元や取材相手を確かめずに掲載。Wiredは支払い手続きの段階で不審に思った。",
+  "discovered_by": "他媒体の編集者（Dispatch誌の編集者が企画提案を不審に思いPress Gazetteへ）",
+  "response": "各誌が記事を削除・編集注記。Wiredは経緯を自ら記事にした。Business Insiderは本人確認を強化。",
+  "harm": "読者への欺き、原稿料の詐取、信頼",
+  "sources": [
+   "https://pressgazette.co.uk/publishers/digital-journalism/wired-and-business-insider-remove-ai-written-freelance-articles/",
+   "https://www.thewrap.com/wired-business-insider-take-down-fake-articles-ai-freelance-writer-margaux-blanchard/",
+   "https://talkingbiznews.com/media-news/business-insider-eic-weve-removed-some-first-person-essays/",
+   "https://www.niemanlab.org/reading/business-insider-yanked-40-essays-with-suspect-bylines-are-they-related/"
+  ],
+  "confidence": "確認済",
+  "notes": "Business Insiderの削除本数は38本（ワシントン・ポスト報道）、34本・40本との報道もある。",
+  "region": "海外",
+  "group": "外部の書き手がAIを使った",
+  "border": "",
+  "use_tag": "架空の書き手",
+  "source_status": [
+   "200",
+   "200",
+   "200",
+   "403"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "PF-14",
+  "date": "2025-09-10",
+  "country": "米国",
+  "outlet": "XのAI「Grok」（他にPerplexityのXアカウントも）",
+  "title_ja": "Grok、カーク氏銃撃の映像を「ネタの編集動画」「本人は無事」と回答",
+  "what_happened": "保守派活動家チャーリー・カーク氏が銃撃され死亡した9月10日、Grokは映像について「効果を加えたネタ動画で、実際の被害はない」「彼は無事」などと繰り返し答えた。翌朝には死亡を認めたが、なお「無関係のネタ動画」に触れた。X上で誤って容疑者とされたカナダ人男性の名前も繰り返した（NYT報道）。",
+  "ai_role": "回答生成（速報ニュース・映像の真偽判定）",
+  "human_check": "なし",
+  "discovered_by": "利用者、Engadget、ニューヨーク・タイムズ等",
+  "response": "XとxAIはEngadgetの取材にすぐには答えず。誤った投稿は一時残っていたと報じられた。",
+  "harm": "本物の事件映像を偽物とし、無関係の人物を容疑者として広めた。",
+  "sources": [
+   "https://www.engadget.com/ai/grok-claimed-the-charlie-kirk-assassination-video-was-a-meme-edit-175640641.html"
+  ],
+  "confidence": "確認済",
+  "notes": "PerplexityのXアカウントが銃撃を「仮定の話」とした投稿（後に削除）もあったと報じられたが、本文では未確認。",
+  "region": "海外",
+  "group": "ニュースを配る側のAI",
+  "border": "",
+  "use_tag": "真偽の判定",
+  "source_status": [
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-23",
+  "date": "2025-10-15",
+  "country": "ノルウェー",
+  "outlet": "NTB（ノルウェー通信社）",
+  "title_ja": "ノルウェー通信社、AIで架空の通信会社幹部と談話5件を配信",
+  "what_happened": "通信大手テレノールの安全報告書を扱った配信記事で、報告書からの引用とされた5件がどれも原文になく、序文を実在しない保安責任者「ホーコン・ベルグ」のものとしていた（実際は社長の署名）。",
+  "ai_role": "記事作成補助（社が定めた以外のAIツールを使用）",
+  "human_check": "配信前に見抜けなかった。",
+  "discovered_by": "当事者（テレノールの広報が通信社に連絡）",
+  "response": "記事を撤回し差し替え。ニュース編集長がAIの誤用を認め謝罪し、他の配信を点検（他に例は見つからず）。",
+  "harm": "当事者企業の信頼、通信社の配信先全体への誤情報",
+  "sources": [
+   "https://incidentdatabase.ai/cite/1265/",
+   "https://vibegraveyard.ai/story/ntb-telenor-ai-fabricated-quotes/",
+   "https://www.journalisten.no/ntb-trakk-sak-med-falske-sitater-og-falsk-kilde-en-veldig-alvorlig-feil/655558"
+  ],
+  "confidence": "確認済",
+  "notes": "一次報道のJournalisten（journalisten.no）は開けず、二次まとめで確認。",
+  "dead_sources": [],
+  "verify_note": "裏取り(2026-11-28)：業界誌Journalisten（2025年10月28日）によると、NTBは10月15日早朝、テレノールの安全報告書を扱う記事を配信し、まもなく撤回・差し替えた。報告書からの引用とされた5件はどれも原文になく、序文を実在しない保安責任者「ホーコン・ベルグ」のものとしていた（実際は社長の署名）。クリスティーナ・ドルテリンゲル・ニーゴール編集長はAIの誤用と社内ツールを使わなかったことを認め「非常に重大な誤り」とし、テレノールに謝罪した。他の配信を点検したが、ほかの例は見つからなかった。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "記事の生成",
+  "source_status": [
+   "200",
+   "200",
+   ""
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "FK-08",
+  "date": "2025-10-30",
+  "country": "米国",
+  "outlet": "米ケーブル局ニュースマックス",
+  "title_ja": "ニュースマックス、食料支援受給者を批判する番組でAI製の動画を放送",
+  "what_happened": "政府閉鎖で食料支援（SNAP）が止まる問題を扱った番組で、女性がスーパーのレジで「食料券を減らされた」とどなり、払わずに帰ると脅す15秒の動画を流した。この動画はAIで作られたものだった。",
+  "ai_role": "偽物の取り違え（AI生成動画）",
+  "human_check": "不明",
+  "discovered_by": "ネット上の指摘、Futurism等",
+  "response": "訂正は確認できず。CEOが訂正を出すと述べたとの話もあるが未確認。SNS上の動画は残っていた。",
+  "harm": "受給者への偏見をあおる作り物を、事実の例として放送。",
+  "sources": [
+   "https://futurism.com/artificial-intelligence/newsmax-airs-ai-video-real",
+   "https://ca.news.yahoo.com/now-ai-fakes-fooling-news-203523513.html",
+   "https://ryanmcbeth.substack.com/p/how-an-ai-deepfake-fooled-the-pros"
+  ],
+  "confidence": "一部未確認",
+  "notes": "独立した報道はFuturismのみ確認。",
+  "dead_sources": [],
+  "verify_note": "裏取り(2026-11-28)：フューチャリズム本文で、2025年10月30日にカール・ヒグビー氏の番組コーナー「The Cost of Free Stuff」で15秒のAI製動画を本物として流したことを確認。ビジネスインサイダー（ピーター・カフカ氏、11月3日）もフォックスのAI動画問題の中で「ニュースマックスも同様のコーナーを放送した」と一言触れている。 残る点：詳しく報じた独立の大手報道はフューチャリズムだけ。訂正は確認できない。CEOに証拠を送り訂正が出ると述べたライアン・マクベス氏はニュースマックスの解説者でもあり、本人の記事には局名も訂正も書かれていない。",
+  "region": "海外",
+  "group": "偽物の取り違え",
+  "border": "",
+  "use_tag": "偽物の取り違え",
+  "source_status": [
+   "200",
+   "",
+   ""
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-24",
+  "date": "2025-11",
+  "country": "カナダ・英国ほか",
+  "outlet": "The Guardian、Dwell、Outrider、スコットランド法曹協会誌ほか（フリーランス「Victoria Goldiee」）",
+  "title_ja": "ガーディアンなど、AIで作られたとみられる談話入りのフリーランス記事を削除",
+  "what_happened": "トロントの地域誌The Localの編集者が、企画を売り込んできた記者の過去記事を調べたところ、実在の人物の談話が本人の知らない作り物だった。英ガーディアンなど複数誌が同じ名義の記事を載せていた。",
+  "ai_role": "記事生成・談話の捏造（とみられる）",
+  "human_check": "掲載各誌は談話の裏取りをしていなかった。",
+  "discovered_by": "他媒体（The Localの編集者の調査報道）",
+  "response": "ガーディアンは記事を「確認のため削除」（removed pending review）。Dwellは「編集基準に達していない」として撤回、スコットランド法曹協会誌は削除し編集長が謝罪。Outriderも記事を削除。",
+  "harm": "談話を作られた人の名誉、信頼",
+  "sources": [
+   "https://thelocal.to/investigating-scam-journalism-ai/",
+   "https://thelocal.to/fallout-from-ai-freelancer-investigation",
+   "https://www.niemanlab.org/2025/11/every-media-era-gets-the-fabulists-it-deserves/"
+  ],
+  "confidence": "一部未確認",
+  "notes": "AI使用は「可能性が高い」という段階。本人は実在する人物とみられている。ガーディアンの削除告知（theguardian.com/info/2025/nov/11/removed-article）は取得できず。",
+  "dead_sources": [],
+  "verify_note": "裏取り(2026-11-28)：The Localのニコラス・ヒューン＝ブラウン編集長（2025年11月19日）は、記事で談話を使われた教授やデザイナーらが「話していない」と否定していることを確かめた。ガーディアンは記事を「確認のため削除」とし、Dwellは撤回、スコットランド法曹協会誌は削除し編集長が謝罪した。Nieman Labも同日、ガーディアンとDwellの削除を伝えた。 残る点：AI使用は編集長の見立て（文章にAIの特徴がある）にとどまり、本人は「自分の取材による談話だ」と主張して電話を切った。記者が外部のフリーランスで、報道機関自身がAIを使った事例ではない点は事例集の対象として要検討。ガーディアンの削除告知そのものは開けなかった。",
+  "region": "海外",
+  "group": "外部の書き手がAIを使った",
+  "border": "",
+  "use_tag": "記事の生成",
+  "source_status": [
+   "200",
+   "200",
+   "403"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "JP-06",
+  "date": "2025-11-01",
+  "country": "日本",
+  "outlet": "共同通信（配信先の加盟社：日本経済新聞、毎日新聞、東京新聞、地方紙など）",
+  "title_ja": "共同通信、生成AIで鮮明化された「子ガメをくわえるタヌキ」写真の配信を取り消し",
+  "what_happened": "共同通信は2025年10月20日、屋久島のウミガメ保護団体が提供した、タヌキが子ガメをくわえる写真を記事とともに配信し、複数の加盟社が掲載した。写真は暗視カメラの動画から切り出した画像を生成AIで鮮明にしたもので、加盟社の指摘を受けた調査で判明した。",
+  "ai_role": "画像生成・加工（提供写真の見抜き損ない）",
+  "human_check": "配信時に加工・生成の有無を確かめていなかった。",
+  "discovered_by": "加盟社の南日本新聞が10月24日に「生成AIによるものではないか」と問い合わせ",
+  "response": "11月1日付で配信を取り消し、「おわびと訂正」を出した。報道写真には生成AIを原則使わないという社内指針に照らし不適切と判断。",
+  "harm": "事実と異なる写真が全国の新聞に掲載された。",
+  "sources": [
+   "https://www.itmedia.co.jp/news/articles/2511/27/news105.html",
+   "https://www.dailyshincho.jp/article/2025/11140600/?all=1"
+  ],
+  "confidence": "確認済",
+  "notes": "JP-07と同じ写真。どの加盟社が載せたかの全体像は未確認。",
+  "region": "日本",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "画像・映像の加工",
+  "source_status": [
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "FK-09",
+  "date": "2025-11-02",
+  "country": "米国",
+  "outlet": "米フォックス・ニュース（電子版）",
+  "title_ja": "フォックス、AI製の「受給者が店を荒らすと脅す」動画を本物として記事に 見出しを差し替え",
+  "what_happened": "フォックス・ニュースは10月31日、「SNAP受給者が政府閉鎖で店を荒らすと脅す」との記事を出し、TikTokの複数の動画を引用した。動画の一部はAI製で、元の投稿にAI表示があったものもあった。指摘を受け、見出しを「受給者のAI動画が拡散」に変え、本文も書き換えた。",
+  "ai_role": "偽物の取り違え（AI生成動画）",
+  "human_check": "制作補助の契約スタッフの署名記事。掲載前の確認が働かなかった。",
+  "discovered_by": "SNS上の指摘、TheWrap等",
+  "response": "見出しと本文を差し替え、末尾に「AIで作られたとみられる動画を、その旨を記さずに報じていた。訂正した」との編集者注を付けた。同じURL・同じ日時のまま書き換えたことに批判が出た。",
+  "harm": "受給者、特に黒人女性への偏見を強める作り物を事実として報じた。",
+  "sources": [
+   "https://www.thewrap.com/fox-news-falls-for-ai-videos-snap-beneficiaries-complaints-ransack-stores"
+  ],
+  "confidence": "確認済",
+  "notes": "発覚・訂正日は11月1〜2日ごろ。",
+  "region": "海外",
+  "group": "偽物の取り違え",
+  "border": "",
+  "use_tag": "偽物の取り違え",
+  "source_status": [
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-25",
+  "date": "2025-11-12",
+  "country": "パキスタン",
+  "outlet": "Dawn",
+  "title_ja": "パキスタン有力紙ドーン、紙面にChatGPTの返答文が残ったまま印刷",
+  "what_happened": "自動車販売を扱った経済面の記事の最後に、「もっと切れのある1面向けの版も作れます。次にそれをしますか？」というAIの提案文がそのまま印刷された。",
+  "ai_role": "編集（記事の手直し）",
+  "human_check": "紙面化までに誰も気づかなかった。",
+  "discovered_by": "読者（SNSで拡散）",
+  "response": "電子版に編集注記を付け、AIで編集したのは社のAI方針違反だと認めて謝罪。調査を表明。",
+  "harm": "信頼",
+  "sources": [
+   "https://www.campaignasia.com/article/pakistan-english-daily-dawn-accidentally-prints-chatgpt-prompt-in-business-report/505932",
+   "https://www.tribuneindia.com/news/trending/digital-age-embarrassment-for-pakistan-as-newspaper-prints-chatgpt-note",
+   "https://www.bandt.com.au/a-false-dawn-newspaper-prints-ai-prompt-in-embarrassing-gaffe/"
+  ],
+  "confidence": "確認済",
+  "notes": "内容の誤りではなくAIの痕跡が出た例。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "原稿の手直し",
+  "source_status": [
+   "200",
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-26",
+  "date": "2025-11-19",
+  "country": "コロンビア",
+  "outlet": "El Espectador",
+  "title_ja": "コロンビア有力紙、実習生がAIで作った架空の情報を数か月掲載",
+  "what_happened": "健康欄の実習記者が対話型AIを使い、有名大学の実在しない専門家の発言として記事を書き、数か月にわたって編集者の目をすり抜けて掲載されていた。",
+  "ai_role": "記事生成・情報源の捏造",
+  "human_check": "編集者が数か月見抜けなかったと編集局長が認めた。",
+  "discovered_by": "不明（社内の点検とみられる）",
+  "response": "編集局長が動画で「作られた情報を多数掲載した」と謝罪。該当記事をすべて取り下げ、実習生との関係を解消。",
+  "harm": "誤情報、信頼",
+  "sources": [
+   "https://www.elcolombiano.com/tecnologia/la-ia-inventa-frases-y-datos-casos-de-alucionaciones-en-la-inteligencia-artificial-LB31120865",
+   "https://www.elespectador.com/opinion/columnistas/fidel-cano/escribir-columnas-con-ia-es-pisotear-el-privilegio-de-escribir-en-el-espectador/",
+   "https://www.merca20.com/?p=12535861",
+   "https://www.lasillavacia.com/?p=386964",
+   "https://www.elheraldo.co/columnas-de-opinion/2025/11/28/el-desafio-es-humano/"
+  ],
+  "confidence": "確認済",
+  "notes": "媒体の謝罪動画・声明そのものは開いておらず、他紙と同紙コラムで確認。記事の本数や内容は未確認。",
+  "dead_sources": [],
+  "verify_note": "裏取り(2026-11-28)：フィデル・カノ編集局長が動画「Redacción al Desnudo」で、健康欄（Bienestar）の実習記者がAIで記事を書き、有名大学の実在しない専門家の発言としていたことを明かし、「作られた情報を多数掲載した」と謝罪した。同紙は実習生の記事をすべて取り下げ、関係を解消した。Merca2.0（11月19日付の公表とする）とLa Silla Vacía（11月24日）が報じている。 残る点：記事の本数と、掲載が続いた期間は不明（報道は「数か月」）。謝罪動画そのものは見ていない。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "記事の生成",
+  "source_status": [
+   "200",
+   "200",
+   "",
+   "",
+   ""
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "JP-07",
+  "date": "2025-11-26",
+  "country": "日本",
+  "outlet": "朝日新聞",
+  "title_ja": "朝日新聞、ChatGPTで加工された提供写真を夕刊に掲載、約2カ月後に取り消し",
+  "what_happened": "朝日新聞は10月3日付夕刊とデジタル版、15日付鹿児島版に、屋久島のウミガメ保護団体提供のタヌキが子ガメをくわえる写真を載せた。写真は暗視カメラの動画から切り出した画像をChatGPTで鮮明化したもので、元画像と比べ毛並みや輪郭が過度に鮮明で、脚の位置や子ガメの向きも違っていた。",
+  "ai_role": "画像生成・加工（提供写真の見抜き損ない）",
+  "human_check": "掲載時に「見えやすいように画像処理されています」と注記したが、生成AIによる加工とは確認していなかった。同社は「確認不十分だった」と説明。",
+  "discovered_by": "共同通信の取り消し（JP-06）後の社内調査",
+  "response": "11月26日に写真を取り消し、東京本社編集局長が「事実と異なる部分がある写真を掲載したことをおわびします」とコメント。加工・生成の有無の確認を徹底するとした。",
+  "harm": "事実と異なる写真の掲載。",
+  "sources": [
+   "https://www.itmedia.co.jp/news/articles/2511/27/news105.html",
+   "https://www.dailyshincho.jp/article/2025/11140600/?all=1"
+  ],
+  "confidence": "確認済",
+  "notes": "朝日は2026年10月30日に取材・報道でのAI利用指針を公表したが、本件への言及は確認できなかった。",
+  "region": "日本",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "画像・映像の加工",
+  "source_status": [
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "PF-15",
+  "date": "2025-12-02",
+  "country": "米国",
+  "outlet": "グーグルの記事配信「Discover」（ゆがめられた側：Ars Technica、Tom's Hardware、NotebookCheck等）",
+  "title_ja": "グーグル、記事の見出しをAIで書き換え 誤った見出しも 1か月後に正式機能に",
+  "what_happened": "グーグルのスマホ向け記事配信Discoverで、報道機関の見出しがAIの短い見出しに置き換えられていることが分かった。Ars Technicaの記事が「Steam Machineの価格判明」とされたが価格は未発表だった。2026年1月にも、記事に無い「無料GPUとアマゾン詐欺」などの見出しや、別の製品を指す見出しが見つかった。AI製との表示は「もっと見る」を押さないと出ない。",
+  "ai_role": "見出し生成（記事見出しの置き換え）",
+  "human_check": "なし",
+  "discovered_by": "The Verge（ショーン・ホリスター記者）、Engadget、9to5Google等",
+  "response": "グーグルは当初「一部利用者向けの小さな実験」と説明。2026年1月には「利用者の満足度が高い」として実験から正式機能に格上げした。「個別記事の見出しの書き換えではなく、複数サイトの情報をまとめた見出し」とも説明。",
+  "harm": "報道機関が書いていない内容が、その記事の見出しのように表示される。報道機関の信用を損なうおそれ。",
+  "sources": [
+   "https://www.engadget.com/ai/google-discover-is-testing-ai-generated-headlines-and-they-arent-good-234700720.html",
+   "https://9to5google.com/2026/01/23/google-discover-ai-headlines-feature/"
+  ],
+  "confidence": "確認済",
+  "notes": "グーグルは検索結果でも見出しのAI書き換えを試していると報じられた（未確認）。The Vergeの元記事は未読。",
+  "region": "海外",
+  "group": "ニュースを配る側のAI",
+  "border": "",
+  "use_tag": "見出しの生成",
+  "source_status": [
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-27",
+  "date": "2025-12-11",
+  "country": "米国",
+  "outlet": "The Washington Post（AIの個人向けポッドキャスト）",
+  "title_ja": "ワシントン・ポストのAI音声番組、架空の引用や論評の混入",
+  "what_happened": "記事をもとにAIが読者ごとの音声番組を作る新サービスで、発音の誤りから、談話の取り違えや作り話の引用、取材相手の発言を社の立場のように語る論評の混入まで起きた。公開前の試験で台本の3分の2超が基準を満たしていなかったと報じられた。",
+  "ai_role": "要約・音声生成",
+  "human_check": "個々の台本を人が確認しない仕組み。試験結果が悪くても公開を決めた。",
+  "discovered_by": "社内（記者・基準担当編集者）、Semaforが報道",
+  "response": "社は「試験版」と説明し継続。",
+  "harm": "誤情報、記者の署名記事の信頼",
+  "sources": [
+   "https://semafor.com/article/12/11/2025/washington-posts-ai-generated-podcasts-rife-with-errors-fictional-quotes",
+   "https://www.npr.org/2025/12/13/nx-s1-5641047/washington-posts-ai-podcast/",
+   "https://www.thewrap.com/washington-post-ai-podcast-editorial-errors/"
+  ],
+  "confidence": "確認済",
+  "notes": "",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "翻訳・字幕・音声",
+  "source_status": [
+   "308",
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "PF-16",
+  "date": "2025-12-14",
+  "country": "オーストラリア（Xは世界向け）",
+  "outlet": "XのAI「Grok」",
+  "title_ja": "シドニー・ボンダイ海岸の銃撃事件、Grokが犯人を取り押さえた男性を取り違え",
+  "what_happened": "2025年12月14日のボンダイ海岸での銃撃事件で、銃を奪った居合わせた男性アハメド・アル・アハメド氏について、Grokは別人と取り違える回答を繰り返した。事件当日に登録された偽サイトの記事にあった架空の人物名を挙げたり、イスラエル人の人質だとしたりした例も報じられた。米ブラウン大の銃撃事件と混同した回答もあった。",
+  "ai_role": "回答生成（速報ニュース）",
+  "human_check": "なし",
+  "discovered_by": "利用者、Engadget、Gizmodo、AFP等",
+  "response": "xAIは公式に説明していない（Engadget報道時点）。利用者に訂正されて一部回答は改まった。",
+  "harm": "テロ事件の英雄の身元を誤り、偽サイトの作り話を広めた。",
+  "sources": [
+   "https://www.engadget.com/ai/grok-is-spreading-inaccurate-info-again-this-time-about-the-bondi-beach-shooting-203946515.html"
+  ],
+  "confidence": "確認済",
+  "notes": "架空の人物名や「人質」との誤答は検索結果（AFP配信記事等）で確認、本文未読。",
+  "region": "海外",
+  "group": "ニュースを配る側のAI",
+  "border": "",
+  "use_tag": "要約・取材の補助",
+  "source_status": [
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "FK-10",
+  "date": "2026-01-26",
+  "country": "米国",
+  "outlet": "米ケーブル局MS NOW（旧MSNBC）",
+  "title_ja": "MS NOW、連邦職員に射殺された男性のAI加工写真を放送 「加工と知らなかった」",
+  "what_happened": "ミネアポリスで連邦職員に射殺されたアレックス・プレッティ氏の写真として、AIで「補正」され顔立ちが変わった画像を、テレビ、ウェブ、YouTubeで使った。元の写真より肩幅が広く、肌が日焼けして見えるなどの違いが指摘された。",
+  "ai_role": "偽物の取り違え（AI加工写真）",
+  "human_check": "ネットから取った画像を、加工を見抜けないまま使った。",
+  "discovered_by": "ネット上の指摘、保守系の論者・媒体",
+  "response": "親会社ヴァーサントの広報が、画像はネットから取ったもので加工を知らなかった、局が加工したのではないと説明（スノープス）。YouTubeの動画はサムネイルを差し替えて編集者注を付けたが、1月29日時点で番組内の訂正は確認されず、ウェブとMSNの版には画像が残っていた。",
+  "harm": "事件の当事者の顔を変えた画像を報道で流した。",
+  "sources": [
+   "https://mediabiasfactcheck.com/fact-check-did-ms-now-share-an-ai-manipulated-photo-of-alex-pretti",
+   "https://oecd.ai/en/incidents/2026-01-28-d2dc",
+   "https://www.snopes.com/fact-check/alex-pretti-photo-ai-msnbc/",
+   "https://www.foxnews.com/media/ms-now-changes-ai-altered-image-minnesota-shooting-victim-alex-pretti-after-backlash",
+   "https://web.archive.org/web/2026/https://petapixel.com/2026/01/30/this-ai-enhanced-photo-of-alex-pretti-was-aired-by-major-news-outlets/"
+  ],
+  "confidence": "確認済",
+  "notes": "Snopes、PetaPixel、Mediaiteの本文は開けず。他の大手媒体も同じ画像を使ったとPetaPixelの見出しにある（未確認）。",
+  "dead_sources": [],
+  "verify_note": "裏取り(2026-11-28)：スノープス（2026年1月29日）は、1月26日の番組「デッドライン・ホワイトハウス」がAI加工写真をテレビ、ウェブ、YouTubeで使ったと「真実」と判定した。親会社ヴァーサント・メディア・グループの広報は電話で「ネットから入手し、加工を知らなかった。局が加工したのではない」と説明した。YouTubeは差し替えて編集者注を付けたが、29日時点でウェブとMSNの版は残り、番組内の訂正は見つからなかった。フォックス・ニュースも差し替えと編集者注を報じ、ペタピクセル（保存版）は英デイリー・メールなども同じ画像を使ったと報じた。",
+  "region": "海外",
+  "group": "偽物の取り違え",
+  "border": "",
+  "use_tag": "偽物の取り違え",
+  "source_status": [
+   "403",
+   "200",
+   "",
+   "",
+   ""
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-28",
+  "date": "2026-02-13",
+  "country": "米国",
+  "outlet": "Ars Technica（Condé Nast）",
+  "title_ja": "アルス・テクニカ、AIが作った架空の談話を載せ記事撤回、AI担当記者を解雇",
+  "what_happened": "AIエージェントが開発者を中傷する文を書いたという記事で、中傷された開発者スコット・シャンボー氏の談話として、本人が言っていない文を載せた。AIツールが作った言い換えを本人の言葉として扱っていた。",
+  "ai_role": "取材補助（引用の取り出し・要約）",
+  "human_check": "記者が原文と照らし合わせなかった。",
+  "discovered_by": "当事者（シャンボー氏本人）",
+  "response": "編集長が「基準の重大な失敗」と謝罪し記事を全面撤回。記者を解雇し、社のAI方針を改めた。",
+  "harm": "当事者の名誉、信頼",
+  "sources": [
+   "https://404media.co/ars-technica-pulls-article-with-ai-fabricated-quotes-about-ai-generated-article",
+   "https://thewrap.com/media-platforms/journalism/ars-technica-fires-ai-reporter-fabricated-quotes",
+   "https://futurism.com/artificial-intelligence/ars-technica-fires-reporter-ai-quotes"
+  ],
+  "confidence": "確認済",
+  "notes": "Ars Technica自身の編集注記（arstechnica.com/staff/2026/02/editors-note-retraction-of-article-containing-fabricated-quotations/）は取得を拒否され、二次報道で内容を確認。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "要約・取材の補助",
+  "source_status": [
+   "200",
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "FK-11",
+  "date": "2026-02-15",
+  "country": "ドイツ",
+  "outlet": "ドイツ公共放送ZDF（ニュース番組「heute journal」）",
+  "title_ja": "独ZDFの看板ニュース、移民摘発の報道にAI製動画 特派員を召還",
+  "what_happened": "米移民・関税執行局（ICE）の摘発を伝える2月15日の報道で、捜査員が子どもの前で母親を連れ去る場面の動画を使ったが、OpenAIの動画生成AI「Sora」の透かし入りの作り物だった。2022年に別の事情で撮られたフロリダの映像も、ICEの摘発として使っていた。",
+  "ai_role": "偽物の取り違え（AI生成動画）",
+  "human_check": "特派員がネットの動画2本を差し込み、編集部も見落とした。より長い版は昼の番組で問題なく放送されていた。",
+  "discovered_by": "視聴者・ネット上の指摘（透かしが見えていた）",
+  "response": "当初「技術的な理由でAI表示が出なかった」と説明し批判を受けた。2月17日に副編集長が番組で「二重の誤り」と謝罪し、全媒体から削除。2月20日にニューヨーク特派員を即時召還し、AI素材の扱いの研修を義務づけた。",
+  "harm": "公共放送の信頼が揺らぎ、文化担当の国務相も批判。",
+  "sources": [
+   "https://www.zdfheute.de/politik/ausland/falsche-bilder-zdf-heute-journal-ice-usa-100.html",
+   "https://heise.de/-11179873",
+   "https://heise.de/-11184937",
+   "https://orf.at/stories/3420794/"
+  ],
+  "confidence": "確認済",
+  "notes": "AI製と知りつつ「雰囲気」の素材として使った疑いもあり、純粋な取り違えかは議論がある。 海外媒体の担当分（旧OS-29）と重複していたため統合。",
+  "region": "海外",
+  "group": "偽物の取り違え",
+  "border": "",
+  "use_tag": "偽物の取り違え",
+  "source_status": [
+   "200",
+   "200",
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "PF-17",
+  "date": "2026-03",
+  "country": "アイルランド（調査報道）／中東の戦争",
+  "outlet": "XのAI「Grok」、グーグルの「Gemini」",
+  "title_ja": "2026年イラン戦争で、AIが本物の被害映像を「別の場所・古い映像」と誤判定",
+  "what_happened": "2026年3月、イラン戦争の映像について利用者がGrokに真偽を尋ねると、グラスゴー駅の火災映像を「テルアビブの消火活動」とし、テヘランの本物の火災映像を「2017年のロサンゼルスの山火事」と答えた。コミュニティーノートやX幹部の指摘後も改めなかった。ミナブの女子校攻撃（少なくとも160人死亡）の映像を「2021年のカブールの事件」とした。ガーディアンによれば、同校の犠牲者のために掘られた墓地の写真を、Geminiは2023年のトルコ地震の集団埋葬地、Grokは2021年のジャカルタのコロナ集団埋葬と誤った。",
+  "ai_role": "回答生成（映像の真偽・場所の判定）",
+  "human_check": "なし",
+  "discovered_by": "アイルランド公共放送RTÉ（Prime Time）、BBC Verify、ガーディアン",
+  "response": "XはRTÉの質問に答えなかった。",
+  "harm": "戦争被害の本物の記録が「偽物」「別の事件」とされ、犠牲を否定する材料にされうる。",
+  "sources": [
+   "https://www.rte.ie/news/primetime/2026/0310/1562599-grok-iran",
+   "https://en.wikipedia.org/wiki/Misinformation_during_the_2026_Iran_war",
+   "https://web.archive.org/web/2026/https://www.theguardian.com/global-development/2026/mar/17/atrocity-ai-slop-verify-facts-iran-minab-graves"
+  ],
+  "confidence": "確認済",
+  "notes": "Geminiの誤りはウィキペディア経由でガーディアン（2026-03-17）記事を確認しただけで、ガーディアン本文は未読。",
+  "dead_sources": [],
+  "verify_note": "裏取り(2026-11-28)：ガーディアン（テス・マクルーア記者、2026年3月17日、保存版）本文で、ミナブの女子校攻撃の犠牲者のために掘られた墓地の写真を、Geminiが「2023年のトルコ・カフラマンマラシュ地震の集団埋葬地」と答えたことを確認した。同じ写真をGrokは「2021年のジャカルタのコロナ集団埋葬」とした。RTÉ（3月10日）で、Grokの誤判定と、X製品責任者ニキータ・ビア氏がコミュニティーノートに従うよう求めた後も改めなかったことを確認した。",
+  "region": "海外",
+  "group": "ニュースを配る側のAI",
+  "border": "",
+  "use_tag": "真偽の判定",
+  "source_status": [
+   "200",
+   "200",
+   ""
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-30",
+  "date": "2026-03-19",
+  "country": "オランダ・アイルランド",
+  "outlet": "Mediahuis（ピーター・ファンデルメールシュ氏の連載ニュースレター）",
+  "title_ja": "元NRC編集長、AI要約を談話として載せ記事53本中15本に架空の引用",
+  "what_happened": "メディア大手Mediahuisで報道と社会の担当フェローを務める元NRC編集長が、自身のニュースレターで研究者や記者の談話を載せていたが、AIで要約した内容を本人の言葉として引用していた。53本中15本に本人が言っていない引用があった。",
+  "ai_role": "要約（談話の捏造につながった）",
+  "human_check": "本人がAIの要約をそのまま信じた。",
+  "discovered_by": "フリーランス記者（米CJRの特集を伝える記事の誤りに気づき、NRCで報道）",
+  "response": "本人がニュースレターで謝罪。Mediahuisはフェローの職務を停止。",
+  "harm": "引用された人の名誉、報道界の幹部による失態としての信頼低下",
+  "sources": [
+   "https://www.cjr.org/tow_center/did-i-really-say-that-dutch-journalist-ai-fabricate-quotes-vandermeersch-mediahuis.php",
+   "https://www.thejournal.ie/mediahaus-suspends-senior-journalist-for-using-fabricated-quotes-produced-by-ai-6990092-Mar2026/",
+   "https://www.euronews.com/2026/03/23/senior-european-journalist-suspended-for-publishing-ai-generated-quotes"
+  ],
+  "confidence": "確認済",
+  "notes": "媒体の紙面ではなく個人の発信だが、報道機関の幹部・所属として扱った。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "要約・取材の補助",
+  "source_status": [
+   "200",
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-32",
+  "date": "2026-03-19",
+  "country": "オーストラリア",
+  "outlet": "Crikey（寄稿者）",
+  "title_ja": "豪ネット媒体クライキー、ChatGPTを使った寄稿を4本削除",
+  "what_happened": "AI研究者がSNSで寄稿の文章にAIの痕跡を指摘。寄稿者は文章の点検や小見出しの案にChatGPTを使ったと認めた。同じ筆者の記事は週刊紙The Saturday Paperにもあった。",
+  "ai_role": "記事作成補助・見出し",
+  "human_check": "編集部が寄稿者に指針を事前に渡していなかったと認めた。",
+  "discovered_by": "外部の専門家（AI研究者トビー・ウォルシュ氏）",
+  "response": "当該記事と同じ連載の過去記事を削除。The Saturday PaperはAI使用の注記を追加。",
+  "harm": "信頼",
+  "sources": [
+   "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/",
+   "https://www.crikey.com.au/2026/03/19/crikey-responds-to-ai-claim-about-article-published-on-march-18/"
+  ],
+  "confidence": "確認済",
+  "notes": "Crikeyの声明（crikey.com.au/2026/03/19/crikey-responds-to-ai-claim-about-article-published-on-march-18/）は開いていない。事実の誤りが出たかは不明で、方針違反としての削除。",
+  "dead_sources": [],
+  "verify_note": "裏取り(2026-11-28)：Crikey自身の説明（2026年3月19日）によると、AI研究者トビー・ウォルシュ氏の指摘を受けて筆者に確かめたところ、ChatGPTの使用を認めたため、3月18日の記事と同じ連載の過去3本、計4本を削除した。筆者は丸ごと書かせたのではなく、点検、校正、小見出しや言い回しの案に使ったと説明した。ソフィー・ブラック編集長は、寄稿前に編集方針を筆者に送るべきだったと認めた。Press Gazetteも同じ内容を報じ、The Saturday Paperの同じ筆者の記事にAI使用の注記がついたと伝えた。 残る点：削除した記事に事実の誤りがあったかは示されていない。方針違反としての削除。",
+  "region": "海外",
+  "group": "外部の書き手がAIを使った",
+  "border": "",
+  "use_tag": "見出しの生成",
+  "source_status": [
+   "200",
+   ""
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-31",
+  "date": "2026-03-31",
+  "country": "米国",
+  "outlet": "The New York Times（書評欄、フリーランス評者）",
+  "title_ja": "NYT書評欄、AIで下書きした書評に英ガーディアンの書評の表現が混入",
+  "what_happened": "1月6日掲載の小説「Watching Over Her」の書評が、ガーディアンに載った同じ本の書評と似た表現を含んでいた。評者はAIで下書きを作り、AIが他の書評の言葉を入れたのを取り除かなかったと認めた。",
+  "ai_role": "記事生成（下書き）",
+  "human_check": "評者も編集者も気づかず掲載。",
+  "discovered_by": "読者",
+  "response": "編集注記を付けてガーディアンの書評にリンク。評者との関係を打ち切り、その後フリー筆者へのAI使用禁止を改めて通知。",
+  "harm": "盗用（他紙の著作）、信頼",
+  "sources": [
+   "https://thewrap.com/media-platforms/journalism/new-york-times-cuts-ties-with-writer-ai",
+   "https://www.kirkusreviews.com/news-and-features/articles/nyt-drops-book-reviewer-who-admits-to-ai-use",
+   "https://futurism.com/artificial-intelligence/nyt-cuts-ties-with-writer-ai"
+  ],
+  "confidence": "確認済",
+  "notes": "",
+  "region": "海外",
+  "group": "外部の書き手がAIを使った",
+  "border": "",
+  "use_tag": "記事の生成",
+  "source_status": [
+   "200",
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-33",
+  "date": "2026-04-02",
+  "country": "韓国",
+  "outlet": "KBS（韓国放送公社）",
+  "title_ja": "韓国KBS、アルテミス2号打ち上げ中継でAI字幕が卑語を表示",
+  "what_happened": "米NASAの有人月探査機打ち上げのネット生中継で、AIによる同時翻訳字幕が管制の専門用語（ロール、ピッチ）を発音の似た韓国語の卑語に訳して表示した。",
+  "ai_role": "翻訳（生中継の自動字幕）",
+  "human_check": "生中継で人の確認なしに表示された。",
+  "discovered_by": "視聴者",
+  "response": "YouTubeの告知欄で謝罪し、卑語の除外機能の強化などを表明。臨時の理事会も開かれたと報じられた。",
+  "harm": "視聴者への不快、公共放送の信頼",
+  "sources": [
+   "https://www.koreaherald.com/article/10709478",
+   "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/04/south-korean-tv-under-fire-over-profanity-glitch-in-ai-subtitles-for-artemis-ii",
+   "https://www.sidae.com/article/2026040307330090763"
+  ],
+  "confidence": "確認済",
+  "notes": "AI字幕機能を止めたかどうかは未確認。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "翻訳・字幕・音声",
+  "source_status": [
+   "200",
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-34",
+  "date": "2026-04-17",
+  "country": "米国",
+  "outlet": "Mississippi Free Press（非営利報道機関）",
+  "title_ja": "米非営利報道機関、実在しない筆者のAI製コラムを掲載",
+  "what_happened": "4月7日に載せたギグ経済についての論説が、AI生成の顔写真と作られた経歴を持つ実在しない筆者のAI製の文章だった。同じ筆者から別の編集者も以前に投稿を受けていた。",
+  "ai_role": "記事生成・架空の筆者（外部投稿者による）",
+  "human_check": "筆者の身元確認をしていなかった。請求書の名前が筆者名と違ったことで発覚。",
+  "discovered_by": "社内（論説担当編集者）",
+  "response": "コラムを編集注記に差し替え、同様の投稿3本を取り下げ。AI方針の作成と職員研修を表明。",
+  "harm": "読者への欺き、信頼",
+  "sources": [
+   "https://www.mississippifreepress.org/editors-note-we-unknowingly-published-an-ai-column-by-a-fake-author-heres-what-happened/",
+   "https://www.plagiarismtoday.com/2026/04/27/mississippi-publication-accidentally-publishes-ai-article/"
+  ],
+  "confidence": "確認済",
+  "notes": "",
+  "region": "海外",
+  "group": "外部の書き手がAIを使った",
+  "border": "",
+  "use_tag": "架空の書き手",
+  "source_status": [
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-35",
+  "date": "2026-05-01",
+  "country": "米国（カナダ報道）",
+  "outlet": "The New York Times（カナダ支局）",
+  "title_ja": "NYT、カナダ保守党党首の「発言」がAIの要約だったと訂正",
+  "what_happened": "4月14日のカナダ政治の記事で、保守党のポワリエーヴル党首の発言として引用した文が、実際はAIが同氏の考えを要約し引用の形にしたものだった。",
+  "ai_role": "取材補助（要約）",
+  "human_check": "記者がAIの出力を確かめなかったと編集注記が認めた。",
+  "discovered_by": "読者（翌日にSNSで指摘）",
+  "response": "2週間以上後の5月1日に編集注記を付け、実際の演説の言葉に差し替え。その後フリーの寄稿者にAI生成物の提出を禁じると通知。",
+  "harm": "政治家の発言の捏造、信頼",
+  "sources": [
+   "https://simonwillison.net/2026/May/10/new-york-times-editors-note/",
+   "https://pxlnv.com/linklog/times-poilievre-fabricated-quote/",
+   "https://futurism.com/artificial-intelligence/new-york-times-freelancers-ai-rules"
+  ],
+  "confidence": "確認済",
+  "notes": "NYTの記事本体（nytimes.com/2026/04/14/world/canada/election-carney-liberal-party.html）は開いておらず、注記の文言は引用で確認。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "要約・取材の補助",
+  "source_status": [
+   "200",
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-36",
+  "date": "2026-05-27",
+  "country": "デンマーク",
+  "outlet": "Berlingske",
+  "title_ja": "デンマーク最古の日刊紙、AIが作った架空の教授と談話を掲載",
+  "what_happened": "飲み水を守るための農薬禁止をめぐる経済評議会の報告を扱った記事で、引用した教授3人のうち2人（オーフス大と工科大学の「教授」）が実在せず、3人目の実在の研究者も同紙と話していないと否定した。社内のAIツールに以前の記事の専門家発言をまとめさせたが、その記事が読み込まれていなかった。競合紙Informationが見つけた。",
+  "ai_role": "取材補助（社内AIによる要約）",
+  "human_check": "掲載前に誰も専門家の実在を確かめなかった。",
+  "discovered_by": "不明",
+  "response": "記事を訂正し、記者を自宅待機として調査。トム・イェンセン編集長は社のAI指針違反と認め「信頼を損なう」と述べた。AI利用は続けると表明。",
+  "harm": "誤情報、専門家の名誉、信頼",
+  "sources": [
+   "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/",
+   "https://vibegraveyard.ai/story/berlingske-ai-fabricated-quotes-fake-professor/",
+   "https://journalisten.dk/berlingske-hjemsender-journalist-for-forkerte-og-opdigtede-ai-citater/",
+   "https://videnskab.dk/kultur-samfund/berlingske-citerede-fiktive-eksperter-og-brugte-ai-i-artikel-om-sproejteforbud/"
+  ],
+  "confidence": "確認済",
+  "notes": "Berlingske自身の記事（berlingske.dk/business/berlingske-hjemsender-medarbejder-paa-grund-af-ai-opdigtede-citater-og-kilder）は取得を拒否された。架空の専門家の人数などは二次まとめによる。",
+  "dead_sources": [],
+  "verify_note": "裏取り(2026-11-28)：デンマークの業界誌Journalistenとvidenskab.dk（ともに2026年5月27日）によると、ベルリンスケの農薬禁止の記事に引用された教授3人のうち、オーフス大の「ラース・モーエンセン教授」と工科大学（DTU）の「アンネ・ケア・ニールセン教授」は実在せず、3人目はDTUではなくオーフス大の上席研究員で、同紙と話していないと否定した。記者は社内のAIツールで以前の記事の専門家発言をまとめようとしたが、その記事が読み込まれておらず、AIが人物と談話を作った。見つけたのは競合紙Information。トム・イェンセン編集長は記者を自宅待機とし、「信頼を損なう」と認めた。 残る点：「7段落を削除し談話2件を訂正」「外部の調査」はPress Gazetteの記述のみで、デンマーク語の報道では確かめられなかった。ベルリンスケ自身の記事は開けなかった。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "要約・取材の補助",
+  "source_status": [
+   "200",
+   "200",
+   "",
+   ""
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "FK-12",
+  "date": "2026-05-28",
+  "country": "英国・米国（タイの写真）",
+  "outlet": "英デイリー・スター（1面）、テレグラフ、サン、ミラー、エクスプレス、GBニュース、デイリー・メール、米ニューヨーク・ポスト",
+  "title_ja": "「女装したタイ警官が麻薬容疑者を逮捕」の写真はAI加工 英米の大衆紙が事実として報道",
+  "what_happened": "タイの警察署のFacebookに、きらびやかなドレス姿の警官が容疑者を逮捕する写真が投稿され、英米の多くの媒体が事実として報じ、デイリー・スターは1面に載せた。逮捕は本当だったが、写真はTシャツ姿の元写真をAIで加工したものだった。",
+  "ai_role": "偽物の取り違え（AI加工写真）",
+  "human_check": "警察の公式アカウントの投稿だったため、各紙は確認なく信用した。",
+  "discovered_by": "タイ警察の署長が「AIで作った画像」と表明。Full Factも検証",
+  "response": "サンは「警察提供の写真を善意で使った」と記事を更新。デイリー・メールは偽物だとする新記事を出した。他紙の訂正は報じられていない。",
+  "harm": "公的機関発の加工写真が、多数の媒体の確認をすり抜けた。",
+  "sources": [
+   "https://pressgazette.co.uk/news/thai-police-in-drag/"
+  ],
+  "confidence": "確認済",
+  "notes": "加工した巡査部長は警察の「親しみやすさ」を見せるためと説明（ストレーツ・タイムズ報道、未読）。",
+  "region": "海外",
+  "group": "偽物の取り違え",
+  "border": "",
+  "use_tag": "偽物の取り違え",
+  "source_status": [
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "JP-08",
+  "date": "2026-06-21",
+  "country": "日本",
+  "outlet": "日本ファクトチェックセンター（JFC）",
+  "title_ja": "ファクトチェック団体、衆院選中の検証記事にAIが作った架空の党首発言を掲載",
+  "what_happened": "JFCは衆院選中の2026年2月5日に公開した党首討論の検証記事で、れいわ新選組の大石晃子共同代表（当時）が日本テレビ系「news zero」の討論で高市首相の政策に触れたとする発言を載せたが、そうした発言は6本の討論動画のどこにもなかった。討論動画の文字起こしからGoogleのNotebookLMで発言を抜き出させた際に、架空の発言が紛れ込んだ。",
+  "ai_role": "要約・抽出（取材補助）",
+  "human_check": "ガイドラインで「必ず人が確認する」と定めていたが、実際の動画との照合をしなかった。編集担当者も明確に決めないまま公開した。",
+  "discovered_by": "外部（読者）からの指摘（6月21日）",
+  "response": "6月29日に該当部分を削除し、記事内で訂正・謝罪。11月25日にインシデント報告書と9項目の再発防止計画を公表。処分の有無は報道では不明。",
+  "harm": "選挙期間中、投開票の3日前に政党党首の架空発言を「検証」として流した。発覚まで4カ月余りかかった。",
+  "sources": [
+   "https://factcheckcenter.jp/info/others/incident-report-and-recurrence-prevention-plan",
+   "https://www.daily.co.jp/society/national/2026/11/27/0021079222.shtml",
+   "https://news.yahoo.co.jp/articles/902937bb3e1e4dba5c110dab64d5c038faf49385",
+   "https://news.yahoo.co.jp/articles/65b150faa4dd9b54b357f86c00aef882ba68c3b1"
+  ],
+  "confidence": "確認済",
+  "notes": "報道機関ではなくファクトチェック団体（NPO）。共同通信が配信し各紙が報じた。再発防止策9項目の中身は報告書PDF本体で未確認。",
+  "region": "日本",
+  "group": "媒体が自分でAIを使った",
+  "border": "報道機関ではなくNPOのファクトチェック団体",
+  "use_tag": "要約・取材の補助",
+  "source_status": [
+   "200",
+   "200",
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-37",
+  "date": "2026-09",
+  "country": "米国",
+  "outlet": "cleveland.com／The Plain Dealer（AIを使う「Express Desk」）",
+  "title_ja": "米地方紙サイト、新婚旅行中の記者の名前でAI支援の記事を掲載",
+  "what_happened": "郡の法務部長の退任を伝える記事が、新婚旅行中で書いても見てもいない行政担当記者の署名で出た。記事はAIで記事を書く社内の専門部署が作ったものだった。",
+  "ai_role": "記事生成（AIによる書き直し）",
+  "human_check": "記者本人の確認なしに署名が付けられた。",
+  "discovered_by": "当事者（記者本人がSNSで抗議）",
+  "response": "記者名を外して訂正を付け、署名を専門部署名に変更。",
+  "harm": "記者の名誉、読者への誤認",
+  "sources": [
+   "https://futurism.com/artificial-intelligence/journalist-accuses-local-newspaper-ai-article",
+   "https://www.poynter.org/commentary/2026/cleveland-plain-dealer-ai-use-fact-checkers-italy/",
+   "https://cjr.org/news/cleveland-newsroom-ai-rewrite-desk-chris-quinn-plain-dealer.php"
+  ],
+  "confidence": "確認済",
+  "notes": "記事の中身に事実の誤りがあったかは不明。署名の偽りが問題。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "記事の生成",
+  "source_status": [
+   "200",
+   "200",
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-38",
+  "date": "2026-09",
+  "country": "カナダ",
+  "outlet": "Ottawa Citizen、Montreal Gazette、Western Standard、The Hub、Open Canada、Policy Options（筆者「Daniel Robson」）",
+  "title_ja": "カナダ6媒体、実在不明のAI筆者の論説を20本以上掲載",
+  "what_happened": "「サイバー犯罪の専門家」を名乗る筆者が2025年夏から約1年、6媒体に20本以上の論説を載せていたが、顔写真はAI生成とみられ、身元が確認できなかった。モロッコの反体制派などを攻撃する内容も含まれていたとトルコの媒体が報じた。",
+  "ai_role": "記事生成・架空の筆者（外部投稿者による）",
+  "human_check": "電話や対面での本人確認をしていなかった（筆者は歯の病気を理由に通話を拒否）。",
+  "discovered_by": "他媒体（トルコのTürkiye Today）",
+  "response": "各媒体が記事を削除・撤回。Ottawa Citizenは注記なしで削除し、のちに本人確認の規則を追加。",
+  "harm": "読者への欺き、情報工作に悪用されたおそれ",
+  "sources": [
+   "https://policyoptions.irpp.org/2026/09/daniel-robson-article-withdrawn/",
+   "https://cp24.com/news/canada/2026/10/03/byline-or-bot-ai-generated-journalists-start-to-appear-in-canada",
+   "https://turkiyetoday.com/world/exclusivefake-ai-columnist-dupes-canadian-press-to-target-moroccan-dissidents-and-a-t-3229120",
+   "https://incidentdatabase.ai/cite/1725",
+   "https://thehub.ca/2026/09/30/a-statement-on-articles-by-daniel-robson/",
+   "https://globalnews.ca/news/12086525/ai-journalists-canada/"
+  ],
+  "confidence": "一部未確認",
+  "notes": "誰が背後にいるかは不明。AIで書かれたかは「とみられる」段階。",
+  "dead_sources": [],
+  "verify_note": "裏取り(2026-11-28)：Policy Optionsのレ・ペロー編集長は2026年9月24日、「ダニエル・ロブソン」の身元を確かめられないとして2025年10月の記事を撤回した。ビデオ通話や経歴の確認を拒まれ、メールや未掲載の原稿にAIの痕跡があり、顔写真にも画像解析で疑いが出たという。The Hubは9月29日に6本を削除した。カナダ通信の配信（CP24など）も、各媒体が実在しないとみられるとして記事を外したと報じた。 残る点：「20本以上」「6媒体」の数は確かめられず、Türkiye Todayは「数十本」としている。Policy Optionsは本文自体には問題が見当たらなかったとしており、記事の中身に誤報があったかは不明。モロッコの反体制派への攻撃はTürkiye Todayの報道のみ。外部の投稿者の事例で、報道機関自身がAIを使った事例ではない点は要検討。",
+  "region": "海外",
+  "group": "外部の書き手がAIを使った",
+  "border": "",
+  "use_tag": "架空の書き手",
+  "source_status": [
+   "ERR",
+   "200",
+   "200",
+   "200",
+   "",
+   ""
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "JP-09",
+  "date": "2026-09-18",
+  "country": "日本",
+  "outlet": "サライ.jp（小学館の雑誌「サライ」のWeb版）",
+  "title_ja": "サライ.jp、ChatGPTで肖像画を加工したイラストを記事に掲載し著作権侵害で謝罪",
+  "what_happened": "2026年8月23日配信の歴史人物記事「豪姫とはどんな女性？」に、岡山市が著作権を持つ豪姫の肖像画などを基にしたイラストを無断で載せた。外注先のフリーのイラストレーターが、ネットで見つけた肖像画を権利確認せずにChatGPTに読み込ませ、出力を加工して納品していた。",
+  "ai_role": "画像生成・加工",
+  "human_check": "編集部は掲載前の確認と、編集プロダクション・外注先の管理が不十分だったと認めた。",
+  "discovered_by": "おわび文には記載なし",
+  "response": "9月18日におわびを掲載し、岡山市やイラスト制作者、読者に謝罪。確認・管理体制の見直しを表明。",
+  "harm": "他者の著作物の無断利用。",
+  "sources": [
+   "https://serai.jp/news/1281884"
+  ],
+  "confidence": "確認済",
+  "notes": "事実の誤りではなく権利侵害の型。記事が削除されたかはおわび文に記載なし。",
+  "region": "日本",
+  "group": "媒体が自分でAIを使った",
+  "border": "誤報ではなく著作権侵害",
+  "use_tag": "画像・映像の加工",
+  "source_status": [
+   "200"
+  ],
+  "all_sources_closed": false
+ },
+ {
+  "id": "OS-39",
+  "date": "2026-10-20",
+  "country": "ペルー",
+  "outlet": "El Comercio",
+  "title_ja": "ペルー有力紙、記事にAIの編集提案文が残り削除・謝罪",
+  "what_happened": "詩人の作品集の出版を伝える記事に、「本を主役に構成し直す」「見出しで『全集』という言葉は避ける」など、AIが下書きに出した編集の提案文がそのまま載った。",
+  "ai_role": "編集（記事の手直し）",
+  "human_check": "社の方針ではAIの出力は明示し人が確認することになっていたが、どちらも行われなかった。",
+  "discovered_by": "読者",
+  "response": "記事を削除し読者に謝罪、編集責任を認めた。編集・公開の手順とAI方針の運用を見直し、記者研修を行うと発表。",
+  "harm": "信頼",
+  "sources": [
+   "https://elcomercio.pe/desde-la-redaccion/sobre-uso-de-inteligencia-artificial-en-una-nota-de-el-comercio-noticia/"
+  ],
+  "confidence": "確認済",
+  "notes": "媒体自身の説明文のみで、独立した報道は未確認。",
+  "dead_sources": [],
+  "verify_note": "裏取り(2026-11-28)：El Comercio自身の説明（2026年10月20日）によると、詩人エルキ・ブルゴス氏の作品集を伝える記事に、「このほうがうまくいくと思う」で始まり、見出しで「全集」などの言葉を避けるよう勧める編集の助言のような段落が残っていた。記者が社の規則に反してAIを使い、人による確認もなかったと認め、記事を削除して謝罪し、手順の見直しと研修を約束した。 残る点：独立した報道は見つからなかった（ペルーの他紙の検索でも出ず）。",
+  "region": "海外",
+  "group": "媒体が自分でAIを使った",
+  "border": "",
+  "use_tag": "原稿の手直し",
+  "source_status": [
+   "200"
+  ],
+  "all_sources_closed": false
+ }
+]

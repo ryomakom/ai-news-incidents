@@ -1,0 +1,219 @@
+[
+ {
+  "id": "OS-07",
+  "verdict": "争いあり",
+  "confirmed": "Futurismが2023年11月27日、筆者「Drew Ortiz」の顔写真がAI生成の顔写真を売るサイトのもので、ネット上に実在の痕跡がないと報じた。翌28日、Arena Groupは「報道は正確でない」とし、委託先AdVonは「人が書き、編集した」と説明したが、筆者の一部が仮名だったことは認め、記事を削除し契約を解除した（CBS）。Sports Illustrated労組は「Futurismの報道にぞっとした」として経営陣に説明を求めた（Fortune）。",
+  "remaining": "本文をAIで書いたかどうかは決着していない。Futurismの匿名の関係者2人は「記事も大半がAI生成」と述べ、会社とAdVonは否定している。",
+  "fixes": {
+   "response": "Arena Groupは「報道は正確でない」とし、委託先AdVonから「人が書き編集した」との説明を受けたとしたが、筆者の一部が仮名だったことは認め、委託先の記事を削除して契約を解除。労組は「ぞっとした」として経営陣に説明を要求。"
+  },
+  "add_sources": [
+   "https://futurism.com/sports-illustrated-ai-generated-writers",
+   "https://www.cbsnews.com/news/sports-illustrated-denies-using-ai-fake-writers-to-produce-stories",
+   "https://fortune.com/2023/11/28/sports-illustrated-ai-written-articles-reporters-who-dont-exist/"
+  ],
+  "dead_sources": []
+ },
+ {
+  "id": "OS-08",
+  "verdict": "争いあり",
+  "confirmed": "2024年1月29日夜のニュースでパーセル議員の加工写真が流れ、Nine Newsメルボルンのヒュー・ネイロン報道責任者が「画面に合わせて写真の大きさを変えた際、Photoshopの自動処理で元と違う画像ができた」と説明し、無条件で謝罪した（RNZ）。これに対しAdobeの広報担当は「この画像の変更には人の操作と承認が必要だったはずだ」と反論した（B&T、1月31日）。",
+  "remaining": "Nine側（自動処理のせい）とAdobe側（人の操作が必要）の言い分が食い違ったまま。Nineはその後、追加の説明をしていない。",
+  "fixes": {
+   "response": "Nine Newsメルボルンのヒュー・ネイロン報道責任者が「Photoshopの自動処理で元と違う画像ができた」と説明し、「編集基準に達していなかった」と無条件で謝罪。Adobeは「変更には人の操作と承認が必要だったはず」と反論。"
+  },
+  "add_sources": [
+   "https://www.rnz.co.nz/news/world/507960/nine-apologises-for-using-digitally-altered-image-of-animal-justice-party-mp-georgie-purcell",
+   "https://www.bandt.com.au/any-changes-would-have-required-human-intervention-adobe-fires-back-at-nine-over-georgie-purcell-photoshopping/"
+  ],
+  "dead_sources": []
+ },
+ {
+  "id": "OS-12",
+  "verdict": "確認済",
+  "confirmed": "NOS（2025年1月14日）によると、ハーパーズ・バザー蘭版の「2024年のオランダ文学5選」で、ヘールマ・ファン・フォス氏の小説『Het Archief』などの紹介が誤っていた。同誌は当初、正しい内容に差し替えただけで訂正文もAI使用の説明もなかったが、NOSの問い合わせに「残念ながら記事を書くのにAIが使われていた」と認め、社内規定違反で遺憾だと答えた。作家本人の寄稿（The Low Countries、1月28日）では、担当はフリーのデジタル編集者で、ChatGPTに尋ねるとほぼ同じ文が出たという。",
+  "remaining": "「訂正まで1週間余り」という期間は確認できなかった。作家の寄稿は当事者の側の言い分。",
+  "fixes": {
+   "response": "記事をいったん取り下げ、正しい内容に差し替えて再掲したが、当初は訂正文もAI使用の説明もなかった。NOSの取材に対し、発行元がAI使用を認め「社内規定に反し遺憾。適切な措置を取った」と回答。"
+  },
+  "add_sources": [
+   "https://nos.nl/artikel/2551766-ai-gebruiken-voor-artikelen-belangrijk-dat-redacties-transparant-zijn",
+   "https://the-low-countries.com/article/artificial-intelligence",
+   "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/"
+  ],
+  "dead_sources": []
+ },
+ {
+  "id": "OS-14",
+  "verdict": "確認済",
+  "confirmed": "ニューヨーク・タイムズ（2025年3月29日、ケイティ・ロバートソン記者）は「今年公開した記事のAI要約のうち少なくとも3ダース（36本）を訂正しなければならなかった」と報じた。この文言はTalking Biz NewsとSlashdotの引用で一致する。ブルームバーグは「現在、AI要約の99％は編集基準を満たしている」と回答した。",
+  "remaining": "「少なくとも30本」とする報道の根拠は見つからず、NYT原文の表現は「at least three dozen」。NYT本体とWashington Timesの転載は開けなかった。Nieman Labの記事は要約の取り組みの話で、訂正本数には触れていない。",
+  "fixes": {
+   "title_ja": "ブルームバーグのAI要約、3か月で36本以上を訂正",
+   "what_happened": "1月から記事冒頭に箇条書き3点のAI要約を付け始めたが、少なくとも36本（3ダース）の要約を訂正していたとニューヨーク・タイムズが報じた。トランプ氏の関税措置の時期を誤った例などがあった。"
+  },
+  "add_sources": [
+   "https://talkingbiznews.com/media-news/bloomberg-has-a-rocky-start-with-ai-summaries/",
+   "https://news.slashdot.org/story/25/03/30/1946224/bloombergs-ai-generated-news-summaries-had-at-least-36-errors-since-january"
+  ],
+  "dead_sources": []
+ },
+ {
+  "id": "OS-17",
+  "verdict": "確認済",
+  "confirmed": "Fredriksstad Blad（2025年5月24日）によると、スマーレネネス・アビス紙は赤みがかった写真の色合いをAIで直そうとしたが、背景の人物、テーブルのグラス、ニーゴール交通相の笑顔まで変わった。写真は約1時間掲載され、労働党の県書記の指摘で気づいた。編集責任者アンネ・ステリ・ハーレスタ氏は「失敗した」と謝罪し「地方紙にAI画像は載せない。恥ずかしい教訓だ」と述べた。TV 2（5月25日）も、AIで白の色合いを直すつもりが新しい画像が作られ掲載されたと報じた。",
+  "remaining": "",
+  "fixes": {},
+  "add_sources": [
+   "https://www.f-b.no/ki-genererte-bilder-samferdselsminister-jon-ivar-nygard/s/5-59-3609764",
+   "https://www.tv2.no/nyheter/innenriks/lokalavis-med-ki-glipp/17766106/",
+   "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/"
+  ],
+  "dead_sources": [
+   "https://www.tu.no/nyhetsstudio/79669"
+  ]
+ },
+ {
+  "id": "OS-18",
+  "verdict": "確認済",
+  "confirmed": "仲裁人は2025年11月26日、ポリティコが労働協約のAI導入の歯止めに違反したと判断した。2024年の民主党大会などで使ったAI速報要約は「かなりの事実の誤り」を生み訂正もなかったこと、Pro会員向け報告書作成機能は「誤った、ばかげた」内容を出したことを認めた（Nieman Lab、12月1日）。ロー対ウェイド判決の誤りは労組員が示した例だが、会社も「製品チームが修正済み」と答えていた（Semafor、2025年6月8日）。",
+  "remaining": "仲裁判断の全文は見ていない。2つの機能の停止は、仲裁判断のあとの話し合いで決まり、労組が2026年5月22日に発表した。実際に止まった日付は不明。",
+  "fixes": {
+   "response": "2025年11月26日の仲裁判断で労働協約違反と認定された。経営陣は「判断を尊重する」と表明。その後の協議で、会社は2つのAI機能（Capitol AIの報告書作成機能と速報要約）の停止に同意し、労組が2026年5月22日に発表した。"
+  },
+  "add_sources": [
+   "https://www.niemanlab.org/2025/12/politico-management-violated-key-ai-adoption-safeguards-arbitrator-finds/",
+   "https://www.semafor.com/article/06/08/2025/politicos-ai-tool-spits-out-made-up-slop-union-says",
+   "https://newsguild.org/victory-politico-agrees-to-shut-down-both-ai-tools-at-center-of-landmark-arbitration"
+  ],
+  "dead_sources": []
+ },
+ {
+  "id": "OS-20",
+  "verdict": "一部未確認",
+  "confirmed": "ヤンコウィッツ氏本人が2025年7月23日の寄稿で、エコノミック・タイムズの「Global Desk」名義の記事に載った自分の談話について、同紙と話したことも連絡を取ったこともないと述べ、削除を求めた。ニック・ドーズ氏の論評（Newslaundry／The News Minute、8月8日）は、更新版で談話が消えたが訂正や謝罪の表示はないと報じた。",
+  "remaining": "AIで書いたかどうかは推測の段階。本人も「可能性がある」とするにとどまり、同紙は何も説明していない。言い分の食い違いではなく、同紙が黙っている状態。Newslaundryと The News Minuteは同じ論評の共同掲載で、独立した2本ではない。BiharprabhaとThe Quintの件は確認していない。",
+  "fixes": {},
+  "add_sources": [
+   "https://www.thewayfinder.net/p/i-got-trapped-in-the-ai-ouroboros",
+   "https://www.thenewsminute.com/news/why-this-indian-newsroom-ai-story-scandal-should-terrify-readers"
+  ],
+  "dead_sources": []
+ },
+ {
+  "id": "OS-21",
+  "verdict": "確認済",
+  "confirmed": "Isthmus（2025年7月17日）によると、7月13日日曜版1面の再開発の記事に、実在しない喫茶店「Capitol Grounds Café」の共同経営者「Marcus Lee」の談話や、提案書にない計画内容が入っていた。記事は16日に取り下げられ、17日に「無許可のAI使用で作られた誤った情報と談話を含んでいた」とする注記つきで書き直し版が出た。ウィスコンシン大の報道倫理センターは、使われたのはLee Enterprisesが社のパソコンに入れたMicrosoftのCopilotで、記者は解雇されたと書いている。",
+  "remaining": "同紙と親会社は経緯を説明していない。記者は研修も文書のAI方針も無かったと話している。",
+  "fixes": {
+   "date": "2025-07-13",
+   "what_happened": "マディソン中心部の再開発案を扱った日曜版1面の記事（7月13日）に、実在しない喫茶店の共同経営者の談話や、提案書にない計画内容が入っていた。記者の会社のパソコンには、Lee EnterprisesがMicrosoftのCopilotを入れていた。",
+   "response": "7月16日に記事を取り下げ、17日に書き直し版を掲載。「無許可のAI使用で作られた誤った情報と談話を含んでいた」と編集注記。記者を解雇。経緯の詳しい説明はしていない。"
+  },
+  "add_sources": [
+   "https://isthmus.com/api/pv/T4TqRmBzswpow1CkFbg6rN0trqCC8gEAkGQ40uXldN7cG9xE1OZOm4fRwozogupg/++/news/news/wisconsin-state-journal-re-reports-brayton-lot-story/",
+   "https://ethics.sjmc.wisc.edu/2026/01/05/as-ai-changes-the-media-landscape-how-can-local-news-keep-pace/",
+   "https://www.dailycardinal.com/article/2025/11/uw-research-examines-ais-role-in-journalism",
+   "https://isthmus.com/opinion/from-the-editor/this-column-was-not-written-by-ai/"
+  ],
+  "dead_sources": []
+ },
+ {
+  "id": "OS-23",
+  "verdict": "確認済",
+  "confirmed": "業界誌Journalisten（2025年10月28日）によると、NTBは10月15日早朝、テレノールの安全報告書を扱う記事を配信し、まもなく撤回・差し替えた。報告書からの引用とされた5件はどれも原文になく、序文を実在しない保安責任者「ホーコン・ベルグ」のものとしていた（実際は社長の署名）。クリスティーナ・ドルテリンゲル・ニーゴール編集長はAIの誤用と社内ツールを使わなかったことを認め「非常に重大な誤り」とし、テレノールに謝罪した。他の配信を点検したが、ほかの例は見つからなかった。",
+  "remaining": "",
+  "fixes": {
+   "what_happened": "通信大手テレノールの安全報告書を扱った配信記事で、報告書からの引用とされた5件がどれも原文になく、序文を実在しない保安責任者「ホーコン・ベルグ」のものとしていた（実際は社長の署名）。"
+  },
+  "add_sources": [
+   "https://www.journalisten.no/ntb-trakk-sak-med-falske-sitater-og-falsk-kilde-en-veldig-alvorlig-feil/655558",
+   "https://incidentdatabase.ai/cite/1265/"
+  ],
+  "dead_sources": []
+ },
+ {
+  "id": "OS-24",
+  "verdict": "一部未確認",
+  "confirmed": "The Localのニコラス・ヒューン＝ブラウン編集長（2025年11月19日）は、記事で談話を使われた教授やデザイナーらが「話していない」と否定していることを確かめた。ガーディアンは記事を「確認のため削除」とし、Dwellは撤回、スコットランド法曹協会誌は削除し編集長が謝罪した。Nieman Labも同日、ガーディアンとDwellの削除を伝えた。",
+  "remaining": "AI使用は編集長の見立て（文章にAIの特徴がある）にとどまり、本人は「自分の取材による談話だ」と主張して電話を切った。記者が外部のフリーランスで、報道機関自身がAIを使った事例ではない点は事例集の対象として要検討。ガーディアンの削除告知そのものは開けなかった。",
+  "fixes": {
+   "response": "ガーディアンは記事を「確認のため削除」（removed pending review）。Dwellは「編集基準に達していない」として撤回、スコットランド法曹協会誌は削除し編集長が謝罪。Outriderも記事を削除。"
+  },
+  "add_sources": [
+   "https://thelocal.to/investigating-scam-journalism-ai/",
+   "https://thelocal.to/fallout-from-ai-freelancer-investigation",
+   "https://www.niemanlab.org/2025/11/every-media-era-gets-the-fabulists-it-deserves/"
+  ],
+  "dead_sources": []
+ },
+ {
+  "id": "OS-26",
+  "verdict": "確認済",
+  "confirmed": "フィデル・カノ編集局長が動画「Redacción al Desnudo」で、健康欄（Bienestar）の実習記者がAIで記事を書き、有名大学の実在しない専門家の発言としていたことを明かし、「作られた情報を多数掲載した」と謝罪した。同紙は実習生の記事をすべて取り下げ、関係を解消した。Merca2.0（11月19日付の公表とする）とLa Silla Vacía（11月24日）が報じている。",
+  "remaining": "記事の本数と、掲載が続いた期間は不明（報道は「数か月」）。謝罪動画そのものは見ていない。",
+  "fixes": {
+   "what_happened": "健康欄の実習記者が対話型AIを使い、有名大学の実在しない専門家の発言として記事を書き、数か月にわたって編集者の目をすり抜けて掲載されていた。"
+  },
+  "add_sources": [
+   "https://www.merca20.com/?p=12535861",
+   "https://www.lasillavacia.com/?p=386964",
+   "https://www.elheraldo.co/columnas-de-opinion/2025/11/28/el-desafio-es-humano/"
+  ],
+  "dead_sources": []
+ },
+ {
+  "id": "OS-32",
+  "verdict": "確認済",
+  "confirmed": "Crikey自身の説明（2026年3月19日）によると、AI研究者トビー・ウォルシュ氏の指摘を受けて筆者に確かめたところ、ChatGPTの使用を認めたため、3月18日の記事と同じ連載の過去3本、計4本を削除した。筆者は丸ごと書かせたのではなく、点検、校正、小見出しや言い回しの案に使ったと説明した。ソフィー・ブラック編集長は、寄稿前に編集方針を筆者に送るべきだったと認めた。Press Gazetteも同じ内容を報じ、The Saturday Paperの同じ筆者の記事にAI使用の注記がついたと伝えた。",
+  "remaining": "削除した記事に事実の誤りがあったかは示されていない。方針違反としての削除。",
+  "fixes": {},
+  "add_sources": [
+   "https://www.crikey.com.au/2026/03/19/crikey-responds-to-ai-claim-about-article-published-on-march-18/",
+   "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/"
+  ],
+  "dead_sources": []
+ },
+ {
+  "id": "OS-36",
+  "verdict": "確認済",
+  "confirmed": "デンマークの業界誌Journalistenとvidenskab.dk（ともに2026年5月27日）によると、ベルリンスケの農薬禁止の記事に引用された教授3人のうち、オーフス大の「ラース・モーエンセン教授」と工科大学（DTU）の「アンネ・ケア・ニールセン教授」は実在せず、3人目はDTUではなくオーフス大の上席研究員で、同紙と話していないと否定した。記者は社内のAIツールで以前の記事の専門家発言をまとめようとしたが、その記事が読み込まれておらず、AIが人物と談話を作った。見つけたのは競合紙Information。トム・イェンセン編集長は記者を自宅待機とし、「信頼を損なう」と認めた。",
+  "remaining": "「7段落を削除し談話2件を訂正」「外部の調査」はPress Gazetteの記述のみで、デンマーク語の報道では確かめられなかった。ベルリンスケ自身の記事は開けなかった。",
+  "fixes": {
+   "what_happened": "飲み水を守るための農薬禁止をめぐる経済評議会の報告を扱った記事で、引用した教授3人のうち2人（オーフス大と工科大学の「教授」）が実在せず、3人目の実在の研究者も同紙と話していないと否定した。社内のAIツールに以前の記事の専門家発言をまとめさせたが、その記事が読み込まれていなかった。競合紙Informationが見つけた。",
+   "response": "記事を訂正し、記者を自宅待機として調査。トム・イェンセン編集長は社のAI指針違反と認め「信頼を損なう」と述べた。AI利用は続けると表明。"
+  },
+  "add_sources": [
+   "https://journalisten.dk/berlingske-hjemsender-journalist-for-forkerte-og-opdigtede-ai-citater/",
+   "https://videnskab.dk/kultur-samfund/berlingske-citerede-fiktive-eksperter-og-brugte-ai-i-artikel-om-sproejteforbud/",
+   "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/"
+  ],
+  "dead_sources": []
+ },
+ {
+  "id": "OS-38",
+  "verdict": "一部未確認",
+  "confirmed": "Policy Optionsのレ・ペロー編集長は2026年9月24日、「ダニエル・ロブソン」の身元を確かめられないとして2025年10月の記事を撤回した。ビデオ通話や経歴の確認を拒まれ、メールや未掲載の原稿にAIの痕跡があり、顔写真にも画像解析で疑いが出たという。The Hubは9月29日に6本を削除した。カナダ通信の配信（CP24など）も、各媒体が実在しないとみられるとして記事を外したと報じた。",
+  "remaining": "「20本以上」「6媒体」の数は確かめられず、Türkiye Todayは「数十本」としている。Policy Optionsは本文自体には問題が見当たらなかったとしており、記事の中身に誤報があったかは不明。モロッコの反体制派への攻撃はTürkiye Todayの報道のみ。外部の投稿者の事例で、報道機関自身がAIを使った事例ではない点は要検討。",
+  "fixes": {},
+  "add_sources": [
+   "https://policyoptions.irpp.org/2026/09/daniel-robson-article-withdrawn/",
+   "https://thehub.ca/2026/09/30/a-statement-on-articles-by-daniel-robson/",
+   "https://cp24.com/news/canada/2026/10/03/byline-or-bot-ai-generated-journalists-start-to-appear-in-canada",
+   "https://globalnews.ca/news/12086525/ai-journalists-canada/",
+   "https://turkiyetoday.com/world/exclusivefake-ai-columnist-dupes-canadian-press-to-target-moroccan-dissidents-and-a-t-3229120"
+  ],
+  "dead_sources": []
+ },
+ {
+  "id": "OS-39",
+  "verdict": "確認済",
+  "confirmed": "El Comercio自身の説明（2026年10月20日）によると、詩人エルキ・ブルゴス氏の作品集を伝える記事に、「このほうがうまくいくと思う」で始まり、見出しで「全集」などの言葉を避けるよう勧める編集の助言のような段落が残っていた。記者が社の規則に反してAIを使い、人による確認もなかったと認め、記事を削除して謝罪し、手順の見直しと研修を約束した。",
+  "remaining": "独立した報道は見つからなかった（ペルーの他紙の検索でも出ず）。",
+  "fixes": {},
+  "add_sources": [
+   "https://elcomercio.pe/desde-la-redaccion/sobre-uso-de-inteligencia-artificial-en-una-nota-de-el-comercio-noticia/"
+  ],
+  "dead_sources": []
+ }
+]
