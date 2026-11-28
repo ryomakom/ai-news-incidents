@@ -1,0 +1,205 @@
+[
+ {
+  "id": "FK-05",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.boomlive.in/fact-check/indian-media-misreporting-operation-sindoor-pakistan-pahalgam-kashmir-jammu-army-28517", "status": "開けた"},
+   {"url": "https://www.bellingcat.com/news/rest-of-world/2025/05/09/india-pakistan-conflict-how-a-deepfake-video-made-it-mainstream", "status": "開けた"},
+   {"url": "https://www.altnews.in/news-outlets-first-publish-then-delete-reports-based-on-fake-video-of-paks-ahmed-sharif-confirming-loss-of-jets/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "JP-01",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "human_check", "problem": "出典と違う", "current": "編集部は「生成AIをとりまく様々な論点・問題点についての検討が十分ではなかった」と説明。", "evidence": "原文は「制作過程において、編集部で生成AIをとりまく様々な論点・問題点についての検討が十分ではなく」。かぎかっこ内の語尾が原文と異なる", "source": "https://www.j-cast.com/2023/06/07462926.html", "suggest": "編集部が企画として制作。編集部は「制作過程において、編集部で生成AIをとりまく様々な論点・問題点についての検討が十分ではなく」と説明。"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.j-cast.com/2023/06/07462926.html", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-08",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.cbsnews.com/news/georgie-purcell-altered-image-9news-melbourne-apology", "status": "開けた"},
+   {"url": "https://www.rnz.co.nz/news/world/507960/nine-apologises-for-using-digitally-altered-image-of-animal-justice-party-mp-georgie-purcell", "status": "開けた"},
+   {"url": "https://www.thenewdaily.com.au/news/state/vic/2024/01/31/georgie-purcell-photoshop-image", "status": "開けず"},
+   {"url": "https://www.bandt.com.au/any-changes-would-have-required-human-intervention-adobe-fires-back-at-nine-over-georgie-purcell-photoshopping/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-33",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.koreaherald.com/article/10709478", "status": "開けた"},
+   {"url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/04/south-korean-tv-under-fire-over-profanity-glitch-in-ai-subtitles-for-artemis-ii", "status": "開けた"},
+   {"url": "https://www.sidae.com/article/2026040307330090763", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-10",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "human_check", "problem": "出典に無い", "current": "報道機関のロゴの下に表示された。", "evidence": "The Register・RNZとも、要約が報道機関の通知として（報道機関に帰属する形で）表示されたとはあるが、ロゴの下に表示されたという記述は無い", "source": "https://www.theregister.com/2024/12/20/apple_ai_headline_summaries/", "suggest": "なし。端末上で自動に要約され、報道機関の通知として表示された。"},
+   {"field": "harm", "problem": "出典に無い", "current": "報道機関の名とロゴで偽の速報が届き", "evidence": "出典は報道機関の名に帰属させた偽情報（RSF「false information attributed to a media outlet」）とするのみで、ロゴへの言及は無い", "source": "https://www.theregister.com/2024/12/20/apple_ai_headline_summaries/", "suggest": "報道機関の名で偽の速報が届き、信用を傷つけた。"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.theregister.com/2024/12/20/apple_ai_headline_summaries/", "status": "開けた"},
+   {"url": "https://www.rnz.co.nz/news/top/539230/apple-pulls-ai-generated-news-notifications-after-generating-fake-headlines", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-31",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "response", "problem": "出典と違う", "current": "編集注記を付けてガーディアンの書評にリンク。評者との関係を打ち切り、", "evidence": "文が途中で切れている。出典では、社内調査をしてガーディアンに通知し、3月30日に編集注記（AI使用を明かしガーディアンの書評にリンク）を付け、評者（アレックス・プレストン氏）は今後書かないとした。広報は「重大な違反」と表明", "source": "https://thewrap.com/media-platforms/journalism/new-york-times-cuts-ties-with-writer-ai", "suggest": "社内で調べてガーディアンに通知。3月30日に編集注記を付けてAI使用を明かし、ガーディアンの書評にリンク。評者との関係を打ち切った。"},
+   {"field": "human_check", "problem": "出典に無い", "current": "評者も編集者も気づかず掲載。", "evidence": "出典は評者が混入に気づかなかったと認めたことのみ。編集者が気づかなかったという記述は無い（読者の指摘で3月下旬に発覚）", "source": "https://www.kirkusreviews.com/news-and-features/articles/nyt-drops-book-reviewer-who-admits-to-ai-use", "suggest": "評者はAIが入れた他の書評の言葉に気づかなかったと認めた。掲載後、読者の指摘まで発覚しなかった。"}
+  ],
+  "sources_checked": [
+   {"url": "https://thewrap.com/media-platforms/journalism/new-york-times-cuts-ties-with-writer-ai", "status": "開けた"},
+   {"url": "https://www.kirkusreviews.com/news-and-features/articles/nyt-drops-book-reviewer-who-admits-to-ai-use", "status": "開けた"},
+   {"url": "https://futurism.com/artificial-intelligence/nyt-cuts-ties-with-writer-ai", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-02",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.theregister.com/2023/11/08/adobe_ai_israel_hamas_war_pics/", "status": "開けた"},
+   {"url": "https://www.crikey.com.au/2023/11/01/israel-gaza-adobe-artificial-intelligence-images-fake-news/", "status": "開けた"},
+   {"url": "https://www.vice.com/en/article/adobe-is-selling-fake-ai-generated-images-of-violence-in-gaza-and-israel/", "status": "開けた"},
+   {"url": "https://futurism.com/adobe-caught-selling-ai-generated-images-israel-palestine-violence", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-01",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.dawn.com/news/1755234", "status": "開けた"},
+   {"url": "https://www.npr.org/2023/05/22/1177590231/fake-viral-images-of-an-explosion-at-the-pentagon-were-probably-created-by-ai", "status": "開けず"},
+   {"url": "https://www.aljazeera.com/news/2023/5/23/fake-pentagon-explosion-photo-goes-viral-how-to-spot-an-ai-image", "status": "開けた"},
+   {"url": "https://gizmodo.com/pentagon-explosion-twitter-rt-news-elon-musk-1850461869", "status": "開けた"},
+   {"url": "https://www.newslaundry.com/2023/05/23/is-it-real-or-is-it-ai-indian-news-outlets-run-fake-image-of-pentagon-fire-as-breaking-news", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-12",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "human_check", "problem": "言い過ぎ", "current": "編集者がAIで書いた文章を確認せず掲載（雑誌側は「不注意な編集者」と説明）。", "evidence": "The Low Countriesでは、編集責任者が「編集者の一人が調べもので不注意だった（careless in her research）」と説明したとあるだけ。編集者がAI文章を確認せず掲載したという記述は無い。同誌は書いたのはフリーランスとも伝える", "source": "https://the-low-countries.com/article/artificial-intelligence", "suggest": "雑誌側は当初、AIには触れず「編集者の一人が調べもので不注意だった」と説明。確認の手順は出典に無い。"}
+  ],
+  "sources_checked": [
+   {"url": "https://nos.nl/l/2551766", "status": "開けた"},
+   {"url": "https://the-low-countries.com/article/artificial-intelligence", "status": "開けた"},
+   {"url": "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/", "status": "開けた"},
+   {"url": "https://nos.nl/artikel/2551766-ai-gebruiken-voor-artikelen-belangrijk-dat-redacties-transparant-zijn", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-32",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/", "status": "開けた"},
+   {"url": "https://www.crikey.com.au/2026/03/19/crikey-responds-to-ai-claim-about-article-published-on-march-18/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "JP-02",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "response", "problem": "言い過ぎ", "current": "同様の機能は今後作らないとした。", "evidence": "原文「今後は、本件に関連する十分な理解・知見を得るまでの間、それに付随する機能開発は一切停止するとともに、開発・リリースフローなどの全面的な見直し・改善をおこなってまいります」。期限付きの停止で、恒久的にやめるとはしていない", "source": "https://www.j-cast.com/2023/09/19469129.html?p=all", "suggest": "十分な理解・知見を得るまで関連する機能開発を一切停止し、開発・公開の手順を全面的に見直すとした。"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.j-cast.com/2023/09/19469129.html?p=all", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-22",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://pressgazette.co.uk/publishers/digital-journalism/wired-and-business-insider-remove-ai-written-freelance-articles/", "status": "開けた"},
+   {"url": "https://www.thewrap.com/wired-business-insider-take-down-fake-articles-ai-freelance-writer-margaux-blanchard/", "status": "開けた"},
+   {"url": "https://talkingbiznews.com/media-news/business-insider-eic-weve-removed-some-first-person-essays/", "status": "開けた"},
+   {"url": "https://www.niemanlab.org/reading/business-insider-yanked-40-essays-with-suspect-bylines-are-they-related/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "JP-03",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "title_ja", "problem": "言い過ぎ", "current": "本物の画像を「生成AIのフェイク」と誤って紹介し謝罪", "evidence": "出典は、ハマス幹部の画像が2014年以前から出回っていた可能性が非常に高い、子どもの画像は生成AI製と断定できる根拠がなかった、とするのみ。画像が「本物」と確かめられたとは書いていない", "source": "https://www.itmedia.co.jp/news/articles/2311/08/news180.html", "suggest": "サンデーモーニング、根拠なく画像を「生成AIのフェイク」と断定して紹介し謝罪"},
+   {"field": "harm", "problem": "言い過ぎ", "current": "本物の報道写真をフェイク扱いし、戦地の被害の信用を損ねかねない誤報。", "evidence": "同上。画像が報道写真であることも本物であることも出典は確認していない", "source": "https://www.itmedia.co.jp/news/articles/2311/08/news180.html", "suggest": "AI製と確かめられていない画像をフェイクと断定し、戦地の被害の信用を損ねかねない誤報。"},
+   {"field": "discovered_by", "problem": "出典に無い", "current": "放送後、視聴者・SNS利用者が画像の出どころを調べて指摘", "evidence": "ITmediaは「放送後、指摘が相次いだ」とするのみで、指摘者や調べ方は書いていない。日刊ゲンダイも指摘者に触れていない", "source": "https://www.itmedia.co.jp/news/articles/2311/08/news180.html", "suggest": "放送後に指摘が相次いだ（指摘者は報道では不明）"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.itmedia.co.jp/news/articles/2311/08/news180.html", "status": "開けた"},
+   {"url": "https://www.nikkan-gendai.com/articles/view/geino/331805", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-35",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://simonwillison.net/2026/May/10/new-york-times-editors-note/", "status": "開けた"},
+   {"url": "https://pxlnv.com/linklog/times-poilievre-fabricated-quote/", "status": "開けず"},
+   {"url": "https://futurism.com/artificial-intelligence/new-york-times-freelancers-ai-rules", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-01",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://futurism.com/msn-ai-brandon-hunter-useless", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-05",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "what_happened", "problem": "言い過ぎ", "current": "主要作品も抜け落ちていた", "evidence": "Futurism「excluded some more recent chapters and spinoffs」。抜けたのは最近の作品やスピンオフの一部で、「主要作品」とは書いていない", "source": "https://futurism.com/gizmodo-ai-star-wars-article-google", "suggest": "最近の作品やスピンオフの一部も抜け落ちていた"},
+   {"field": "response", "problem": "出典に無い", "current": "会社はAI記事を続ける方針を示した。", "evidence": "開けた出典（TheWrap、Futurism）の本文に記述なし。Futurismの関連記事リンクの見出しにあるだけ。Mediaiteは開けず", "source": "https://futurism.com/gizmodo-ai-star-wars-article-google", "suggest": "一部を訂正したが、残る誤りについて会社は質問に答えなかった。"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.thewrap.com/ai-gizmodo-io9-star-wars-article-retraction", "status": "開けた"},
+   {"url": "https://futurism.com/gizmodo-ai-star-wars-article-google", "status": "開けた"},
+   {"url": "https://www.mediaite.com/media/tech/fcking-dogsht-g-o-media-editor-tears-into-management-over-embarrassing-ai-generated-article-riddled-with-basic-errors/", "status": "開けず"}
+  ]
+ },
+ {
+  "id": "OS-24",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://thelocal.to/investigating-scam-journalism-ai/", "status": "開けた"},
+   {"url": "https://thelocal.to/fallout-from-ai-freelancer-investigation", "status": "開けた"},
+   {"url": "https://www.niemanlab.org/2025/11/every-media-era-gets-the-fabulists-it-deserves/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-07",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://about.fb.com/news/2024/07/review-of-fact-checking-label-and-meta-ai-responses/", "status": "開けた"},
+   {"url": "https://www.engadget.com/meta-explains-why-its-ai-claimed-trumps-assassination-attempt-didnt-happen-120002196.html", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-13",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://dfrlab.org/2025/06/24/grok-struggles-with-fact-checking-amid-israel-iran-war/", "status": "開けた"}
+  ]
+ }
+]

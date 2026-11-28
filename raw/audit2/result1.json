@@ -1,0 +1,197 @@
+[
+ {
+  "id": "PF-06",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://techcrunch.com/2024/08/05/secretaries-of-state-urge-x-to-stop-its-grok-chatbot-from-spreading-election-misinformation", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-07",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "human_check", "problem": "言い過ぎ", "current": "番組の差し込み映像として、確認なく使われた。", "evidence": "出典は、ゲーツ氏が謝罪で「Bロール（差し込み映像）の一部としてAI生成画像を使った」と述べたことを伝えるだけ。確認の有無には触れていない。放送は水曜、謝罪は翌木曜の夜。", "source": "https://kesq.com/money/cnn-business-consumer/2025/08/15/a-trump-favored-maga-network-praised-an-increase-in-women-soldiers-its-images-were-fake/", "suggest": "番組の差し込み映像として使われた（確認の経緯は不明）。"}
+  ],
+  "sources_checked": [
+   {"url": "https://kesq.com/money/cnn-business-consumer/2025/08/15/a-trump-favored-maga-network-praised-an-increase-in-women-soldiers-its-images-were-fake/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-13",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "what_happened", "problem": "出典と違う", "current": "ボーイング機の飛行士2人が「初めて」船外活動をしたと見出しで誤って伝えた（実際は2人とも経験者）", "evidence": "見出しは \"The Boeing Starliner astronauts took their first spacewalk\"。2人（ウィリアムズ氏とウィルモア氏）はボーイングの宇宙船スターライナーで国際宇宙ステーションに行った飛行士で、ともに船外活動の経験者。", "source": "https://futurism.com/quartz-ai-generated-article-boeing-astronauts", "suggest": "ボーイングの宇宙船「スターライナー」で宇宙ステーションに行った飛行士2人が「初めて」船外活動をしたと見出しで誤って伝えた（実際は2人とも経験者）"}
+  ],
+  "sources_checked": [
+   {"url": "https://techcrunch.com/2025/01/27/quartz-has-been-quietly-publishing-ai-generated-news-articles", "status": "開けた"},
+   {"url": "https://futurism.com/quartz-ai-generated-article-boeing-astronauts", "status": "開けた"},
+   {"url": "https://futurism.com/quartz-ai-generated-articles-slop-errors", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-36",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/", "status": "開けた"},
+   {"url": "https://vibegraveyard.ai/story/berlingske-ai-fabricated-quotes-fake-professor/", "status": "開けた"},
+   {"url": "https://journalisten.dk/berlingske-hjemsender-journalist-for-forkerte-og-opdigtede-ai-citater/", "status": "開けた"},
+   {"url": "https://videnskab.dk/kultur-samfund/berlingske-citerede-fiktive-eksperter-og-brugte-ai-i-artikel-om-sproejteforbud/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-12",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "what_happened", "problem": "言い過ぎ", "current": "ChatGPTは存在しない写真の出典まで具体的に示した。", "evidence": "利用者が共有し、後にChatGPTの回答だと述べた画面が、国防総省系の画像配信サイトDVIDSと2021年の日付を挙げた。PolitiFactがDVIDSを探したが該当する写真は見つからなかった。ChatGPTが出典を作ったとは断定していない。", "source": "https://www.politifact.com/factchecks/2025/jun/10/social-media/Gavin-Newsom-photos-los-angeles-troops/", "suggest": "ChatGPTの回答とされる画面は、国防総省系の画像配信サイトDVIDSを出典に挙げたが、PolitiFactが探しても該当する写真は見つからなかった。"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.politifact.com/factchecks/2025/jun/10/social-media/Gavin-Newsom-photos-los-angeles-troops/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-09",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.engadget.com/ai/wall-street-journal-and-new-york-post-are-suing-perplexity-ai-for-copyright-infringement-050135219.html", "status": "開けた"},
+   {"url": "https://techcrunch.com/2024/10/21/content-kleptocracy-news-corp-outlets-sue-perplexity-over-scraped-stories", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-01",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://futurism.com/the-byte/cnet-ai-errors", "status": "開けた"},
+   {"url": "https://www.engadget.com/cnet-corrected-41-of-its-77-ai-written-articles-201519489.html", "status": "開けた"},
+   {"url": "https://www.theregister.com/2023/01/19/cnet_reviewing_ai_authored_stories/", "status": "開けた"},
+   {"url": "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-04",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://computing.co.uk/news/4194162/musks-pushed-fake-iran-israel-headline-generated-ai-chatbot-grok", "status": "開けた"},
+   {"url": "https://www.euronews.com/2024/04/11/no-iran-has-not-started-attacking-tel-aviv", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-11",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://abcnews.go.com/Technology/wireStory/polish-radio-station-abandons-ai-presenters-outcry-115234983", "status": "開けず"},
+   {"url": "https://notesfrompoland.com/2024/10/28/polish-broadcaster-shuts-down-ai-run-radio-station-after-a-week-following-backlash/", "status": "開けた"},
+   {"url": "https://www.euronews.com/2024/10/24/radio-station-in-poland-fired-its-journalists-and-replaced-them-with-ai-presenters", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-21",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://isthmus.com/opinion/from-the-editor/this-column-was-not-written-by-ai/", "status": "開けた"},
+   {"url": "https://ethics.sjmc.wisc.edu/2026/01/05/as-ai-changes-the-media-landscape-how-can-local-news-keep-pace/", "status": "開けた"},
+   {"url": "https://isthmus.com/api/pv/T4TqRmBzswpow1CkFbg6rN0trqCC8gEAkGQ40uXldN7cG9xE1OZOm4fRwozogupg/++/news/news/wisconsin-state-journal-re-reports-brayton-lot-story/", "status": "開けた"},
+   {"url": "https://www.dailycardinal.com/article/2025/11/uw-research-examines-ais-role-in-journalism", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-28",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://404media.co/ars-technica-pulls-article-with-ai-fabricated-quotes-about-ai-generated-article", "status": "開けた"},
+   {"url": "https://thewrap.com/media-platforms/journalism/ars-technica-fires-ai-reporter-fabricated-quotes", "status": "開けた"},
+   {"url": "https://futurism.com/artificial-intelligence/ars-technica-fires-reporter-ai-quotes", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-16",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "harm", "problem": "出典に無い", "current": "テロ事件の英雄の身元を誤り、偽サイトの作り話を広めた。", "evidence": "出典はハヌカの祭りで起きた銃撃（少なくとも16人死亡）と書くだけで、テロとは呼んでいない。偽サイトにも触れていない。書かれているのは、取り違えの繰り返し、米ブラウン大の銃撃との混同、無関係な回答（パレスチナでの銃撃の話など）。", "source": "https://www.engadget.com/ai/grok-is-spreading-inaccurate-info-again-this-time-about-the-bondi-beach-shooting-203946515.html", "suggest": "銃撃犯から銃を奪った男性の身元を誤り、別の銃撃事件と混同した情報を広めた。"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.engadget.com/ai/grok-is-spreading-inaccurate-info-again-this-time-about-the-bondi-beach-shooting-203946515.html", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-19",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://nos.nl/l/2572829", "status": "開けた"},
+   {"url": "https://www.brusselstimes.com/belgium/1650005/felmish-broadcasters-discovers-massive-ai-use-in-popular-magazines/", "status": "開けた"},
+   {"url": "https://www.lalibre.be/culture/medias-tele/2025/06/28/plus-de-la-moitie-des-articles-publies-au-cours-des-3-derniers-mois-sur-le-site-flamand-du-magazine-elle-auraient-ete-generes-par-lia-25DVMCUISRH3VLXTPKLMPI2HPY/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-12",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "what_happened", "problem": "出典に無い", "current": "逮捕は本当だったが、写真は元の写真をAIで加工したもので、署は後に加工前の写真を投稿した。", "evidence": "出典は写真がAIで作られたこと、署が後に加工前の画像に差し替えたことを書くが、逮捕が実際にあったかは確かめていない（テレグラフが容疑者名や錠剤53錠まで事実として報じたとはある）。", "source": "https://pressgazette.co.uk/news/thai-police-in-drag/", "suggest": "写真は元の写真をAIで加工したもので、署は後に加工前の写真を投稿した。"}
+  ],
+  "sources_checked": [
+   {"url": "https://pressgazette.co.uk/news/thai-police-in-drag/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-08",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "discovered_by", "problem": "出典と違う", "current": "ネット上の指摘、Futurism等", "evidence": "ニュースマックスの解説者で情報分析家のライアン・マクベス氏が動画で誤りを指摘した、とFuturismが報じている。", "source": "https://futurism.com/artificial-intelligence/newsmax-airs-ai-video-real", "suggest": "ニュースマックスの解説者ライアン・マクベス氏が動画で指摘（Futurismが報道）"},
+   {"field": "response", "problem": "出典と違う", "current": "CEOが訂正を出すと述べたとの話もあるが未確認。", "evidence": "マクベス氏が、AI製の証拠をクリストファー・ラディCEOに送り、ラディ氏が訂正を出すと言ったと述べている。Futurismはこれを確認できていない。話の出どころはマクベス氏と特定されている。", "source": "https://futurism.com/artificial-intelligence/newsmax-airs-ai-video-real", "suggest": "マクベス氏は、ラディCEOが訂正を出すと述べたとしているが、Futurismは確認できていない。"}
+  ],
+  "sources_checked": [
+   {"url": "https://futurism.com/artificial-intelligence/newsmax-airs-ai-video-real", "status": "開けた"},
+   {"url": "https://ca.news.yahoo.com/now-ai-fakes-fooling-news-203523513.html", "status": "中身が合わない"},
+   {"url": "https://ryanmcbeth.substack.com/p/how-an-ai-deepfake-fooled-the-pros", "status": "中身が合わない"}
+  ]
+ },
+ {
+  "id": "PF-02",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "discovered_by", "problem": "出典に無い", "current": "読者の苦情、ガーディアン", "evidence": "出典は投票がどう見つかったかを書いておらず、読者の苦情にも触れていない。", "source": "https://futurism.com/microsoft-ai-poll-guardian", "suggest": "ガーディアン（最初の発見者は出典に記載なし）"}
+  ],
+  "sources_checked": [
+   {"url": "https://futurism.com/microsoft-ai-poll-guardian", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-07",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://futurism.com/sports-illustrated-ai-generated-writers", "status": "開けた"},
+   {"url": "https://fortune.com/2023/11/28/sports-illustrated-ai-written-articles-reporters-who-dont-exist/", "status": "開けた"},
+   {"url": "https://www.cbsnews.com/news/sports-illustrated-denies-using-ai-fake-writers-to-produce-stories", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-10",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://mediabiasfactcheck.com/fact-check-did-ms-now-share-an-ai-manipulated-photo-of-alex-pretti", "status": "開けた"},
+   {"url": "https://oecd.ai/en/incidents/2026-01-28-d2dc", "status": "開けた"},
+   {"url": "https://www.snopes.com/fact-check/alex-pretti-photo-ai-msnbc/", "status": "開けず"},
+   {"url": "https://www.foxnews.com/media/ms-now-changes-ai-altered-image-minnesota-shooting-victim-alex-pretti-after-backlash", "status": "開けた"},
+   {"url": "https://web.archive.org/web/2026/https://petapixel.com/2026/01/30/this-ai-enhanced-photo-of-alex-pretti-was-aired-by-major-news-outlets/", "status": "開けず"}
+  ]
+ },
+ {
+  "id": "PF-15",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.engadget.com/ai/google-discover-is-testing-ai-generated-headlines-and-they-arent-good-234700720.html", "status": "開けた"},
+   {"url": "https://9to5google.com/2026/01/23/google-discover-ai-headlines-feature/", "status": "開けた"}
+  ]
+ }
+]

@@ -24,7 +24,8 @@
    "form": "S",
    "sub": "X",
    "breach": "trust",
-   "finder": "他媒体・調査者"
+   "finder": "他媒体・調査者",
+   "system": "stopped"
   },
   "OS-02": {
    "form": "S",
@@ -35,7 +36,8 @@
    "form": "X",
    "sub": "Q",
    "breach": "decision",
-   "finder": "不明"
+   "finder": "不明",
+   "person": true
   },
   "OS-04": {
    "form": "W",
@@ -50,7 +52,8 @@
   "JP-01": {
    "form": "X",
    "breach": "decision",
-   "finder": "読者・視聴者"
+   "finder": "読者・視聴者",
+   "system": "stopped"
   },
   "OS-05": {
    "form": "S",
@@ -60,12 +63,14 @@
   "JP-02": {
    "form": "X",
    "breach": "auto",
-   "finder": "不明"
+   "finder": "不明",
+   "system": "stopped"
   },
   "OS-06": {
    "form": "S",
    "breach": "auto",
-   "finder": "読者・視聴者"
+   "finder": "読者・視聴者",
+   "system": "stopped"
   },
   "PF-01": {
    "form": "S",
@@ -90,7 +95,8 @@
   "OS-07": {
    "form": "W",
    "breach": "outside",
-   "finder": "他媒体・調査者"
+   "finder": "他媒体・調査者",
+   "system": "stopped"
   },
   "PF-03": {
    "form": "E",
@@ -115,7 +121,8 @@
   "OS-09": {
    "form": "W",
    "breach": "decision",
-   "finder": "他媒体・調査者"
+   "finder": "他媒体・調査者",
+   "system": "continued"
   },
   "PF-07": {
    "form": "R",
@@ -135,13 +142,15 @@
   "OS-10": {
    "form": "Q",
    "breach": "rogue",
-   "finder": "他媒体・調査者"
+   "finder": "他媒体・調査者",
+   "person": true
   },
   "OS-11": {
    "form": "X",
    "sub": "Q",
    "breach": "decision",
-   "finder": "読者・視聴者"
+   "finder": "読者・視聴者",
+   "system": "stopped"
   },
   "PF-09": {
    "form": "Q",
@@ -151,7 +160,8 @@
   "JP-04": {
    "form": "E",
    "breach": "trust",
-   "finder": "読者・視聴者"
+   "finder": "読者・視聴者",
+   "system": "stopped"
   },
   "PF-10": {
    "form": "S",
@@ -161,7 +171,8 @@
   "OS-12": {
    "form": "S",
    "breach": "rogue",
-   "finder": "当事者"
+   "finder": "当事者",
+   "policy_broken": true
   },
   "OS-13": {
    "form": "S",
@@ -171,12 +182,14 @@
   "JP-05": {
    "form": "S",
    "breach": "auto",
-   "finder": "不明"
+   "finder": "不明",
+   "system": "stopped"
   },
   "OS-15": {
    "form": "S",
    "breach": "auto",
-   "finder": "他媒体・調査者"
+   "finder": "他媒体・調査者",
+   "system": "continued"
   },
   "FK-03": {
    "form": "F",
@@ -186,7 +199,8 @@
   "OS-14": {
    "form": "S",
    "breach": "auto",
-   "finder": "他媒体・調査者"
+   "finder": "他媒体・調査者",
+   "system": "continued"
   },
   "FK-04": {
    "form": "F",
@@ -196,7 +210,8 @@
   "OS-17": {
    "form": "P",
    "breach": "trust",
-   "finder": "当事者"
+   "finder": "当事者",
+   "system": "stopped"
   },
   "FK-05": {
    "form": "F",
@@ -206,7 +221,8 @@
   "OS-16": {
    "form": "E",
    "breach": "outside",
-   "finder": "読者・視聴者"
+   "finder": "読者・視聴者",
+   "person": true
   },
   "FK-06": {
    "form": "F",
@@ -216,7 +232,8 @@
   "OS-18": {
    "form": "S",
    "breach": "auto",
-   "finder": "社内"
+   "finder": "社内",
+   "system": "stopped"
   },
   "PF-12": {
    "form": "R",
@@ -237,7 +254,8 @@
   "OS-19": {
    "form": "W",
    "breach": "decision",
-   "finder": "他媒体・調査者"
+   "finder": "他媒体・調査者",
+   "system": "continued"
   },
   "OS-20": {
    "form": "Q",
@@ -248,12 +266,13 @@
    "form": "Q",
    "sub": "E",
    "breach": "rogue",
-   "finder": "不明"
+   "finder": "不明",
+   "person": true
   },
   "FK-07": {
    "form": "F",
    "breach": "outside",
-   "finder": "他媒体・調査者"
+   "finder": "不明"
   },
   "OS-22": {
    "form": "W",
@@ -270,7 +289,8 @@
    "form": "Q",
    "sub": "E",
    "breach": "rogue",
-   "finder": "当事者"
+   "finder": "当事者",
+   "policy_broken": true
   },
   "FK-08": {
    "form": "F",
@@ -295,13 +315,15 @@
   "OS-25": {
    "form": "L",
    "breach": "rogue",
-   "finder": "読者・視聴者"
+   "finder": "読者・視聴者",
+   "policy_broken": true
   },
   "OS-26": {
    "form": "Q",
    "sub": "E",
    "breach": "rogue",
-   "finder": "不明"
+   "finder": "不明",
+   "person": true
   },
   "JP-07": {
    "form": "P",
@@ -333,12 +355,14 @@
   "OS-28": {
    "form": "Q",
    "breach": "trust",
-   "finder": "当事者"
+   "finder": "当事者",
+   "person": true
   },
   "FK-11": {
    "form": "F",
    "breach": "outside",
-   "finder": "読者・視聴者"
+   "finder": "読者・視聴者",
+   "person": true
   },
   "PF-17": {
    "form": "R",
@@ -348,7 +372,8 @@
   "OS-30": {
    "form": "Q",
    "breach": "trust",
-   "finder": "他媒体・調査者"
+   "finder": "他媒体・調査者",
+   "person": true
   },
   "OS-32": {
    "form": "L",
@@ -358,7 +383,8 @@
   "OS-31": {
    "form": "X",
    "breach": "outside",
-   "finder": "読者・視聴者"
+   "finder": "読者・視聴者",
+   "person": true
   },
   "OS-33": {
    "form": "S",
@@ -379,7 +405,10 @@
    "form": "Q",
    "sub": "E",
    "breach": "trust",
-   "finder": "他媒体・調査者"
+   "finder": "他媒体・調査者",
+   "person": true,
+   "system": "continued",
+   "policy_broken": true
   },
   "FK-12": {
    "form": "F",
@@ -389,7 +418,8 @@
   "JP-08": {
    "form": "Q",
    "breach": "trust",
-   "finder": "読者・視聴者"
+   "finder": "読者・視聴者",
+   "policy_broken": true
   },
   "OS-37": {
    "form": "W",
@@ -409,7 +439,13 @@
   "OS-39": {
    "form": "L",
    "breach": "rogue",
-   "finder": "不明"
+   "finder": "不明",
+   "policy_broken": true
   }
+ },
+ "outcome_labels": {
+  "person": "書き手・担当者が辞めた・外された・職務停止・自宅待機・召還",
+  "system": "会社の仕組み・企画を続けた（continued）か止めた（stopped）",
+  "policy_broken": "社内にAIの決まりがあったのに破れたと台帳に書かれている"
  }
 }

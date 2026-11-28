@@ -1,0 +1,456 @@
+[
+ {
+  "id": "FK-04",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {
+    "url": "https://www.cna.com.tw/news/afe/202503310336.aspx",
+    "status": "開けた"
+   },
+   {
+    "url": "https://oecd.ai/en/incidents/2025-03-31-f194",
+    "status": "開けた"
+   }
+  ]
+ },
+ {
+  "id": "OS-02",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {
+    "url": "https://futurism.com/neoscope/magazine-mens-journal-errors-ai-health-article",
+    "status": "開けた"
+   },
+   {
+    "url": "https://www.niemanlab.org/reading/mens-journal-publishes-serious-errors-in-first-ai-generated-health-article/",
+    "status": "開けた"
+   },
+   {
+    "url": "https://www.thedailybeast.com/mens-journal-corrects-errors-in-ai-generated-health-story/",
+    "status": "開けた"
+   }
+  ]
+ },
+ {
+  "id": "JP-05",
+  "verdict": "要修正",
+  "issues": [
+   {
+    "field": "human_check",
+    "problem": "出典に無い",
+    "current": "リアルタイムの自動翻訳で、人が出す前に直す仕組みはなく、誤りを修正できなかった。",
+    "evidence": "ITmediaは「リアルタイム翻訳のため修正はできなかった」とのみ。人の確認の仕組みの有無は日経・ITmediaとも記載なし",
+    "source": "https://www.itmedia.co.jp/news/articles/2502/14/news159.html",
+    "suggest": "リアルタイムの自動翻訳のため、誤りを修正できなかった。"
+   },
+   {
+    "field": "response",
+    "problem": "出典に無い",
+    "current": "理事は「NHKのサービスとしては適さないと判断した」と述べた。",
+    "evidence": "発言の主は原聖樹理事（ITmedia）で名前が抜けている（軽微）。ITmediaはサービス終了日を2月10日、日経は12日に終了を発表と報じ、終了理由を「信頼性と正確性に懸念があると判断した」とする",
+    "source": "https://www.itmedia.co.jp/news/articles/2502/14/news159.html",
+    "suggest": "NHKは2月12日、AI自動翻訳による多言語字幕サービスを（10日で）終了したと発表。原聖樹理事は「NHKのサービスとしては適さないと判断した」と述べた。"
+   }
+  ],
+  "sources_checked": [
+   {
+    "url": "https://www.itmedia.co.jp/news/articles/2502/14/news159.html",
+    "status": "開けた"
+   },
+   {
+    "url": "https://www.nikkei.com/article/DGXZQOUC129220S5A210C2000000/",
+    "status": "開けた"
+   },
+   {
+    "url": "https://www.sanyonews.jp/article/1679231",
+    "status": "開けず"
+   }
+  ]
+ },
+ {
+  "id": "OS-39",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {
+    "url": "https://elcomercio.pe/desde-la-redaccion/sobre-uso-de-inteligencia-artificial-en-una-nota-de-el-comercio-noticia/",
+    "status": "開けた"
+   }
+  ]
+ },
+ {
+  "id": "OS-10",
+  "verdict": "問題なし",
+  "issues": [],
+  "note": "「自分の責任」は原文 \"It was my job.\" の意訳で許容範囲",
+  "sources_checked": [
+   {
+    "url": "https://www.nbcnews.com/news/us-news/wyoming-reporter-caught-using-artificial-intelligence-create-fake-quot-rcna166518",
+    "status": "開けた"
+   },
+   {
+    "url": "https://www.wyomingpublicmedia.org/2024-08-16/wyoming-journalist-resigns-after-using-ai-generated-quotes",
+    "status": "開けた"
+   },
+   {
+    "url": "https://fortune.com/2024/08/14/aaron-pelczar-cody-enterprise-reporter-ai-artificial-intelligence-fake-stories-quotes-wyoming/",
+    "status": "開けた"
+   }
+  ]
+ },
+ {
+  "id": "PF-05",
+  "verdict": "要修正",
+  "issues": [
+   {
+    "field": "what_happened",
+    "problem": "出典に無い",
+    "current": "ウォリアーズのクレイ・トンプソン選手が試合でシュートを10本全部外した翌日、",
+    "evidence": "Engadget（2024/4/17）はキングスとのプレーイン敗戦で0 for 10と書くのみで、Grokの要約が「翌日」出たとは書いていない",
+    "source": "https://www.engadget.com/xs-ai-bot-is-so-dumb-it-cant-tell-the-difference-between-a-bad-game-and-vandalism-172707401.html",
+    "suggest": "ウォリアーズのクレイ・トンプソン選手がキングスとのプレーイン戦でシュートを10本全部外した後、"
+   }
+  ],
+  "sources_checked": [
+   {
+    "url": "https://www.engadget.com/xs-ai-bot-is-so-dumb-it-cant-tell-the-difference-between-a-bad-game-and-vandalism-172707401.html",
+    "status": "開けた"
+   }
+  ]
+ },
+ {
+  "id": "OS-20",
+  "verdict": "問題なし",
+  "issues": [],
+  "note": "本人はGoogleアラートで知りBlueskyで指摘（Wayfinder/Newslaundry）。記述と矛盾しない",
+  "sources_checked": [
+   {
+    "url": "https://www.newslaundry.com/2025/08/08/why-this-indian-newsroom-ai-story-scandal-should-terrify-readers",
+    "status": "開けた"
+   },
+   {
+    "url": "https://www.thenewsminute.com/news/why-this-indian-newsroom-ai-story-scandal-should-terrify-readers",
+    "status": "開けた"
+   },
+   {
+    "url": "https://www.thewayfinder.net/p/i-got-trapped-in-the-ai-ouroboros",
+    "status": "開けた"
+   }
+  ]
+ },
+ {
+  "id": "OS-14",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {
+    "url": "https://talkingbiznews.com/media-news/bloomberg-has-a-rocky-start-with-ai-summaries/",
+    "status": "開けた"
+   },
+   {
+    "url": "https://m.washingtontimes.com/news/2025/mar/29/bloombergs-use-ai-summaries-articles-leads-numerous-corrections/",
+    "status": "開けず"
+   },
+   {
+    "url": "https://www.niemanlab.org/2025/06/lets-get-to-the-point-three-newsrooms-on-generating-ai-summaries-for-news",
+    "status": "開けた"
+   },
+   {
+    "url": "https://news.slashdot.org/story/25/03/30/1946224/bloombergs-ai-generated-news-summaries-had-at-least-36-errors-since-january",
+    "status": "開けた"
+   }
+  ]
+ },
+ {
+  "id": "FK-03",
+  "verdict": "問題なし",
+  "issues": [],
+  "note": "780万回は同社のFacebookチャンネル「Animal Antics」での再生数",
+  "sources_checked": [
+   {
+    "url": "https://pressgazette.co.uk/publishers/wires_and_agencies/fake-ai-generated-video-newsflare-cat-in-bird-nest/",
+    "status": "開けた"
+   }
+  ]
+ },
+ {
+  "id": "PF-08",
+  "verdict": "問題なし",
+  "issues": [],
+  "note": "harm末尾の「。。」は誤記。web.archive.orgの保存版は指示により開かず（原URLで確認済み）",
+  "sources_checked": [
+   {
+    "url": "https://niemanlab.org/2024/09/a-courts-reporter-wrote-about-a-few-trials-then-an-ai-decided-he-was-actually-the-culprit",
+    "status": "開けた"
+   },
+   {
+    "url": "https://heise.de/-9840612",
+    "status": "開けた"
+   },
+   {
+    "url": "https://www.theregister.com/2024/08/26/microsoft_bing_copilot_ai_halluciation/",
+    "status": "開けた"
+   },
+   {
+    "url": "https://web.archive.org/web/2024/https://www.niemanlab.org/2024/09/a-courts-reporter-wrote-about-a-few-trials-then-an-ai-decided-he-was-actually-the-culprit/",
+    "status": "開けず"
+   }
+  ]
+ },
+ {
+  "id": "OS-15",
+  "verdict": "要修正",
+  "issues": [
+   {
+    "field": "what_happened",
+    "problem": "出典と違う",
+    "current": "KKKを「憎悪だけの運動ではなく社会の変化への反応」とする趣旨の文を表示した。",
+    "evidence": "AIの文は \"responding to societal changes rather than an explicitly hate-driven movement\"（明確に憎悪に駆られた運動というより社会の変化への反応）。「憎悪だけの」は原意とずれる",
+    "source": "https://thewrap.com/la-times-pulls-ai-tool-for-kkk-gaffe",
+    "suggest": "KKKを「明確に憎悪に駆られた運動というより、社会の変化への反応」とする趣旨の文を表示した。"
+   }
+  ],
+  "sources_checked": [
+   {
+    "url": "https://thewrap.com/la-times-pulls-ai-tool-for-kkk-gaffe",
+    "status": "開けた"
+   },
+   {
+    "url": "https://www.thewrap.com/la-times-bias-meter-ai-kkk-hector-becerra",
+    "status": "開けた"
+   },
+   {
+    "url": "https://incidentdatabase.ai/cite/964/",
+    "status": "開けた"
+   }
+  ]
+ },
+ {
+  "id": "OS-18",
+  "verdict": "問題なし",
+  "issues": [],
+  "note": "党大会の速報要約(LETO)はNiemanLabに「2024年民主党大会と副大統領候補討論会」。「判断を尊重する」はCEOと編集責任者の発言（NiemanLab）",
+  "sources_checked": [
+   {
+    "url": "https://www.semafor.com/article/06/08/2025/politicos-ai-tool-spits-out-made-up-slop-union-says",
+    "status": "開けた"
+   },
+   {
+    "url": "https://newsguild.org/victory-politico-agrees-to-shut-down-both-ai-tools-at-center-of-landmark-arbitration",
+    "status": "開けた"
+   },
+   {
+    "url": "https://www.editorandpublisher.com/stories/politico-agrees-to-shut-down-both-ai-tools-at-center-of-landmark-arbitration,261814",
+    "status": "開けた"
+   },
+   {
+    "url": "https://www.niemanlab.org/2025/12/politico-management-violated-key-ai-adoption-safeguards-arbitrator-finds/",
+    "status": "開けた"
+   }
+  ]
+ },
+ {
+  "id": "OS-37",
+  "verdict": "要修正",
+  "issues": [
+   {
+    "field": "what_happened",
+    "problem": "言い過ぎ",
+    "current": "記事はAIで記事を書く社内の専門部署が作ったものだった。",
+    "evidence": "Express Deskは \"uses AI tools to assist in producing content\"、職員が \"reviewed and edited\" と同社は説明",
+    "source": "https://futurism.com/artificial-intelligence/journalist-accuses-local-newspaper-ai-article",
+    "suggest": "記事はAIの道具を使って記事作りを補う社内の専門部署（Express Desk）が作ったものだった。"
+   }
+  ],
+  "note": "PoynterとCJRの記事にはこの署名の件の記述がない。日付はFuturism(9/8)が「先週」掲載と書くのみで日は不明",
+  "sources_checked": [
+   {
+    "url": "https://futurism.com/artificial-intelligence/journalist-accuses-local-newspaper-ai-article",
+    "status": "開けた"
+   },
+   {
+    "url": "https://www.poynter.org/commentary/2026/cleveland-plain-dealer-ai-use-fact-checkers-italy/",
+    "status": "中身が合わない"
+   },
+   {
+    "url": "https://cjr.org/news/cleveland-newsroom-ai-rewrite-desk-chris-quinn-plain-dealer.php",
+    "status": "中身が合わない"
+   }
+  ]
+ },
+ {
+  "id": "OS-30",
+  "verdict": "要修正",
+  "issues": [
+   {
+    "field": "response",
+    "problem": "言い過ぎ",
+    "current": "Mediahuisはフェローの職務を停止。",
+    "evidence": "CEO Gert Ysebaertは \"temporarily suspend him from his role as Fellow\"（一時的に停止）",
+    "source": "https://www.thejournal.ie/mediahaus-suspends-senior-journalist-for-using-fabricated-quotes-produced-by-ai-6990092-Mar2026/",
+    "suggest": "Mediahuisはフェローの職務を一時停止。"
+   }
+  ],
+  "sources_checked": [
+   {
+    "url": "https://www.cjr.org/tow_center/did-i-really-say-that-dutch-journalist-ai-fabricate-quotes-vandermeersch-mediahuis.php",
+    "status": "開けた"
+   },
+   {
+    "url": "https://www.thejournal.ie/mediahaus-suspends-senior-journalist-for-using-fabricated-quotes-produced-by-ai-6990092-Mar2026/",
+    "status": "開けた"
+   },
+   {
+    "url": "https://www.euronews.com/2026/03/23/senior-european-journalist-suspended-for-publishing-ai-generated-quotes",
+    "status": "開けた"
+   }
+  ]
+ },
+ {
+  "id": "JP-09",
+  "verdict": "要修正",
+  "issues": [
+   {
+    "field": "response",
+    "problem": "出典と違う",
+    "current": "9月18日におわびを掲載し、岡山市やイラスト制作者、読者に謝罪。",
+    "evidence": "おわびは「肖像画の著作権者である岡山市とイラスト制作者の三善千愛様」。三善氏は豪姫の肖像画の作者（「三善千愛 画／岡山城 蔵」）で、問題のイラストを作った外注のイラストレーターではない。記述では外注先に謝ったように読める",
+    "source": "https://serai.jp/news/1281884",
+    "suggest": "9月18日におわびを掲載し、肖像画の著作権者の岡山市と肖像画の作者、読者に謝罪。"
+   }
+  ],
+  "sources_checked": [
+   {
+    "url": "https://serai.jp/news/1281884",
+    "status": "開けた"
+   }
+  ]
+ },
+ {
+  "id": "OS-26",
+  "verdict": "問題なし",
+  "issues": [],
+  "note": "Merca2.0は社内監査で編集者が発見、実習生を編集チームから外したと記載。El Heraldoのコラムは媒体名を出していない",
+  "sources_checked": [
+   {
+    "url": "https://www.elcolombiano.com/tecnologia/la-ia-inventa-frases-y-datos-casos-de-alucionaciones-en-la-inteligencia-artificial-LB31120865",
+    "status": "開けた"
+   },
+   {
+    "url": "https://www.merca20.com/?p=12535861",
+    "status": "開けた"
+   },
+   {
+    "url": "https://www.lasillavacia.com/?p=386964",
+    "status": "開けた"
+   },
+   {
+    "url": "https://www.elheraldo.co/columnas-de-opinion/2025/11/28/el-desafio-es-humano/",
+    "status": "開けた"
+   }
+  ]
+ },
+ {
+  "id": "OS-17",
+  "verdict": "問題なし",
+  "issues": [],
+  "note": "TV2は大半がログイン必要で一部のみ確認",
+  "sources_checked": [
+   {
+    "url": "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/",
+    "status": "開けた"
+   },
+   {
+    "url": "https://www.f-b.no/ki-genererte-bilder-samferdselsminister-jon-ivar-nygard/s/5-59-3609764",
+    "status": "開けた"
+   },
+   {
+    "url": "https://www.tv2.no/nyheter/innenriks/lokalavis-med-ki-glipp/17766106/",
+    "status": "開けた"
+   }
+  ]
+ },
+ {
+  "id": "JP-08",
+  "verdict": "問題なし",
+  "issues": [],
+  "note": "harmの「選挙期間中、選挙期間中に」は重複の誤記",
+  "sources_checked": [
+   {
+    "url": "https://factcheckcenter.jp/info/others/incident-report-and-recurrence-prevention-plan",
+    "status": "開けた"
+   },
+   {
+    "url": "https://www.daily.co.jp/society/national/2026/11/27/0021079222.shtml",
+    "status": "開けた"
+   },
+   {
+    "url": "https://news.yahoo.co.jp/articles/902937bb3e1e4dba5c110dab64d5c038faf49385",
+    "status": "開けた"
+   },
+   {
+    "url": "https://news.yahoo.co.jp/articles/65b150faa4dd9b54b357f86c00aef882ba68c3b1",
+    "status": "開けた"
+   }
+  ]
+ },
+ {
+  "id": "FK-11",
+  "verdict": "要修正",
+  "issues": [
+   {
+    "field": "human_check",
+    "problem": "出典に無い",
+    "current": "より長い版は昼の番組で問題なく放送されていた。",
+    "evidence": "ZDFheute: 2月13日の昼の番組（Mittagsmagazin）向けの版は「nicht zu beanstanden」。それが「より長い版」とは書いていない",
+    "source": "https://www.zdfheute.de/politik/ausland/falsche-bilder-zdf-heute-journal-ice-usa-100.html",
+    "suggest": "2月13日の昼の番組向けの版には問題がなかった。"
+   },
+   {
+    "field": "discovered_by",
+    "problem": "出典に無い",
+    "current": "視聴者・ネット上の指摘（透かしが見えていた）",
+    "evidence": "確認した4本とも誰が見つけたかは書いていない。Soraの透かしが映っていたことのみ記載",
+    "source": "https://heise.de/-11179873",
+    "suggest": "出典では不明（動画にはSoraの透かしが映っていた）"
+   },
+   {
+    "field": "response",
+    "problem": "出典に無い",
+    "current": "当初「技術的な理由でAI表示が出なかった」と説明し批判を受けた。",
+    "evidence": "heiseは訂正文「技術的な理由で表示が伝送されなかった」を報じるが、それが批判を受けたとは書いていない",
+    "source": "https://heise.de/-11179873",
+    "suggest": "当初「技術的な理由でAI表示が伝わらなかった」と説明した。"
+   },
+   {
+    "field": "response",
+    "problem": "言い過ぎ",
+    "current": "AI素材の扱いの研修を義務づけた。",
+    "evidence": "ZDFheute「zusätzliche, verpflichtende Schulungen ... geplant」（予定）、heise「are to be retrained」",
+    "source": "https://www.zdfheute.de/politik/ausland/falsche-bilder-zdf-heute-journal-ice-usa-100.html",
+    "suggest": "AI素材の扱いについて義務的な研修を行うとした。"
+   }
+  ],
+  "note": "harmが「公共放送の信頼が揺らぎ、」で途切れている。謝罪は副編集長アンネ・ゲリネク氏(2/17)、召還はNY特派員ニコラ・アルブレヒト氏（ORF・heiseで「即時」、2/20）",
+  "sources_checked": [
+   {
+    "url": "https://www.zdfheute.de/politik/ausland/falsche-bilder-zdf-heute-journal-ice-usa-100.html",
+    "status": "開けた"
+   },
+   {
+    "url": "https://heise.de/-11179873",
+    "status": "開けた"
+   },
+   {
+    "url": "https://heise.de/-11184937",
+    "status": "開けた"
+   },
+   {
+    "url": "https://orf.at/stories/3420794/",
+    "status": "開けた"
+   }
+  ]
+ }
+]

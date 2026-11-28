@@ -1,0 +1,294 @@
+[
+ {
+  "id": "OS-09",
+  "verdict": "要修正",
+  "issues": [
+   {
+    "field": "human_check",
+    "problem": "出典と違う",
+    "current": "小さな「AI」表示はあった。",
+    "evidence": "CNN: 偽の顔写真と経歴は後に削除され、'replaced with a small \"AI\" badge'。Nieman Lab: AI表示はGazetteer SFが問い合わせた後に付けられた",
+    "source": "https://abc17news.com/money/cnn-business-consumer/2024/05/30/a-national-network-of-local-news-sites-is-publishing-ai-written-articles-under-fake-bylines-experts-are-raising-alarm/",
+    "suggest": "会社は人の編集者が掲載前に確認すると説明。小さな「AI」表示は、地元紙Gazetteer SFの問い合わせを受けた後に付けられた。"
+   },
+   {
+    "field": "response",
+    "problem": "出典と違う",
+    "current": "AIによる顔写真や経歴の表示は後に減ったと報じられた。",
+    "evidence": "CNN: 'The fake headshots and biographies have since been removed from the site'（減ったのではなく削除）",
+    "source": "https://abc17news.com/money/cnn-business-consumer/2024/05/30/a-national-network-of-local-news-sites-is-publishing-ai-written-articles-under-fake-bylines-experts-are-raising-alarm/",
+    "suggest": "AIで作った顔写真や経歴はサイトから消され、署名の横に小さな「AI」表示を付ける形に変わった。会社はネット保存サイトに残る古い画面の削除も求めた。"
+   }
+  ],
+  "sources_checked": [
+   {"url": "https://www.niemanlab.org/2024/06/whats-in-a-byline-for-hoodlines-ai-generated-local-news-everything-and-nothing/", "status": "開けた"},
+   {"url": "https://abc17news.com/money/cnn-business-consumer/2024/05/30/a-national-network-of-local-news-sites-is-publishing-ai-written-articles-under-fake-bylines-experts-are-raising-alarm/", "status": "開けた"},
+   {"url": "https://incidentdatabase.ai/cite/749/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-06",
+  "verdict": "要修正",
+  "issues": [
+   {
+    "field": "human_check",
+    "problem": "出典に無い",
+    "current": "公開前の人の確認はほとんどなかったとみられる。",
+    "evidence": "KSL(CNN)・Futurismとも公開前に人が確認したかには触れていない。Gannett広報は「業者の評価を続けている」と述べただけ",
+    "source": "https://www.ksl.com/article/50720151/gannett-to-pause-ai-experiment-after-botched-high-school-sports-articles",
+    "suggest": "出典は公開前に人が確認したかどうかに触れていない。"
+   }
+  ],
+  "sources_checked": [
+   {"url": "https://www.axios.com/local/columbus/2023/08/28/dispatch-gannett-ai-newsroom-tool", "status": "開けず"},
+   {"url": "https://www.ksl.com/article/50720151/gannett-to-pause-ai-experiment-after-botched-high-school-sports-articles", "status": "開けた"},
+   {"url": "https://futurism.com/usa-today-updates-ai-generated-sports", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-27",
+  "verdict": "要修正",
+  "issues": [
+   {
+    "field": "human_check",
+    "problem": "言い過ぎ",
+    "current": "台本は別のAIが点検する仕組みで、人は個々の台本を確認しない（社員が問題視）。",
+    "evidence": "NPR: 'An LLM ... converts a story into a short audio script ... A second LLM then vets the script for accuracy.' Semafor: 社員の一人が 'lacking human oversight raised major red flags' と述べた。「人は個々の台本を確認しない」と明言した出典は無い",
+    "source": "https://www.npr.org/2025/12/13/nx-s1-5641047/washington-posts-ai-podcast/",
+    "suggest": "台本は別のAI（大規模言語モデル）が正確さを点検する仕組み（NPR）。社員の一人は人の監督がないことを問題視した（Semafor）。"
+   }
+  ],
+  "sources_checked": [
+   {"url": "https://semafor.com/article/12/11/2025/washington-posts-ai-generated-podcasts-rife-with-errors-fictional-quotes", "status": "開けた"},
+   {"url": "https://www.npr.org/2025/12/13/nx-s1-5641047/washington-posts-ai-podcast/", "status": "開けた"},
+   {"url": "https://www.thewrap.com/washington-post-ai-podcast-editorial-errors/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-03",
+  "verdict": "要修正",
+  "issues": [
+   {
+    "field": "what_happened",
+    "problem": "言い過ぎ",
+    "current": "「世界初インタビュー」を表紙でうたい",
+    "evidence": "ESPN: 表紙は 'Michael Schumacher, the first interview!'。SI: 'first interview with Schumacher'。「世界初」とする出典は無い",
+    "source": "https://africa.espn.com/f1/story/_/id/36278209/editor-sacked-fake-michael-schumacher-article",
+    "suggest": "2013年のスキー事故以来、公の場に出ていないF1元王者ミハエル・シューマッハ氏の「初インタビュー」を表紙でうたい、中身はAIの対話プログラムに答えさせた作り物だった。記事の終わりでAI製であることを明かしていた。"
+   }
+  ],
+  "sources_checked": [
+   {"url": "https://africa.espn.com/f1/story/_/id/36278209/editor-sacked-fake-michael-schumacher-article", "status": "開けた"},
+   {"url": "https://www.si.com/racing/2023/04/23/michael-schumacher-magazine-editor-fired-fake-interview", "status": "開けた"},
+   {"url": "https://www.rte.ie/sport/die-aktuelle", "status": "中身が合わない"}
+  ]
+ },
+ {
+  "id": "JP-06",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.itmedia.co.jp/news/articles/2511/27/news105.html", "status": "開けた"},
+   {"url": "https://www.dailyshincho.jp/article/2025/11140600/?all=1", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-14",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.engadget.com/ai/grok-claimed-the-charlie-kirk-assassination-video-was-a-meme-edit-175640641.html", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "JP-04",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.itmedia.co.jp/aiplus/articles/2411/08/news167.html", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-23",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://incidentdatabase.ai/cite/1265/", "status": "開けた"},
+   {"url": "https://vibegraveyard.ai/story/ntb-telenor-ai-fabricated-quotes/", "status": "開けた"},
+   {"url": "https://www.journalisten.no/ntb-trakk-sak-med-falske-sitater-og-falsk-kilde-en-veldig-alvorlig-feil/655558", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-25",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.campaignasia.com/article/pakistan-english-daily-dawn-accidentally-prints-chatgpt-prompt-in-business-report/505932", "status": "開けず"},
+   {"url": "https://www.tribuneindia.com/news/trending/digital-age-embarrassment-for-pakistan-as-newspaper-prints-chatgpt-note", "status": "開けた"},
+   {"url": "https://www.bandt.com.au/a-false-dawn-newspaper-prints-ai-prompt-in-embarrassing-gaffe/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "JP-07",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.itmedia.co.jp/news/articles/2511/27/news105.html", "status": "開けた"},
+   {"url": "https://www.dailyshincho.jp/article/2025/11140600/?all=1", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-06",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.thewrap.com/nbc-news-deletes-chinese-paraglider-video-ai/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-38",
+  "verdict": "要修正",
+  "issues": [
+   {
+    "field": "what_happened",
+    "problem": "出典に無い",
+    "current": "6媒体に20本以上の論説を載せていた",
+    "evidence": "Türkiye Today: 'dozens of articles'、媒体はOttawa Citizen、Policy Options、Western Standard、The Hub、Open Canada、Yahoo Newsのページなど。「6媒体」「20本以上」の数字はどの出典にも無い（The Hubは自社6本、Policy Optionsは1本）",
+    "source": "https://turkiyetoday.com/world/exclusivefake-ai-columnist-dupes-canadian-press-to-target-moroccan-dissidents-and-a-t-3229120",
+    "suggest": "過激主義やサイバー犯罪を扱う独立系記者を名乗る筆者が、少なくとも2025年8月から2026年9月まで、カナダの複数の媒体に数十本の記事を載せていたが、顔写真はAI生成とみられ、身元が確認できなかった。モロッコの反体制派などを攻撃する内容も含まれていたとトルコの媒体が報じた。"
+   },
+   {
+    "field": "title_ja",
+    "problem": "出典に無い",
+    "current": "カナダの複数媒体、実在不明のAI筆者の論説を20本以上掲載",
+    "evidence": "本数を「20本以上」とする出典は無い。Türkiye Todayは 'dozens of articles'",
+    "source": "https://turkiyetoday.com/world/exclusivefake-ai-columnist-dupes-canadian-press-to-target-moroccan-dissidents-and-a-t-3229120",
+    "suggest": "カナダの複数媒体、実在不明のAI筆者の記事を数十本掲載"
+   },
+   {
+    "field": "human_check",
+    "problem": "出典と違う",
+    "current": "筆者は歯の病気を理由にビデオ通話を拒み、経歴の確認にも応じなかった。",
+    "evidence": "歯の手術を理由にビデオ通話を断った相手はTürkiye Today。Policy Optionsには理由を言わずにビデオ通話・推薦者・履歴書を断った",
+    "source": "https://policyoptions.irpp.org/2026/09/daniel-robson-article-withdrawn/",
+    "suggest": "掲載前に本人確認をしていなかった。筆者はPolicy Optionsにビデオ通話や履歴書・推薦者の提出を断り、Türkiye Todayには歯の手術を理由にビデオ通話を拒んだ。"
+   }
+  ],
+  "sources_checked": [
+   {"url": "https://policyoptions.irpp.org/2026/09/daniel-robson-article-withdrawn/", "status": "開けた"},
+   {"url": "https://cp24.com/news/canada/2026/10/03/byline-or-bot-ai-generated-journalists-start-to-appear-in-canada", "status": "開けた"},
+   {"url": "https://turkiyetoday.com/world/exclusivefake-ai-columnist-dupes-canadian-press-to-target-moroccan-dissidents-and-a-t-3229120", "status": "開けた"},
+   {"url": "https://incidentdatabase.ai/cite/1725", "status": "開けた"},
+   {"url": "https://thehub.ca/2026/09/30/a-statement-on-articles-by-daniel-robson/", "status": "開けた"},
+   {"url": "https://globalnews.ca/news/12086525/ai-journalists-canada/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-11",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://bgr.com/tech/google-ai-overviews-strike-again-following-the-fatal-air-india-crash", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-03",
+  "verdict": "要修正",
+  "issues": [
+   {
+    "field": "harm",
+    "problem": "言い過ぎ",
+    "current": "存在しない殺人事件が地域住民に配信された。",
+    "evidence": "Reuters(NBC掲載): 架空記事は 'a small town shooting'、見出しは 'Christmas Day Tragedy Strikes Bridgeton, New Jersey Amid Rising Gun Violence in Small Towns'。本文で「殺人」とは書いていない（元記事URLに killed の語があるのみ）",
+    "source": "https://www.nbcnews.com/tech/tech-news/top-news-app-us-chinese-origins-writes-fiction-help-ai-rcna155567",
+    "suggest": "起きていない銃撃事件が地域住民に配信された。他に地域の福祉団体などが誤記事で迷惑を受けた。"
+   }
+  ],
+  "sources_checked": [
+   {"url": "https://www.nbcnews.com/tech/tech-news/top-news-app-us-chinese-origins-writes-fiction-help-ai-rcna155567", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-34",
+  "verdict": "要修正",
+  "issues": [
+   {
+    "field": "response",
+    "problem": "出典と違う",
+    "current": "同様の投稿3本を取り下げ。",
+    "evidence": "編集注記: 'I've pulled three future columns because I noticed similar signs.'（掲載前の予定稿。掲載済みはApril 7の1本だけ）",
+    "source": "https://www.mississippifreepress.org/editors-note-we-unknowingly-published-an-ai-column-by-a-fake-author-heres-what-happened/",
+    "suggest": "コラムを編集注記に差し替え、掲載予定だった同様のコラム3本を取りやめた。AI方針の作成と職員研修を表明。"
+   }
+  ],
+  "sources_checked": [
+   {"url": "https://www.mississippifreepress.org/editors-note-we-unknowingly-published-an-ai-column-by-a-fake-author-heres-what-happened/", "status": "開けた"},
+   {"url": "https://www.plagiarismtoday.com/2026/04/27/mississippi-publication-accidentally-publishes-ai-article/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-16",
+  "verdict": "要修正",
+  "issues": [
+   {
+    "field": "response",
+    "problem": "言い過ぎ",
+    "current": "購読料を免除",
+    "evidence": "Sun-Times: 'Subscribers will not be charged for this premium edition.'（この特別版の代金を請求しないだけで、購読料全体の免除ではない）",
+    "source": "https://chicago.suntimes.com/press-room/2025/05/20/chicago-sun-times-response-to-may-18-special-section",
+    "suggest": "Sun-Timesは電子版から削除し、この特別版の代金を購読者に請求しないとした。外部配信記事の基準見直しと出所表示を約束。King Featuresは筆者との契約を解消。"
+   }
+  ],
+  "sources_checked": [
+   {"url": "https://chicago.suntimes.com/press-room/2025/05/20/chicago-sun-times-response-to-may-18-special-section", "status": "開けた"},
+   {"url": "https://www.npr.org/2025/05/20/nx-s1-5405022/fake-summer-reading-list-ai", "status": "開けた"},
+   {"url": "https://www.nbcnews.com/tech/tech-news/chicago-sun-admits-summer-book-guide-included-fake-ai-generated-titles-rcna208325", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-09",
+  "verdict": "要修正",
+  "issues": [
+   {
+    "field": "discovered_by",
+    "problem": "言い過ぎ",
+    "current": "X上の指摘（アンドルー・カジンスキー氏ら）",
+    "evidence": "TheWrapはカジンスキー氏の11月1日の投稿を埋め込んでいるが、同氏が最初に指摘したとは書いていない",
+    "source": "https://www.thewrap.com/fox-news-falls-for-ai-videos-snap-beneficiaries-complaints-ransack-stores",
+    "suggest": "X上の指摘（TheWrapはアンドルー・カジンスキー氏の投稿を紹介）、TheWrapが報道"
+   }
+  ],
+  "sources_checked": [
+   {"url": "https://www.thewrap.com/fox-news-falls-for-ai-videos-snap-beneficiaries-complaints-ransack-stores", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-04",
+  "verdict": "要修正",
+  "issues": [
+   {
+    "field": "what_happened",
+    "problem": "言い過ぎ",
+    "current": "名乗った人物は実在しなかった。",
+    "evidence": "編集長: 'The person we were corresponding with was not who they claimed to be.'（名乗った人物ではなかった、という表現。実在しないとまでは言っていない）",
+    "source": "https://www.irishtimes.com/ireland/2023/05/14/a-message-from-the-editor",
+    "suggest": "やりとりしていた相手は名乗った人物ではなかった。"
+   }
+  ],
+  "sources_checked": [
+   {"url": "https://www.irishtimes.com/ireland/2023/05/14/a-message-from-the-editor", "status": "開けた"},
+   {"url": "https://www.rte.ie/news/ireland/2023/0514/1383566-irish-times", "status": "開けた"},
+   {"url": "https://thejournal.ie/irish-times-apologises-for-hoax-article-6067904-May2023", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-17",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.rte.ie/news/primetime/2026/0310/1562599-grok-iran", "status": "開けた"},
+   {"url": "https://en.wikipedia.org/wiki/Misinformation_during_the_2026_Iran_war", "status": "開けた"},
+   {"url": "https://web.archive.org/web/2026/https://www.theguardian.com/global-development/2026/mar/17/atrocity-ai-slop-verify-facts-iran-minab-graves", "status": "開けず"}
+  ]
+ }
+]
