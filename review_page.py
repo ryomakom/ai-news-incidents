@@ -91,7 +91,8 @@ main.rv{padding-block:12px 60px}
 .edtag{font-size:11px;color:var(--warn);border:1px solid currentColor;border-radius:3px;padding:0 5px;margin-left:6px;white-space:nowrap}
 .eds{display:grid;gap:14px;background:var(--sheet);border:1px solid var(--accent);border-radius:8px;padding:14px;margin:0 0 14px}
 .eds label{display:block;font-size:12px;color:var(--ink3);margin-bottom:4px}
-.eds textarea{min-height:3.6em;font-size:16px;padding:8px 10px}
+.eds textarea{min-height:6em;font-size:16px;padding:10px 12px;transition:min-height .15s}
+.eds textarea:focus{min-height:max(240px,45vh);outline:2px solid var(--accent);outline-offset:1px}
 .eds textarea.chg{border-color:var(--warn);box-shadow:0 0 0 1px var(--warn)}
 .orig{font-size:13px;color:var(--ink2);margin-top:6px}
 .orig summary{cursor:pointer;color:var(--ink3)}
