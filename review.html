@@ -109,7 +109,7 @@ main.rv{padding-block:12px 60px}
 .rb[aria-pressed="true"].r2{background:var(--alert);border-color:var(--alert);color:var(--sheet)}
 .rb[aria-pressed="true"].r3{background:var(--note);border-color:var(--note);color:var(--sheet)}
 .dt textarea,.rv input[type=text],.rv input[type=password]{width:100%;border:1px solid var(--rule);border-radius:8px;background:var(--sheet);color:var(--ink);font:16px var(--f-body);padding:10px 12px}
-.dt textarea{min-height:96px;resize:vertical}
+.dt textarea{min-height:max(220px,38vh);resize:vertical;line-height:1.7;overflow-y:hidden}
 .actions{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
 .save{flex:1 1 60%;background:var(--accent);color:var(--sheet);border:0;border-radius:8px;padding:14px;font:700 15px var(--f-body);cursor:pointer;min-height:50px}
 .save:disabled{opacity:.45;cursor:default}
@@ -243,6 +243,8 @@ function showDetail(id, push){
   $('#listView').hidden = true; $('#detailView').hidden = false; scrollTo(0, 0);
   if (push !== false) location.hash = id;
   $('#back').onclick = () => showList();
+  const memo = $('#memo'), grow = () => { memo.style.height = 'auto'; memo.style.height = memo.scrollHeight + 2 + 'px'; };
+  memo.addEventListener('input', grow); grow();
   $('#detailView').querySelectorAll('.rb').forEach(b => b.onclick = () => {
     pick.result = b.dataset.r;
     $('#detailView').querySelectorAll('.rb').forEach(x => x.setAttribute('aria-pressed', x === b));
