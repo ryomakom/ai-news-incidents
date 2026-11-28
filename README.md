@@ -15,7 +15,7 @@
 AIの点検とは別に、人が出典を開いて記述を確かめる作業を進めています。記録は `human_review.csv`（Excelで開ける）です。
 
 1. `review.html` か `human_review.csv` の上から順に、出典を開いて事例の記述と照らす。順番は `review.py` が機械的に付ける（実在の個人が名指しで不利益を受けた事例、日本の事例、AIの点検で指摘が多かった事例などが先）。
-2. `human_review.csv` の「確認した」に「済」、「確認日」、「結果」（問題なし／要修正／掲載取りやめ／判断保留）、「直した点・メモ」を書く。「確認した人」は公開されるので、書くなら頭文字などで。
+2. `human_review.csv` の「確認した」に「済」、「確認日」、「結果」（問題なし／要修正／掲載取りやめ／判断保留）、「直した点・メモ」を書く。「確認した人」は公開されるので、書くなら頭文字などで。`review.html` では「直接書き換える」を押すと、題・何が起きたか・媒体の対応などの記述をその場で直して保存できる（`human_edits.json` に入り、一覧には「人が書き換えた項目」と出る）。
 3. `python build.py raw/url_status.tsv` と `python analyze.py` を実行する。各事例の「人の確認」欄と右上の説明に反映され、「掲載取りやめ」の事例は一覧から外れる（記録は台帳に残る）。
 
 スマホでは、Claudeのアーティファクトとして作った非公開の確認ページ（`review-app/`）で記入できます。記入した結果は Claude に読み出させて `python import_reviews.py <書き出し先>/reviews` で `human_review.csv` に取り込み、上の 3. を実行します。事例の一覧を変えたときは `python export_review_cases.py` で `review-app/cases.json` を作り直し、確認ページを公開し直します。
@@ -46,6 +46,7 @@ AIの点検とは別に、人が出典を開いて記述を確かめる作業を
 | `analyze.py` | 振り分けから件数を数え、`patterns.html` を作る |
 | `review.py` | 確認の優先順位を付けて `human_review.csv` と `review.html` を作る |
 | `human_review.csv` | 人の確認の記録 |
+| `human_edits.json` | 確認ページで人が直接書き換えた記述。`build.py` が `raw/` の記述の上に重ねる（元の記述は `raw/` に残り、台帳では `edited_from` に入る） |
 | `review-app/` / `export_review_cases.py` / `import_reviews.py` | スマホの確認ページと、その一覧の書き出し・記入結果の取り込み |
 | `theme.py` | ページ共通の見た目 |
 
