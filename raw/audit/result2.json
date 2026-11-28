@@ -1,0 +1,234 @@
+[
+ {
+  "id": "PF-07",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "discovered_by", "problem": "出典に無い", "current": "利用者のスクリーンショットがSNSで拡散", "evidence": "メタのブログもEngadgetも、誤答がどう見つかったかに触れていない。Engadgetはトランプ氏支持者が「メタが事件を隠している」と非難したとXの投稿を引くのみ", "source": "https://www.engadget.com/meta-explains-why-its-ai-claimed-trumps-assassination-attempt-didnt-happen-120002196.html", "suggest": "「出典では明らかにされていない（トランプ氏支持者が隠蔽だとSNSで非難）」とするか、スクリーンショット拡散を報じた別の出典を足す"}
+  ],
+  "sources_checked": [
+   {"url": "https://about.fb.com/news/2024/07/review-of-fact-checking-label-and-meta-ai-responses/", "status": "開けた"},
+   {"url": "https://www.engadget.com/meta-explains-why-its-ai-claimed-trumps-assassination-attempt-didnt-happen-120002196.html", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-08",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "discovered_by", "problem": "出典と違う", "current": "独The Registerなどが報道", "evidence": "The Registerは英国の媒体。The Registerは本人が独公共放送SWRの取材に応じたと書いている", "source": "https://www.theregister.com/2024/08/26/microsoft_bing_copilot_ai_halluciation/", "suggest": "「独SWR、英The Registerなどが報道」"},
+   {"field": "harm", "problem": "出典に無い", "current": "本人は「人間の尊厳を侵された」と述べている", "evidence": "Nieman Lab、heise、The Registerのいずれにも本人のこの趣旨の発言は無い（heiseは本人の直接の引用自体が無い）", "source": "https://heise.de/-9840612", "suggest": "引用を削るか、発言を載せた出典（SWRの取材など）を足す"},
+   {"field": "what_happened", "problem": "出典に無い", "current": "テュービンゲンで長年裁判を取材してきた記者", "evidence": "The Registerは「テュービンゲン周辺で各紙に裁判記事を書く記者」、heiseは「テュービンゲン／カルフ郡」。「長年」はNieman Labの「worked for years as a courts reporter」で裏付けあり。問題は軽微", "source": "https://www.theregister.com/2024/08/26/microsoft_bing_copilot_ai_halluciation/", "suggest": "「テュービンゲン周辺で長年裁判を取材してきた記者」"}
+  ],
+  "sources_checked": [
+   {"url": "https://niemanlab.org/2024/09/a-courts-reporter-wrote-about-a-few-trials-then-an-ai-decided-he-was-actually-the-culprit", "status": "開けた"},
+   {"url": "https://heise.de/-9840612", "status": "開けた"},
+   {"url": "https://www.theregister.com/2024/08/26/microsoft_bing_copilot_ai_halluciation/", "status": "開けた"},
+   {"url": "https://web.archive.org/web/2024/https://www.niemanlab.org/2024/09/a-courts-reporter-wrote-about-a-few-trials-then-an-ai-decided-he-was-actually-the-culprit/", "status": "開けず"}
+  ]
+ },
+ {
+  "id": "PF-06",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "response", "problem": "出典に無い", "current": "選挙情報は公的サイトCanIVote.orgへ案内するよう要求", "evidence": "TechCrunchの記事にCanIVote.orgの記述は無い", "source": "https://techcrunch.com/2024/08/05/secretaries-of-state-urge-x-to-stop-its-grok-chatbot-from-spreading-election-misinformation", "suggest": "CanIVote.orgの部分を削るか、公開書簡本文など裏付けの出典を足す"}
+  ],
+  "sources_checked": [
+   {"url": "https://techcrunch.com/2024/08/05/secretaries-of-state-urge-x-to-stop-its-grok-chatbot-from-spreading-election-misinformation", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-10",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "response", "problem": "言い過ぎ", "current": "AI使用の方針と検出の仕組みを導入", "evidence": "同紙にはAI方針が無く、編集長は「週末までに」方針を作る予定と述べた段階。検出の仕組みは発行人が「ある」と書いたが中身は不明", "source": "https://fortune.com/2024/08/14/aaron-pelczar-cody-enterprise-reporter-ai-artificial-intelligence-fake-stories-quotes-wyoming/", "suggest": "「AI使用の方針を週内に作るとし、発行人はAI製記事を見分ける仕組みを設けたと説明」"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.nbcnews.com/news/us-news/wyoming-reporter-caught-using-artificial-intelligence-create-fake-quot-rcna166518", "status": "開けた"},
+   {"url": "https://www.wyomingpublicmedia.org/2024-08-16/wyoming-journalist-resigns-after-using-ai-generated-quotes", "status": "開けた"},
+   {"url": "https://fortune.com/2024/08/14/aaron-pelczar-cody-enterprise-reporter-ai-artificial-intelligence-fake-stories-quotes-wyoming/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-11",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "discovered_by", "problem": "出典に無い", "current": "2万3千人超の署名", "evidence": "Euronewsは「水曜朝までに1万5千人超が署名」。開けた出典に2万3千人の数字は無い", "source": "https://www.euronews.com/2024/10/24/radio-station-in-poland-fired-its-journalists-and-replaced-them-with-ai-presenters", "suggest": "「1万5千人超の署名（10月23日朝時点）」とするか、2万3千人の出典を足す"},
+   {"field": "what_happened", "problem": "言い過ぎ", "current": "AIで作った3人の若者風の司会者", "evidence": "Euronewsは「若い聴取者に届くよう設計された3人のAIアバター」。司会者自体が若者風とは書いていない", "source": "https://www.euronews.com/2024/10/24/radio-station-in-poland-fired-its-journalists-and-replaced-them-with-ai-presenters", "suggest": "「若い聴取者向けにAIで作った3人の司会者」"}
+  ],
+  "sources_checked": [
+   {"url": "https://abcnews.go.com/Technology/wireStory/polish-radio-station-abandons-ai-presenters-outcry-115234983", "status": "開けず"},
+   {"url": "https://notesfrompoland.com/2024/10/28/polish-broadcaster-shuts-down-ai-run-radio-station-after-a-week-following-backlash/", "status": "開けた"},
+   {"url": "https://www.euronews.com/2024/10/24/radio-station-in-poland-fired-its-journalists-and-replaced-them-with-ai-presenters", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-09",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "response", "problem": "出典に無い", "current": "Perplexityは原告が示したやりとりは4件だけだと反論（報道による）", "evidence": "Engadgetにも TechCrunchにもPerplexityの反論は無い（TechCrunchはコメント要請中）", "source": "https://techcrunch.com/2024/10/21/content-kleptocracy-news-corp-outlets-sue-perplexity-over-scraped-stories", "suggest": "反論の部分を削るか、反論を報じた出典を足す"},
+   {"field": "response", "problem": "言い過ぎ", "current": "提訴前の7月に報道側が書面で問題を伝えたがPerplexityは応じなかったと原告は主張", "evidence": "Engadgetは「7月に書簡を送ったがPerplexityは返答しなかった」と書く。「応じなかった」は返答しなかったの意味なら可。問題は軽微", "source": "https://www.engadget.com/ai/wall-street-journal-and-new-york-post-are-suing-perplexity-ai-for-copyright-infringement-050135219.html", "suggest": "「返答しなかった」"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.engadget.com/ai/wall-street-journal-and-new-york-post-are-suing-perplexity-ai-for-copyright-infringement-050135219.html", "status": "開けた"},
+   {"url": "https://techcrunch.com/2024/10/21/content-kleptocracy-news-corp-outlets-sue-perplexity-over-scraped-stories", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "JP-04",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "response", "problem": "言い過ぎ", "current": "全記事を削除して発信を停止", "evidence": "「全てのメディア記事を削除し、発信を一時停止する」", "source": "https://www.itmedia.co.jp/aiplus/articles/2411/08/news167.html", "suggest": "「全記事を削除して発信を一時停止」"},
+   {"field": "outlet", "problem": "出典と違う", "current": "運営：ファーストイノベーション", "evidence": "謝罪したのは「つながり応援プロジェクト」。同プロジェクトはファーストイノベーションが「推進する官民連携の地方創生プロジェクト」。軽微", "source": "https://www.itmedia.co.jp/aiplus/articles/2411/08/news167.html", "suggest": "「運営：つながり応援プロジェクト（ファーストイノベーションが推進）」"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.itmedia.co.jp/aiplus/articles/2411/08/news167.html", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-10",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "response", "problem": "出典に無い", "current": "要約は斜体で表示し、アプリごとに切れるようにした", "evidence": "RNZ・The Registerとも斜体表示やアプリごとの設定に触れていない。RNZは今後の更新でAI製と明示し不正確な場合があると警告するとだけ書く", "source": "https://www.rnz.co.nz/news/top/539230/apple-pulls-ai-generated-news-notifications-after-generating-fake-headlines", "suggest": "削るか、裏付けの出典を足す。出典に沿うなら「今後の更新でAIの要約だと明示するとした」"},
+   {"field": "response", "problem": "出典に無い", "current": "アップルは当初、AIの要約と分かる表示にすると説明したが", "evidence": "開けた出典は停止前にアップルがこう説明したとは書いていない。The Registerは「アップルはBBCに公に回答していない」", "source": "https://www.theregister.com/2024/12/20/apple_ai_headline_summaries/", "suggest": "削るか、1月初めのアップルの声明を報じた出典を足す"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.theregister.com/2024/12/20/apple_ai_headline_summaries/", "status": "開けた"},
+   {"url": "https://www.rnz.co.nz/news/top/539230/apple-pulls-ai-generated-news-notifications-after-generating-fake-headlines", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-12",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "outlet / human_check", "problem": "出典に無い", "current": "フリーランス編集者／フリーの編集者がChatGPTの文章をそのまま信じた", "evidence": "出典は「不注意な編集者（careless editor）」のせいと説明（The Low Countries）。フリーランスであることも、ChatGPTの文章を信じたという経緯も出典に無い", "source": "https://the-low-countries.com/article/artificial-intelligence", "suggest": "「編集者がAIで書いた文章を確認せず掲載（雑誌側は『不注意な編集者』と説明）」"},
+   {"field": "response", "problem": "言い過ぎ", "current": "当初は訂正文もAI使用の説明もなかった", "evidence": "記事を外す際に雑誌は作家に「いくつか事実の誤りがあり、直すため一時的に外した」と伝えた（Press Gazette）。書面の訂正やAI使用の認否は無かった（NOS）", "source": "https://nos.nl/artikel/2551766-ai-gebruiken-voor-artikelen-belangrijk-dat-redacties-transparant-zijn", "suggest": "「当初は誤りがあったとだけ説明し、訂正文やAI使用の説明はなかった」"}
+  ],
+  "sources_checked": [
+   {"url": "https://nos.nl/l/2551766", "status": "開けた"},
+   {"url": "https://the-low-countries.com/article/artificial-intelligence", "status": "開けた"},
+   {"url": "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/", "status": "開けた"},
+   {"url": "https://nos.nl/artikel/2551766-ai-gebruiken-voor-artikelen-belangrijk-dat-redacties-transparant-zijn", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-13",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "what_happened", "problem": "出典と違う", "current": "NASAの宇宙飛行士が船外活動をしたと見出しから誤って伝えた", "evidence": "見出しは「スターライナーの飛行士が初の船外活動」。2人とも船外活動の経験者で、誤りは「初」（実際は2人そろっては初）。AP記事から「together」が落ちたため", "source": "https://futurism.com/quartz-ai-generated-article-boeing-astronauts", "suggest": "「ボーイング機の飛行士2人が『初めて』船外活動をしたと見出しで誤って伝えた（実際は2人とも経験者）」"},
+   {"field": "what_happened", "problem": "言い過ぎ", "current": "引用元はAIで作られたとみられる要約サイトが多かった", "evidence": "Futurismは自動ニュースサイトとみられるDevdiscourseを繰り返し引用したと指摘。ほかはMSNやYahooなど転載先。TechCrunchはCNN、AP等を引いた例を挙げる", "source": "https://futurism.com/quartz-ai-generated-articles-slop-errors", "suggest": "「AI要約サイトとみられるDevdiscourseや、MSN・Yahooなど転載先を出典にすることがあった」"},
+   {"field": "response", "problem": "出典に無い", "current": "のちに記者を解雇しAI中心の運営になったと報じられた", "evidence": "開けた出典の本文に記者解雇の記述は無い（Futurismの関連記事見出しにあるのみ）", "source": "https://futurism.com/quartz-ai-generated-articles-slop-errors", "suggest": "削るか、解雇を報じた記事を出典に足す"},
+   {"field": "outlet", "problem": "出典に無い", "current": "G/O Media→売却後も継続", "evidence": "出典はいずれもG/O Media傘下と記すのみ。売却の記述は無い", "source": "https://techcrunch.com/2025/01/27/quartz-has-been-quietly-publishing-ai-generated-news-articles", "suggest": "「Quartz（G/O Media）」"}
+  ],
+  "sources_checked": [
+   {"url": "https://techcrunch.com/2025/01/27/quartz-has-been-quietly-publishing-ai-generated-news-articles", "status": "開けた"},
+   {"url": "https://futurism.com/quartz-ai-generated-article-boeing-astronauts", "status": "開けた"},
+   {"url": "https://futurism.com/quartz-ai-generated-articles-slop-errors", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "JP-05",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.itmedia.co.jp/news/articles/2502/14/news159.html", "status": "開けた"},
+   {"url": "https://www.nikkei.com/article/DGXZQOUC129220S5A210C2000000/", "status": "開けた"},
+   {"url": "https://www.sanyonews.jp/article/1679231", "status": "開けず"}
+  ]
+ },
+ {
+  "id": "OS-15",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "response", "problem": "出典と違う", "current": "編集幹部は約1か月後、この機能は事実上使わないと述べた", "evidence": "TheWrap（4月14日）：ベセラ編集局次長が「やめた」と述べたのは公開されなかった別の機能「バイアス・メーター」。Insightsは他の論説で使われ続けている", "source": "https://www.thewrap.com/la-times-bias-meter-ai-kkk-hector-becerra", "suggest": "「当該コラムから外したが、Insightsは他の論説で継続。約1か月後、別の構想だったAIの偏り判定機能は見送られた」"},
+   {"field": "outlet", "problem": "言い過ぎ", "current": "Perplexityと提携", "evidence": "政治的立ち位置の判定はParticle.news、論点の抽出にPerplexityを使う", "source": "https://thewrap.com/la-times-pulls-ai-tool-for-kkk-gaffe", "suggest": "「Particle.newsとPerplexityの技術を使用」"}
+  ],
+  "sources_checked": [
+   {"url": "https://thewrap.com/la-times-pulls-ai-tool-for-kkk-gaffe", "status": "開けた"},
+   {"url": "https://www.thewrap.com/la-times-bias-meter-ai-kkk-hector-becerra", "status": "開けた"},
+   {"url": "https://incidentdatabase.ai/cite/964/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-03",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "discovered_by", "problem": "出典に無い", "current": "視聴者の指摘、Press Gazette", "evidence": "Press Gazetteは誰が偽物と見抜いたかを書いていない。Facebookのコメント欄でAI製への批判が多かったとあるのみ", "source": "https://pressgazette.co.uk/publishers/wires_and_agencies/fake-ai-generated-video-newsflare-cat-in-bird-nest/", "suggest": "「Press Gazetteが報道（Facebookのコメント欄でも批判）」"},
+   {"field": "what_happened", "problem": "言い過ぎ", "current": "中国の遊具の動画", "evidence": "撤回されたのは中国・綿陽の「フリーフォール型の絶叫マシン」の動画と、公園で猫が水に飛び込む動画", "source": "https://pressgazette.co.uk/publishers/wires_and_agencies/fake-ai-generated-video-newsflare-cat-in-bird-nest/", "suggest": "「中国・綿陽の絶叫マシンの動画」（軽微）"}
+  ],
+  "sources_checked": [
+   {"url": "https://pressgazette.co.uk/publishers/wires_and_agencies/fake-ai-generated-video-newsflare-cat-in-bird-nest/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-14",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "human_check", "problem": "出典に無い", "current": "記者が要約を出すかどうか判断できる仕組みとされる", "evidence": "開けた出典（Talking Biz News、Nieman Lab、Slashdot）に記者が要約の掲載を決められるという記述は無い。Slashdotは記者が要約に懐疑的とあるのみ", "source": "https://news.slashdot.org/story/25/03/30/1946224/bloombergs-ai-generated-news-summaries-had-at-least-36-errors-since-january", "suggest": "削るか、NYT原記事など裏付けの出典を足す"}
+  ],
+  "sources_checked": [
+   {"url": "https://talkingbiznews.com/media-news/bloomberg-has-a-rocky-start-with-ai-summaries/", "status": "開けた"},
+   {"url": "https://m.washingtontimes.com/news/2025/mar/29/bloombergs-use-ai-summaries-articles-leads-numerous-corrections/", "status": "開けず"},
+   {"url": "https://www.niemanlab.org/2025/06/lets-get-to-the-point-three-newsrooms-on-generating-ai-summaries-for-news", "status": "開けた"},
+   {"url": "https://news.slashdot.org/story/25/03/30/1946224/bloombergs-ai-generated-news-summaries-had-at-least-36-errors-since-january", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-04",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.cna.com.tw/news/afe/202503310336.aspx", "status": "開けた"},
+   {"url": "https://oecd.ai/en/incidents/2025-03-31-f194", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-17",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "what_happened", "problem": "出典と違う", "current": "大臣の笑顔や歯、背景の人物、テーブルのグラスの位置まで変わった", "evidence": "F-B：大臣がふだんと違う笑顔になり、背景の人物が変わり、テーブルにグラスが余分に加わった。歯への言及は無い", "source": "https://www.f-b.no/ki-genererte-bilder-samferdselsminister-jon-ivar-nygard/s/5-59-3609764", "suggest": "「大臣の笑顔、背景の人物が変わり、テーブルのグラスが増えた」"}
+  ],
+  "sources_checked": [
+   {"url": "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/", "status": "開けた"},
+   {"url": "https://www.f-b.no/ki-genererte-bilder-samferdselsminister-jon-ivar-nygard/s/5-59-3609764", "status": "開けた"},
+   {"url": "https://www.tv2.no/nyheter/innenriks/lokalavis-med-ki-glipp/17766106/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-05",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "discovered_by", "problem": "言い過ぎ", "current": "インドのファクトチェック団体BOOM", "evidence": "BOOMは偽物と検証したが、最初に見抜いたとは書かれていない。ベリングキャットは独自に元の2024年の会見映像を見つけて検証、Alt Newsも検証", "source": "https://www.bellingcat.com/news/rest-of-world/2025/05/09/india-pakistan-conflict-how-a-deepfake-video-made-it-mainstream", "suggest": "「BOOM、ベリングキャット、Alt Newsなどのファクトチェック」"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.boomlive.in/fact-check/indian-media-misreporting-operation-sindoor-pakistan-pahalgam-kashmir-jammu-army-28517", "status": "開けた"},
+   {"url": "https://www.bellingcat.com/news/rest-of-world/2025/05/09/india-pakistan-conflict-how-a-deepfake-video-made-it-mainstream", "status": "開けた"},
+   {"url": "https://www.altnews.in/news-outlets-first-publish-then-delete-reports-based-on-fake-video-of-paks-ahmed-sharif-confirming-loss-of-jets/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-16",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "what_happened", "problem": "出典に無い", "current": "同じ特集の他の記事にも実在が確認できない専門家が登場した", "evidence": "Sun-TimesとNBCは特集の他の記事の正確さを「調査中」とするのみ。NPRにも記述なし", "source": "https://chicago.suntimes.com/press-room/2025/05/20/chicago-sun-times-response-to-may-18-special-section", "suggest": "「Sun-Timesは特集の他の記事の正確さも調べるとした」とするか、架空の専門家を報じた出典を足す"},
+   {"field": "human_check", "problem": "言い過ぎ", "current": "配信社も新聞社も掲載前に編集の確認をしなかった", "evidence": "NBC：特集はSun-Times編集部の確認なしに掲載された。配信社King Featuresが確認しなかったとは書いていない（同社は筆者がAI使用を伝えなかったと説明）", "source": "https://www.nbcnews.com/tech/tech-news/chicago-sun-admits-summer-book-guide-included-fake-ai-generated-titles-rcna208325", "suggest": "「新聞社の編集部は掲載前に確認しなかった」"},
+   {"field": "discovered_by", "problem": "言い過ぎ", "current": "読者・SNS", "evidence": "NPR：利用者がSNSに写真を投稿し、404 MediaがAI関与を最初に報じた", "source": "https://text.npr.org/nx-s1-5405022", "suggest": "「SNSへの投稿、404 Mediaが報道」（軽微）"}
+  ],
+  "sources_checked": [
+   {"url": "https://chicago.suntimes.com/press-room/2025/05/20/chicago-sun-times-response-to-may-18-special-section", "status": "開けた"},
+   {"url": "https://www.npr.org/2025/05/20/nx-s1-5405022/fake-summer-reading-list-ai", "status": "開けた"},
+   {"url": "https://www.nbcnews.com/tech/tech-news/chicago-sun-admits-summer-book-guide-included-fake-ai-generated-titles-rcna208325", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-06",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "outlet", "problem": "出典と違う", "current": "BBC、ガーディアン、CNN、豪ABCなども削除と報道", "evidence": "TheWrapはBBC・ガーディアン・豪ABCに触れていない。CNNとNYTの記事は金曜朝時点で残っていた", "source": "https://www.thewrap.com/nbc-news-deletes-chinese-paraglider-video-ai/", "suggest": "「NBCニュース（CNN、NYTの記事は当時残っていた）」。他社の削除は別の出典で確かめてから書く"},
+   {"field": "what_happened", "problem": "出典に無い", "current": "映像の冒頭の数秒がAI製とみられることが分かり", "evidence": "TheWrapはどの部分がAI製かを書いていない。NBCはAI生成かAIで加工したかを確認中とされる", "source": "https://www.thewrap.com/nbc-news-deletes-chinese-paraglider-video-ai/", "suggest": "「映像の一部がAI製と判断され」"},
+   {"field": "discovered_by", "problem": "出典に無い", "current": "専門家・デジタル鑑定会社GetReal等", "evidence": "TheWrapはNBCが判断したとし、外部の専門家や鑑定会社の名前は無い", "source": "https://www.thewrap.com/nbc-news-deletes-chinese-paraglider-video-ai/", "suggest": "「NBCニュース自身の判断」とするか、GetRealを報じた出典を足す"},
+   {"field": "response", "problem": "出典と違う", "current": "NBCは編集者注で「CCTV提供・ロイター配信の映像の一部がAI製と判断し削除した」と説明", "evidence": "編集者注の文言は「この動画を削除し、真偽の取材を続けている」。「CCTV提供・ロイター配信の映像の一部がAI製」との部分は同じ注の別の箇所として引用されており、趣旨は合う。軽微", "source": "https://www.thewrap.com/nbc-news-deletes-chinese-paraglider-video-ai/", "suggest": "「CCTV提供・ロイター配信の映像の一部がAI製だったとして削除し、真偽の取材を続けると説明」"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.thewrap.com/nbc-news-deletes-chinese-paraglider-video-ai/", "status": "開けた"}
+  ]
+ }
+]

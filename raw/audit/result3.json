@@ -1,0 +1,231 @@
+[
+ {
+  "id": "OS-18",
+  "verdict": "問題なし",
+  "issues": [],
+  "note": "2024年の速報要約は民主党大会と副大統領候補討論会（Nieman Lab）。経営陣の「判断を尊重」はNieman Lab、停止合意はNewsGuild（2026-05-22付）で確認。E&Pの掲載は5月26日。",
+  "sources_checked": [
+   {"url": "https://www.semafor.com/article/06/08/2025/politicos-ai-tool-spits-out-made-up-slop-union-says", "status": "開けた"},
+   {"url": "https://newsguild.org/victory-politico-agrees-to-shut-down-both-ai-tools-at-center-of-landmark-arbitration", "status": "開けた"},
+   {"url": "https://www.editorandpublisher.com/stories/politico-agrees-to-shut-down-both-ai-tools-at-center-of-landmark-arbitration,261814", "status": "開けた"},
+   {"url": "https://www.niemanlab.org/2025/12/politico-management-violated-key-ai-adoption-safeguards-arbitrator-finds/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-12",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "discovered_by", "problem": "出典に無い", "current": "PolitiFact、Lead Stories等のファクトチェック団体", "evidence": "PolitiFactの記事にLead Storiesへの言及はない", "source": "https://www.politifact.com/factchecks/2025/jun/10/social-media/Gavin-Newsom-photos-los-angeles-troops/", "suggest": "PolitiFact（ファクトチェック団体）"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.politifact.com/factchecks/2025/jun/10/social-media/Gavin-Newsom-photos-los-angeles-troops/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-11",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "what_happened", "problem": "出典に無い", "current": "2025年6月12日にインド西部アーメダバードで", "evidence": "BGRは墜落日を「Thursday」とするだけで、日付・場所は書いていない", "source": "https://bgr.com/tech/google-ai-overviews-strike-again-following-the-fatal-air-india-crash", "suggest": "日付・場所を残すなら、それを書いた出典を足す"},
+   {"field": "what_happened", "problem": "言い過ぎ", "current": "報道記事がボーイングの競合としてエアバスに触れていたのを取り違えたとみられる", "evidence": "BGR筆者の推測で「エアバスとボーイングの両方に触れた報道の細部を混ぜたのかもしれない」とするだけ。「競合として」は無い", "source": "https://bgr.com/tech/google-ai-overviews-strike-again-following-the-fatal-air-india-crash", "suggest": "エアバスとボーイングの両方に触れた報道を混同した可能性がある（BGRの推測）"},
+   {"field": "discovered_by", "problem": "出典に無い", "current": "検索利用者（Redditへの投稿）、Ars Technica等", "evidence": "BGRはReddit投稿を載せるが、Ars Technicaはグーグルが声明を出した先として出てくるだけで、発見者とはしていない", "source": "https://bgr.com/tech/google-ai-overviews-strike-again-following-the-fatal-air-india-crash", "suggest": "検索利用者（Redditへの投稿）。Ars Technica等が報道"}
+  ],
+  "sources_checked": [
+   {"url": "https://bgr.com/tech/google-ai-overviews-strike-again-following-the-fatal-air-india-crash", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-13",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "what_happened", "problem": "出典と違う", "current": "6月12〜15日のGrokの投稿約13万件の戦争関連分を分析", "evidence": "Meltwaterで6月12〜15日のGrokの投稿約45万件を集め、うち戦争関連とされた約13万件を分析", "source": "https://dfrlab.org/2025/06/24/grok-struggles-with-fact-checking-amid-israel-iran-war/", "suggest": "6月12〜15日のGrokの投稿約45万件のうち、戦争関連の約13万件を分析"}
+  ],
+  "sources_checked": [
+   {"url": "https://dfrlab.org/2025/06/24/grok-struggles-with-fact-checking-amid-israel-iran-war/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-19",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "what_happened", "problem": "出典と違う", "current": "Elleでは4〜5月の記事の半数超", "evidence": "「過去3か月（3〜5月）に公開された記事の半数超」", "source": "https://www.brusselstimes.com/belgium/1650005/felmish-broadcasters-discovers-massive-ai-use-in-popular-magazines/", "suggest": "Elleでは直近3か月（3〜5月）の記事の半数超"},
+   {"field": "what_happened", "problem": "出典に無い", "current": "1人で数百本を「書いた」ことになっていた", "evidence": "1人あたりの本数が出るのはPsychologiesの「Femke」名義の6月の46本中44本だけ。Elleの記者別本数は無い", "source": "https://www.lalibre.be/culture/medias-tele/2025/06/28/plus-de-la-moitie-des-articles-publies-au-cours-des-3-derniers-mois-sur-le-site-flamand-du-magazine-elle-auraient-ete-generes-par-lia-25DVMCUISRH3VLXTPKLMPI2HPY/", "suggest": "Psychologiesでは6月のネット記事46本中44本が架空の心理士「Femke」名義だった"},
+   {"field": "response", "problem": "出典に無い", "current": "心理学者の団体は報道評議会への苦情を表明。", "evidence": "3出典とも心理学者の苦情に触れていない（Ventures MediaがFemkeを心理士として示したのは誤りと認めたとある）", "source": "https://www.brusselstimes.com/belgium/1650005/felmish-broadcasters-discovers-massive-ai-use-in-popular-magazines/", "suggest": "削除するか、出典を足す。代わりに「Femkeを心理士として示したのは誤りだったと発行元が認めた」"}
+  ],
+  "sources_checked": [
+   {"url": "https://nos.nl/l/2572829", "status": "開けた"},
+   {"url": "https://www.brusselstimes.com/belgium/1650005/felmish-broadcasters-discovers-massive-ai-use-in-popular-magazines/", "status": "開けた"},
+   {"url": "https://www.lalibre.be/culture/medias-tele/2025/06/28/plus-de-la-moitie-des-articles-publies-au-cours-des-3-derniers-mois-sur-le-site-flamand-du-magazine-elle-auraient-ete-generes-par-lia-25DVMCUISRH3VLXTPKLMPI2HPY/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-20",
+  "verdict": "問題なし",
+  "issues": [],
+  "note": "元記事は2025年7月21日朝（The News Minute）。本人の指摘はBluesky。",
+  "sources_checked": [
+   {"url": "https://www.newslaundry.com/2025/08/08/why-this-indian-newsroom-ai-story-scandal-should-terrify-readers", "status": "開けた"},
+   {"url": "https://www.thenewsminute.com/news/why-this-indian-newsroom-ai-story-scandal-should-terrify-readers", "status": "開けた"},
+   {"url": "https://www.thewayfinder.net/p/i-got-trapped-in-the-ai-ouroboros", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-21",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "discovered_by", "problem": "出典と違う", "current": "不明（掲載4日後に紙面側が対応）", "evidence": "掲載は7月13日（日）、取り下げは水曜（7月16日）で3日後", "source": "https://isthmus.com/api/pv/T4TqRmBzswpow1CkFbg6rN0trqCC8gEAkGQ40uXldN7cG9xE1OZOm4fRwozogupg/++/news/news/wisconsin-state-journal-re-reports-brayton-lot-story/", "suggest": "不明（掲載3日後の7月16日に紙面側が取り下げ）"}
+  ],
+  "note": "解雇はIsthmusのコラムとUW倫理センターの記事で確認（Isthmusの報道記事自体は「もう在籍していない」という自動返信のみ）。Copilotと研修・方針なしはUW倫理センターの記事で確認。",
+  "sources_checked": [
+   {"url": "https://isthmus.com/opinion/from-the-editor/this-column-was-not-written-by-ai/", "status": "開けた"},
+   {"url": "https://ethics.sjmc.wisc.edu/2026/01/05/as-ai-changes-the-media-landscape-how-can-local-news-keep-pace/", "status": "開けた"},
+   {"url": "https://isthmus.com/api/pv/T4TqRmBzswpow1CkFbg6rN0trqCC8gEAkGQ40uXldN7cG9xE1OZOm4fRwozogupg/++/news/news/wisconsin-state-journal-re-reports-brayton-lot-story/", "status": "開けた"},
+   {"url": "https://www.dailycardinal.com/article/2025/11/uw-research-examines-ais-role-in-journalism", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-07",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "discovered_by", "problem": "言い過ぎ", "current": "CNN", "evidence": "CNNの記事は誰が最初に見抜いたかを書いていない（CNNがOANに問い合わせたとある）", "source": "https://kesq.com/money/cnn-business-consumer/2025/08/15/a-trump-favored-maga-network-praised-an-increase-in-women-soldiers-its-images-were-fake/", "suggest": "CNNが報道（最初の発見者は不明）"}
+  ],
+  "note": "発言者は国防総省のキングズリー・ウィルソン報道官（spokeswoman）。放送は水曜、謝罪は翌木曜夜。",
+  "sources_checked": [
+   {"url": "https://kesq.com/money/cnn-business-consumer/2025/08/15/a-trump-favored-maga-network-praised-an-increase-in-women-soldiers-its-images-were-fake/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-22",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "what_happened", "problem": "出典に無い", "current": "38本を削除し19人の筆者ページを消した", "evidence": "Nieman Labは「38本」（見出しは40本）とし、ワシントン・ポストがBlanchard名義との関係を見つけたのは1人の筆者（Onyeka Nwelue）。筆者ページ19人の数字はどの出典にも無い", "source": "https://www.niemanlab.org/reading/business-insider-yanked-40-essays-with-suspect-bylines-are-they-related/", "suggest": "Business Insiderはその後、疑わしい筆者名義のエッセー38本を削除した（うち1人はBlanchard名義との関係が報じられた）"}
+  ],
+  "sources_checked": [
+   {"url": "https://pressgazette.co.uk/publishers/digital-journalism/wired-and-business-insider-remove-ai-written-freelance-articles/", "status": "開けた"},
+   {"url": "https://www.thewrap.com/wired-business-insider-take-down-fake-articles-ai-freelance-writer-margaux-blanchard/", "status": "開けた"},
+   {"url": "https://talkingbiznews.com/media-news/business-insider-eic-weve-removed-some-first-person-essays/", "status": "開けた"},
+   {"url": "https://www.niemanlab.org/reading/business-insider-yanked-40-essays-with-suspect-bylines-are-they-related/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-14",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "outlet", "problem": "出典に無い", "current": "（他にPerplexityのXアカウントも）", "evidence": "Engadgetの記事にPerplexityへの言及は無い", "source": "https://www.engadget.com/ai/grok-claimed-the-charlie-kirk-assassination-video-was-a-meme-edit-175640641.html", "suggest": "削除するか、出典を足す"},
+   {"field": "response", "problem": "出典に無い", "current": "誤った投稿は一時残っていたと報じられた。", "evidence": "Engadgetは投稿が残っていたかどうかを書いていない", "source": "https://www.engadget.com/ai/grok-claimed-the-charlie-kirk-assassination-video-was-a-meme-edit-175640641.html", "suggest": "削除"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.engadget.com/ai/grok-claimed-the-charlie-kirk-assassination-video-was-a-meme-edit-175640641.html", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-23",
+  "verdict": "問題なし",
+  "issues": [],
+  "note": "人名ホーコン・ベルグ、序文はCEOビルギッテ・エンゲブレッツェン、謝罪はニュース編集長Christina Dorthellinger Nygaard（テレノールへ個人的に）、他の配信に例なしはJournalistenで確認。",
+  "sources_checked": [
+   {"url": "https://incidentdatabase.ai/cite/1265/", "status": "開けた"},
+   {"url": "https://vibegraveyard.ai/story/ntb-telenor-ai-fabricated-quotes/", "status": "開けた"},
+   {"url": "https://www.journalisten.no/ntb-trakk-sak-med-falske-sitater-og-falsk-kilde-en-veldig-alvorlig-feil/655558", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-08",
+  "verdict": "問題なし",
+  "issues": [],
+  "note": "番組はカール・ヒグビー氏の司会のコーナー。指摘したのはNewsmaxのコメンテーターのライアン・マクベス氏で、CEOのクリス・ラディ氏が訂正を出すと言ったとされるが、Futurismは訂正を確認できず。Yahoo記事とマクベス氏のSubstackには詳細は無い。",
+  "sources_checked": [
+   {"url": "https://futurism.com/artificial-intelligence/newsmax-airs-ai-video-real", "status": "開けた"},
+   {"url": "https://ca.news.yahoo.com/now-ai-fakes-fooling-news-203523513.html", "status": "開けた"},
+   {"url": "https://ryanmcbeth.substack.com/p/how-an-ai-deepfake-fooled-the-pros", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-24",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "human_check", "problem": "言い過ぎ", "current": "掲載各誌は談話の裏取りをしていなかった。", "evidence": "出典は各誌の確認の手順を書いていない（Outriderは編集の手順についての質問に答えなかった）", "source": "https://thelocal.to/investigating-scam-journalism-ai/", "suggest": "掲載各誌の談話の確認では見抜けなかった（手順は不明）"}
+  ],
+  "note": "各誌の対応（ガーディアンremoved pending review、Dwell撤回、法曹協会誌は削除し編集長ジョシュア・キング氏が謝罪、Outrider削除）は第1報で確認。",
+  "sources_checked": [
+   {"url": "https://thelocal.to/investigating-scam-journalism-ai/", "status": "開けた"},
+   {"url": "https://thelocal.to/fallout-from-ai-freelancer-investigation", "status": "開けた"},
+   {"url": "https://www.niemanlab.org/2025/11/every-media-era-gets-the-fabulists-it-deserves/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "JP-06",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "outlet", "problem": "出典に無い", "current": "配信先の加盟社：日本経済新聞、毎日新聞、東京新聞、地方紙など", "evidence": "ITmediaは「日本経済新聞社など複数の加盟社が掲載」とだけ。デイリー新潮は掲載社名を出していない", "source": "https://www.itmedia.co.jp/news/articles/2511/27/news105.html", "suggest": "配信先の加盟社：日本経済新聞など複数"}
+  ],
+  "note": "南日本新聞の10月24日深夜の確認要請、「おわびと訂正」はデイリー新潮、11月1日付取り消しと社内方針はITmediaで確認。写真提供元はNPO法人屋久島うみがめ館（デイリー新潮）。",
+  "sources_checked": [
+   {"url": "https://www.itmedia.co.jp/news/articles/2511/27/news105.html", "status": "開けた"},
+   {"url": "https://www.dailyshincho.jp/article/2025/11140600/?all=1", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-09",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "what_happened", "problem": "出典に無い", "current": "元の投稿にAI表示があったものもあった", "evidence": "TheWrapは元の動画にAI表示があったかを書いていない", "source": "https://www.thewrap.com/fox-news-falls-for-ai-videos-snap-beneficiaries-complaints-ransack-stores", "suggest": "削除するか、出典を足す"},
+   {"field": "human_check", "problem": "出典と違う", "current": "制作補助の契約スタッフの署名記事", "evidence": "筆者はAlba Cuebas-Fantauzzi氏で「Fox News Digitalのフリーランスの制作補助」", "source": "https://www.thewrap.com/fox-news-falls-for-ai-videos-snap-beneficiaries-complaints-ransack-stores", "suggest": "フリーランスの制作補助の署名記事"},
+   {"field": "response", "problem": "出典に無い", "current": "同じURL・同じ日時のまま書き換えたことに批判が出た。", "evidence": "同じURLのまま書き換えたことは分かるが、日時や批判への言及は無い。Andrew Kaczynski氏が「指摘されて記事を丸ごと書き直した」と投稿しただけ", "source": "https://www.thewrap.com/fox-news-falls-for-ai-videos-snap-beneficiaries-complaints-ransack-stores", "suggest": "同じURLのまま書き換えられた。"},
+   {"field": "harm", "problem": "出典に無い", "current": "特に黒人女性への偏見", "evidence": "TheWrapは黒人女性への偏見に触れていない", "source": "https://www.thewrap.com/fox-news-falls-for-ai-videos-snap-beneficiaries-complaints-ransack-stores", "suggest": "受給者への偏見を強める作り物を事実として報じた。"},
+   {"field": "discovered_by", "problem": "出典に無い", "current": "SNS上の指摘、TheWrap等", "evidence": "指摘はCNNのAndrew Kaczynski氏（@KFILE）が11月1日にXで", "source": "https://www.thewrap.com/fox-news-falls-for-ai-videos-snap-beneficiaries-complaints-ransack-stores", "suggest": "X上の指摘（アンドルー・カジンスキー氏ら）、TheWrapが報道"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.thewrap.com/fox-news-falls-for-ai-videos-snap-beneficiaries-complaints-ransack-stores", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-25",
+  "verdict": "問題なし",
+  "issues": [],
+  "note": "Campaign Asiaは会員の壁で本文が読めず、見出しのみ。記事は「Auto sales rev up in October」（B&T）。謝罪と調査はTribune India、編集者注とAI方針違反はB&Tで確認。",
+  "sources_checked": [
+   {"url": "https://www.campaignasia.com/article/pakistan-english-daily-dawn-accidentally-prints-chatgpt-prompt-in-business-report/505932", "status": "開けず"},
+   {"url": "https://www.tribuneindia.com/news/trending/digital-age-embarrassment-for-pakistan-as-newspaper-prints-chatgpt-note", "status": "開けた"},
+   {"url": "https://www.bandt.com.au/a-false-dawn-newspaper-prints-ai-prompt-in-embarrassing-gaffe/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-26",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "what_happened", "problem": "出典と違う", "current": "健康欄の実習記者", "evidence": "実習記者はBienestar（暮らし・ウェルネス）欄", "source": "https://www.merca20.com/?p=12535861", "suggest": "暮らし・健康（Bienestar）欄の実習記者"},
+   {"field": "sources", "problem": "出典と違う", "current": "https://www.elespectador.com/opinion/columnistas/fidel-cano/escribir-columnas-con-ia-es-pisotear-el-privilegio-de-escribir-en-el-espectador/", "evidence": "2026年6月10日付で、コラムニストのFelipe Zuleta氏がAIの回答を載せた件の説明。実習生の件ではない", "source": "https://www.elespectador.com/opinion/columnistas/fidel-cano/escribir-columnas-con-ia-es-pisotear-el-privilegio-de-escribir-en-el-espectador/", "suggest": "出典から外し、2025年11月19日の「Redacción al Desnudo」の動画・記事に差し替える"}
+  ],
+  "note": "社内の点検で発覚、記事をすべて非公開に、実習生を外したことはMerca2.0、局長の動画の発言はEl Colombianoで確認。El Heraldoは媒体名を出していない。",
+  "sources_checked": [
+   {"url": "https://www.elcolombiano.com/tecnologia/la-ia-inventa-frases-y-datos-casos-de-alucionaciones-en-la-inteligencia-artificial-LB31120865", "status": "開けた"},
+   {"url": "https://www.elespectador.com/opinion/columnistas/fidel-cano/escribir-columnas-con-ia-es-pisotear-el-privilegio-de-escribir-en-el-espectador/", "status": "中身が合わない"},
+   {"url": "https://www.merca20.com/?p=12535861", "status": "開けた"},
+   {"url": "https://www.lasillavacia.com/?p=386964", "status": "開けた"},
+   {"url": "https://www.elheraldo.co/columnas-de-opinion/2025/11/28/el-desafio-es-humano/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "JP-07",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "discovered_by", "problem": "出典に無い", "current": "共同通信の取り消し（JP-06）後の社内調査", "evidence": "ITmediaもデイリー新潮も、朝日新聞が何をきっかけに気づいたかを書いていない", "source": "https://www.itmedia.co.jp/news/articles/2511/27/news105.html", "suggest": "不明（共同通信の取り消しの後に取り消し）"}
+  ],
+  "note": "掲載日、ChatGPTでの鮮明化、元画像との違い、西山公隆・ゼネラルマネジャー兼東京本社編集局長のおわびはITmedia、「見えやすいように画像処理されています」の注記はデイリー新潮で確認。",
+  "sources_checked": [
+   {"url": "https://www.itmedia.co.jp/news/articles/2511/27/news105.html", "status": "開けた"},
+   {"url": "https://www.dailyshincho.jp/article/2025/11140600/?all=1", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-15",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "discovered_by", "problem": "出典に無い", "current": "The Verge（ショーン・ホリスター記者）", "evidence": "Engadgetは「The Verge」とだけ書き、記者名は無い", "source": "https://www.engadget.com/ai/google-discover-is-testing-ai-generated-headlines-and-they-arent-good-234700720.html", "suggest": "The Verge、Engadget、9to5Google等"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.engadget.com/ai/google-discover-is-testing-ai-generated-headlines-and-they-arent-good-234700720.html", "status": "開けた"},
+   {"url": "https://9to5google.com/2026/01/23/google-discover-ai-headlines-feature/", "status": "開けた"}
+  ]
+ }
+]

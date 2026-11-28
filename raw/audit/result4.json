@@ -1,0 +1,235 @@
+[
+ {
+  "id": "OS-27",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "what_happened", "problem": "出典に無い", "current": "公開前の試験で台本の3分の2超が基準を満たしていなかったと報じられた。", "evidence": "Semafor・NPR・TheWrapのいずれにも試験結果や不合格の割合の記載なし。Semaforは製品チーム側が誤りを『まだ試験中の機能の公開に伴う普通のこと』と見ていると書くのみ。", "source": "https://semafor.com/article/12/11/2025/washington-posts-ai-generated-podcasts-rife-with-errors-fictional-quotes", "suggest": "この一文を削るか、試験結果を報じた別の出典を足す。"},
+   {"field": "human_check", "problem": "出典に無い", "current": "試験結果が悪くても公開を決めた。", "evidence": "出典3本に公開前試験の結果や公開判断の記載なし。NPRは『LLMが台本を作り、別のLLMが正確さを点検する』という手順を伝える。Semaforは社員の『人の目が入らないのは重大な危険信号』という声を伝える。", "source": "https://www.npr.org/2025/12/13/nx-s1-5641047/washington-posts-ai-podcast/", "suggest": "「台本は別のAIが点検する仕組みで、人は個々の台本を確認しない（社員が問題視）」とする。"},
+   {"field": "response", "problem": "言い過ぎ", "current": "社は「試験版」と説明し継続。", "evidence": "NPRによると、ヘルプページに『early beta phase』とある。Semaforによると、広報は社内議論への論評を断り、製品責任者の『多くの点で実験的な製品』という発言を示した。継続を明言した記述はない。", "source": "https://www.npr.org/2025/12/13/nx-s1-5641047/washington-posts-ai-podcast/", "suggest": "「社はヘルプページで初期のベータ版と説明。広報は社内議論への論評を断った」"}
+  ],
+  "sources_checked": [
+   {"url": "https://semafor.com/article/12/11/2025/washington-posts-ai-generated-podcasts-rife-with-errors-fictional-quotes", "status": "開けた"},
+   {"url": "https://www.npr.org/2025/12/13/nx-s1-5641047/washington-posts-ai-podcast/", "status": "開けた"},
+   {"url": "https://www.thewrap.com/washington-post-ai-podcast-editorial-errors/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-16",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "what_happened", "problem": "出典に無い", "current": "事件当日に登録された偽サイトの記事にあった架空の人物名を挙げたり、イスラエル人の人質だとしたりした例も報じられた。", "evidence": "Engadget記事には偽サイト・架空の人物名・イスラエル人の人質の記述なし。書かれているのは『取り押さえた人物を繰り返し取り違え』『同じ画像に無関係なパレスチナの銃撃の説明』『ブラウン大の銃撃と混同』まで。", "source": "https://www.engadget.com/ai/grok-is-spreading-inaccurate-info-again-this-time-about-the-bondi-beach-shooting-203946515.html", "suggest": "この一文を削るか、偽サイトや人質の件を伝えた出典を足す。"},
+   {"field": "response", "problem": "出典に無い", "current": "利用者に訂正されて一部回答は改まった。", "evidence": "Engadgetは『xAIは公式に論評していない』とだけ書き、Grokの回答が改まったことには触れていない。", "source": "https://www.engadget.com/ai/grok-is-spreading-inaccurate-info-again-this-time-about-the-bondi-beach-shooting-203946515.html", "suggest": "「xAIは公式に説明していない（Engadget報道時点）」だけにする。"},
+   {"field": "discovered_by", "problem": "出典に無い", "current": "利用者、Engadget、Gizmodo、AFP等", "evidence": "Engadgetは最初に気づいたのをGizmodoとしている。AFPへの言及はない。", "source": "https://www.engadget.com/ai/grok-is-spreading-inaccurate-info-again-this-time-about-the-bondi-beach-shooting-203946515.html", "suggest": "「Gizmodo（Engadgetが追報）」"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.engadget.com/ai/grok-is-spreading-inaccurate-info-again-this-time-about-the-bondi-beach-shooting-203946515.html", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-10",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "what_happened", "problem": "出典に無い", "current": "元の写真より肩幅が広く、肌が日焼けして見えるなどの違いが指摘された。", "evidence": "開けた出典（MBFC、Fox、OECD）に違いの具体的な記述はない。Foxは『組合SEIUが載せた写真と違って見えると視聴者が気づいた』、Rogan氏の『ハンサムにした』という発言を伝える。OECDは『より魅力的に見えるよう加工』とする。", "source": "https://www.foxnews.com/media/ms-now-changes-ai-altered-image-minnesota-shooting-victim-alex-pretti-after-backlash", "suggest": "「組合が公開した元の写真と顔立ちが違い、より見栄えよく加工されていたと指摘された」とする（開けなかったSnopesかPetaPixelに具体的な記述があるなら、その出典を明記）。"},
+   {"field": "response", "problem": "出典に無い", "current": "1月29日時点で番組内の訂正は確認されず、ウェブとMSNの版には画像が残っていた。", "evidence": "開けた出典にこの記述はない。Foxはサムネイル差し替えと編集者注（『以前のサムネイルはAIで補正したアレックス・プレッティ氏の画像だった』）のみを伝え、MS NOWは取材に答えていないとする。", "source": "https://www.foxnews.com/media/ms-now-changes-ai-altered-image-minnesota-shooting-victim-alex-pretti-after-backlash", "suggest": "開けなかったSnopesで確かめるまで、この部分は削るか保留にする。"}
+  ],
+  "sources_checked": [
+   {"url": "https://mediabiasfactcheck.com/fact-check-did-ms-now-share-an-ai-manipulated-photo-of-alex-pretti", "status": "開けた"},
+   {"url": "https://oecd.ai/en/incidents/2026-01-28-d2dc", "status": "開けた"},
+   {"url": "https://www.snopes.com/fact-check/alex-pretti-photo-ai-msnbc/", "status": "開けず"},
+   {"url": "https://www.foxnews.com/media/ms-now-changes-ai-altered-image-minnesota-shooting-victim-alex-pretti-after-backlash", "status": "開けた"},
+   {"url": "https://web.archive.org/web/2026/https://petapixel.com/2026/01/30/this-ai-enhanced-photo-of-alex-pretti-was-aired-by-major-news-outlets/", "status": "開けず"}
+  ]
+ },
+ {
+  "id": "OS-28",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "response", "problem": "言い過ぎ", "current": "記者を解雇し、社のAI方針を改めた。", "evidence": "方針の変更は書かれていない。Arsは既にAI生成物の明示を義務づけており、『数週間のうちに読者向けにAI利用の指針を公表する』と述べたのみ。解雇はFuturismとTheWrapの報道で、社は『人事については論評しない』とした。", "source": "https://thewrap.com/media-platforms/journalism/ars-technica-fires-ai-reporter-fabricated-quotes", "suggest": "「記者は解雇されたと報じられた（社は人事への論評を拒否）。社は読者向けのAI利用指針を公表するとした」"}
+  ],
+  "sources_checked": [
+   {"url": "https://404media.co/ars-technica-pulls-article-with-ai-fabricated-quotes-about-ai-generated-article", "status": "開けた"},
+   {"url": "https://thewrap.com/media-platforms/journalism/ars-technica-fires-ai-reporter-fabricated-quotes", "status": "開けた"},
+   {"url": "https://futurism.com/artificial-intelligence/ars-technica-fires-reporter-ai-quotes", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-11",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "harm", "problem": "出典に無い", "current": "文化担当の国務相も批判。", "evidence": "ZDF、heise 2本、ORFのどれにも文化担当国務相（または政治家）の批判の記述なし。", "source": "https://orf.at/stories/3420794/", "suggest": "削るか、国務相の批判を伝えた出典を足す。"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.zdfheute.de/politik/ausland/falsche-bilder-zdf-heute-journal-ice-usa-100.html", "status": "開けた"},
+   {"url": "https://heise.de/-11179873", "status": "開けた"},
+   {"url": "https://heise.de/-11184937", "status": "開けた"},
+   {"url": "https://orf.at/stories/3420794/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "PF-17",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.rte.ie/news/primetime/2026/0310/1562599-grok-iran", "status": "開けた"},
+   {"url": "https://en.wikipedia.org/wiki/Misinformation_during_the_2026_Iran_war", "status": "開けた"},
+   {"url": "https://web.archive.org/web/2026/https://www.theguardian.com/global-development/2026/mar/17/atrocity-ai-slop-verify-facts-iran-minab-graves", "status": "開けず"}
+  ]
+ },
+ {
+  "id": "OS-30",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://www.cjr.org/tow_center/did-i-really-say-that-dutch-journalist-ai-fabricate-quotes-vandermeersch-mediahuis.php", "status": "開けた"},
+   {"url": "https://www.thejournal.ie/mediahaus-suspends-senior-journalist-for-using-fabricated-quotes-produced-by-ai-6990092-Mar2026/", "status": "開けた"},
+   {"url": "https://www.euronews.com/2026/03/23/senior-european-journalist-suspended-for-publishing-ai-generated-quotes", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-32",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/", "status": "開けた"},
+   {"url": "https://www.crikey.com.au/2026/03/19/crikey-responds-to-ai-claim-about-article-published-on-march-18/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-31",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "date", "problem": "出典と違う", "current": "2026-03-31", "evidence": "編集注記は2026年3月30日（月）に付いた（Kirkus、Futurism）。TheWrapの第一報も3月30日。", "source": "https://www.kirkusreviews.com/news-and-features/articles/nyt-drops-book-reviewer-who-admits-to-ai-use", "suggest": "2026-03-30"},
+   {"field": "what_happened", "problem": "言い過ぎ", "current": "評者はAIで下書きを作り", "evidence": "本人は『書評の下書きにAIツールを使った』（Guardianへの説明、Kirkus）、『自分が書いた下書きにAIの編集ツールを不適切に使った』（TheWrap）と説明している。AIに下書きを作らせたとは言っていない。", "source": "https://thewrap.com/media-platforms/journalism/new-york-times-cuts-ties-with-writer-ai", "suggest": "「評者は自分の下書きにAIツールを使い」"},
+   {"field": "response", "problem": "出典に無い", "current": "その後フリー筆者へのAI使用禁止を改めて通知。", "evidence": "出典3本に記述なし。Futurismは関連記事の見出しにリンクしているだけで、中身は書いていない。", "source": "https://futurism.com/artificial-intelligence/nyt-cuts-ties-with-writer-ai", "suggest": "削るか、5月の通知を伝えたFuturismの記事（OS-35の出典）を足す。"}
+  ],
+  "sources_checked": [
+   {"url": "https://thewrap.com/media-platforms/journalism/new-york-times-cuts-ties-with-writer-ai", "status": "開けた"},
+   {"url": "https://www.kirkusreviews.com/news-and-features/articles/nyt-drops-book-reviewer-who-admits-to-ai-use", "status": "開けた"},
+   {"url": "https://futurism.com/artificial-intelligence/nyt-cuts-ties-with-writer-ai", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-33",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "what_happened", "problem": "出典と違う", "current": "管制の専門用語（ロール、ピッチ）を発音の似た韓国語の卑語に訳して表示した。", "evidence": "卑語になったのは『pitch』で、Bで始まる英語の罵り言葉と誤認された（Korea Herald、The Star）。『roll』は『굴러』（転がれ）と訳されただけ（시대）。", "source": "https://www.koreaherald.com/article/10709478", "suggest": "「管制の交信『Roger, roll, pitch』のうち『pitch』を発音の似た英語の罵り言葉と誤認し、韓国語の卑語で表示した」"},
+   {"field": "response", "problem": "出典に無い", "current": "臨時の理事会も開かれたと報じられた。", "evidence": "出典3本とも理事会への言及なし。", "source": "https://www.sidae.com/article/2026040307330090763", "suggest": "削るか、理事会を伝えた出典を足す。"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.koreaherald.com/article/10709478", "status": "開けた"},
+   {"url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/04/south-korean-tv-under-fire-over-profanity-glitch-in-ai-subtitles-for-artemis-ii", "status": "開けた"},
+   {"url": "https://www.sidae.com/article/2026040307330090763", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-34",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "what_happened", "problem": "出典に無い", "current": "4月7日に載せたギグ経済についての論説", "evidence": "編集注記はコラムの主題を書いていない。Plagiarism Todayも『注記は記事と筆者を特定していない』と指摘。", "source": "https://www.mississippifreepress.org/editors-note-we-unknowingly-published-an-ai-column-by-a-fake-author-heres-what-happened/", "suggest": "「4月7日に載せた論説」"},
+   {"field": "what_happened", "problem": "出典と違う", "current": "同じ筆者から別の編集者も以前に投稿を受けていた。", "evidence": "注記によると、同じ筆者とやりとりしたのは『別の媒体の編集者』で、その編集者は掲載前に偽装を見抜いた。", "source": "https://www.mississippifreepress.org/editors-note-we-unknowingly-published-an-ai-column-by-a-fake-author-heres-what-happened/", "suggest": "「同じ筆者は他媒体にも投稿していたが、そこの編集者は掲載前に見抜いていた」"}
+  ],
+  "sources_checked": [
+   {"url": "https://www.mississippifreepress.org/editors-note-we-unknowingly-published-an-ai-column-by-a-fake-author-heres-what-happened/", "status": "開けた"},
+   {"url": "https://www.plagiarismtoday.com/2026/04/27/mississippi-publication-accidentally-publishes-ai-article/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-35",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "date", "problem": "出典に無い", "current": "2026-05-01", "evidence": "開けた出典に編集注記の日付はない。Willisonの紹介は5月10日付、Futurismは5月12日付。", "source": "https://simonwillison.net/2026/May/10/new-york-times-editors-note/", "suggest": "開けなかったpxlnvかNYTの注記本体で5月1日を確かめる。確かめられなければ『2026-05（10日までに）』とする。"},
+   {"field": "discovered_by", "problem": "出典に無い", "current": "読者（翌日にSNSで指摘）", "evidence": "Willisonが引く編集注記は『Timesが知った』とだけ書き、発覚の経緯はない。Futurismにもない。", "source": "https://simonwillison.net/2026/May/10/new-york-times-editors-note/", "suggest": "pxlnvで確かめられなければ「不明」とする。"},
+   {"field": "response", "problem": "出典に無い", "current": "2週間以上後の5月1日に編集注記を付け", "evidence": "注記の日付が開けた出典では確かめられない（上記）。差し替えた内容（4月の演説の言葉を引用）は確認できた。", "source": "https://simonwillison.net/2026/May/10/new-york-times-editors-note/", "suggest": "「編集注記を付け、実際の4月の演説の言葉に差し替え」"}
+  ],
+  "sources_checked": [
+   {"url": "https://simonwillison.net/2026/May/10/new-york-times-editors-note/", "status": "開けた"},
+   {"url": "https://pxlnv.com/linklog/times-poilievre-fabricated-quote/", "status": "開けず"},
+   {"url": "https://futurism.com/artificial-intelligence/new-york-times-freelancers-ai-rules", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-36",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "discovered_by", "problem": "出典と違う", "current": "不明", "evidence": "競合紙Informationが問い合わせて発覚した（journalisten.dk、videnskab.dk）。この事例の what_happened にも『競合紙Informationが見つけた』とあり、食い違っている。", "source": "https://journalisten.dk/berlingske-hjemsender-journalist-for-forkerte-og-opdigtede-ai-citater/", "suggest": "「他媒体（競合紙Information）」"}
+  ],
+  "sources_checked": [
+   {"url": "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/", "status": "開けた"},
+   {"url": "https://vibegraveyard.ai/story/berlingske-ai-fabricated-quotes-fake-professor/", "status": "開けた"},
+   {"url": "https://journalisten.dk/berlingske-hjemsender-journalist-for-forkerte-og-opdigtede-ai-citater/", "status": "開けた"},
+   {"url": "https://videnskab.dk/kultur-samfund/berlingske-citerede-fiktive-eksperter-og-brugte-ai-i-artikel-om-sproejteforbud/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "FK-12",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "what_happened", "problem": "出典に無い", "current": "逮捕は本当だったが、写真はTシャツ姿の元写真をAIで加工したものだった。", "evidence": "Press Gazetteは、署が更新した投稿に『加工前の元の写真』が載ったと書くだけで、Tシャツ姿という描写はない。逮捕が本当だったとも明記していない。", "source": "https://pressgazette.co.uk/news/thai-police-in-drag/", "suggest": "「写真は元の写真をAIで加工したもので、署は後に加工前の写真を投稿した」"},
+   {"field": "discovered_by", "problem": "出典に無い", "current": "Full Factも検証", "evidence": "Press GazetteにFull Factの言及はない。署長Panthep Panadit氏の『AIソフトで作った画像』という発言はある。", "source": "https://pressgazette.co.uk/news/thai-police-in-drag/", "suggest": "Full Factを削るか、その出典を足す。"}
+  ],
+  "sources_checked": [
+   {"url": "https://pressgazette.co.uk/news/thai-police-in-drag/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "JP-08",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "response", "problem": "出典に無い", "current": "11月25日にインシデント報告書と9項目の再発防止計画を公表。", "evidence": "JFCの告知、デイリー、Yahoo（CNET Japan、産経）の4本とも、再発防止計画の項目数を書いていない（11月25日の公表は確認できた）。", "source": "https://factcheckcenter.jp/info/others/incident-report-and-recurrence-prevention-plan", "suggest": "「11月25日にインシデント報告書と再発防止計画を公表」（9項目は報告書の本体で確かめてから）"},
+   {"field": "harm", "problem": "出典に無い", "current": "投開票の3日前に", "evidence": "出典に投開票日の記載はない（記事が2月5日公開で衆院選期間中だったことまでは確認できた）。", "source": "https://news.yahoo.co.jp/articles/65b150faa4dd9b54b357f86c00aef882ba68c3b1", "suggest": "投開票日を別の出典で確かめて足すか、「選挙期間中に」とする。"}
+  ],
+  "sources_checked": [
+   {"url": "https://factcheckcenter.jp/info/others/incident-report-and-recurrence-prevention-plan", "status": "開けた"},
+   {"url": "https://www.daily.co.jp/society/national/2026/11/27/0021079222.shtml", "status": "開けた"},
+   {"url": "https://news.yahoo.co.jp/articles/902937bb3e1e4dba5c110dab64d5c038faf49385", "status": "開けた"},
+   {"url": "https://news.yahoo.co.jp/articles/65b150faa4dd9b54b357f86c00aef882ba68c3b1", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-37",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://futurism.com/artificial-intelligence/journalist-accuses-local-newspaper-ai-article", "status": "開けた"},
+   {"url": "https://www.poynter.org/commentary/2026/cleveland-plain-dealer-ai-use-fact-checkers-italy/", "status": "中身が合わない"},
+   {"url": "https://cjr.org/news/cleveland-newsroom-ai-rewrite-desk-chris-quinn-plain-dealer.php", "status": "中身が合わない"}
+  ]
+ },
+ {
+  "id": "OS-38",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "outlet", "problem": "出典に無い", "current": "Montreal Gazette", "evidence": "どの出典にもMontreal Gazetteの名前はない。Türkiye Todayが挙げる掲載先は Ottawa Citizen、Policy Options、Western Standard、The Hub、Open Canada、Yahoo News（ほかに書籍の1章）。", "source": "https://turkiyetoday.com/world/exclusivefake-ai-columnist-dupes-canadian-press-to-target-moroccan-dissidents-and-a-t-3229120", "suggest": "Montreal Gazetteを外す（媒体数も見直す）。"},
+   {"field": "what_happened", "problem": "出典と違う", "current": "「サイバー犯罪の専門家」を名乗る筆者が2025年夏から約1年", "evidence": "本人は『カナダの独立系記者』を名乗り、担当分野を過激主義・テロ・サイバー犯罪としていた（Türkiye Today、Policy Options）。期間について、Türkiye Todayは『2年近く』、The Hubは掲載を2025年8月〜2026年3月とし、Western Standardへの掲載は2026年9月まで続いた。", "source": "https://turkiyetoday.com/world/exclusivefake-ai-columnist-dupes-canadian-press-to-target-moroccan-dissidents-and-a-t-3229120", "suggest": "「過激主義やサイバー犯罪を扱う独立系記者を名乗る筆者が、少なくとも2025年8月から2026年9月まで」"},
+   {"field": "human_check", "problem": "出典と違う", "current": "電話や対面での本人確認をしていなかった（筆者は歯の病気を理由に通話を拒否）。", "evidence": "Policy Optionsは9月14日に本人と電話で話した（経歴などの確かめられる情報は出さなかった）。筆者が歯の病気（開口障害）を理由に拒んだのはビデオ通話（Türkiye Today）。", "source": "https://policyoptions.irpp.org/2026/09/daniel-robson-article-withdrawn/", "suggest": "「掲載前に本人確認をしていなかった。筆者は歯の病気を理由にビデオ通話を拒み、経歴の確認にも応じなかった」"},
+   {"field": "response", "problem": "出典と違う", "current": "Ottawa Citizenは注記なしで削除し、のちに本人確認の規則を追加。", "evidence": "注記なしで削除したのはOttawa Citizen（Türkiye Today）。本人確認の規則を足したのはThe Hub（初掲載の前に身元を確かめ、ビデオか電話で話す）。Ottawa Citizenの規則追加はどの出典にもない。", "source": "https://thehub.ca/2026/09/30/a-statement-on-articles-by-daniel-robson/", "suggest": "「Ottawa Citizenは注記なしで削除。The Hubは6本を削除し、新しい筆者の本人確認の手順を加えた」"},
+   {"field": "discovered_by", "problem": "言い過ぎ", "current": "他媒体（トルコのTürkiye Today）", "evidence": "Türkiye Todayの編集者がPolicy Optionsに問い合わせ、それを受けて編集長Perreaux氏が9月24日にカナダで最初に公表した。Türkiye Todayの記事は9月29日。", "source": "https://cp24.com/news/canada/2026/10/03/byline-or-bot-ai-generated-journalists-start-to-appear-in-canada", "suggest": "「トルコのTürkiye Todayの編集者の問い合わせを受けたPolicy Options編集長が9月24日に公表」"}
+  ],
+  "sources_checked": [
+   {"url": "https://policyoptions.irpp.org/2026/09/daniel-robson-article-withdrawn/", "status": "開けた"},
+   {"url": "https://cp24.com/news/canada/2026/10/03/byline-or-bot-ai-generated-journalists-start-to-appear-in-canada", "status": "開けた"},
+   {"url": "https://turkiyetoday.com/world/exclusivefake-ai-columnist-dupes-canadian-press-to-target-moroccan-dissidents-and-a-t-3229120", "status": "開けた"},
+   {"url": "https://incidentdatabase.ai/cite/1725", "status": "開けた"},
+   {"url": "https://thehub.ca/2026/09/30/a-statement-on-articles-by-daniel-robson/", "status": "開けた"},
+   {"url": "https://globalnews.ca/news/12086525/ai-journalists-canada/", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "JP-09",
+  "verdict": "問題なし",
+  "issues": [],
+  "sources_checked": [
+   {"url": "https://serai.jp/news/1281884", "status": "開けた"}
+  ]
+ },
+ {
+  "id": "OS-39",
+  "verdict": "要修正",
+  "issues": [
+   {"field": "discovered_by", "problem": "出典に無い", "current": "読者", "evidence": "El Comercioの声明は、誰が見つけたかを書いていない（社が経緯を調べ、違反を確認したとあるのみ）。", "source": "https://elcomercio.pe/desde-la-redaccion/sobre-uso-de-inteligencia-artificial-en-una-nota-de-el-comercio-noticia/", "suggest": "「声明には記載なし」"}
+  ],
+  "sources_checked": [
+   {"url": "https://elcomercio.pe/desde-la-redaccion/sobre-uso-de-inteligencia-artificial-en-una-nota-de-el-comercio-noticia/", "status": "開けた"}
+  ]
+ }
+]

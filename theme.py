@@ -55,6 +55,9 @@ h2{font:700 20px/1.4 var(--f-disp);margin:0 0 6px;text-wrap:balance}
 .flag.unc{color:var(--warn)} .flag.bad{color:var(--alert)} .flag.bd{color:var(--note)}
 .tag{font-size:12px;color:var(--ink2);background:var(--tint);padding:1px 8px;border-radius:3px;white-space:nowrap}
 
+.notice{background:var(--sheet);border:1px solid var(--rule);border-left:3px solid var(--warn);border-radius:4px;padding:14px 18px;margin-top:24px;font-size:14px;line-height:1.75;color:var(--ink2);max-width:60em}
+.notice b{color:var(--ink);font-family:var(--f-disp);font-size:15px;display:block;margin-bottom:2px}
+.notice p{margin:0}
 footer.foot{padding-block:40px 60px;color:var(--ink3);font-size:13px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 """
@@ -69,4 +72,14 @@ def mast(current, h1, lede):
     cur = ' aria-current="page"'
     t = ''.join(f'<a href="{h}"{cur if h == current else ""}>{n}</a>' for h, n in tabs)
     return (f'<header class="mast"><div class="wrap"><p class="eyebrow">AI報道事故の事例集 ／ 2023–2026</p>'
-            f'<h1>{h1}</h1><p class="lede">{lede}</p><nav class="tabs" aria-label="ページ">{t}</nav></div></header>')
+            f'<h1>{h1}</h1><p class="lede">{lede}</p><nav class="tabs" aria-label="ページ">{t}</nav></div></header>' + NOTICE)
+
+NOTICE = ('<div class="wrap"><aside class="notice" role="note"><b>このサイトはAIが作りました</b><p>'
+          '事例の収集と裏取り、分類、教訓の文章、ページの作成まで、AI（AnthropicのClaude）が行いました。'
+          '人が出したのは、何を集めてどう分けるかの指示です。'
+          '公開後、作成に関わっていない別のAIの担当5本が各事例の出典を開いて記述と照らし合わせ、出典に無い記述や言い過ぎなど114か所を直しました。'
+          'それでも、個々の事例の出典を人が一本ずつ確かめたものではありません。'
+          'AIの事故を扱うこのサイト自体が、ここに挙げたのと同じ種類の誤り（実在しない出典、ゆがんだ要約、取り違え）を含んでいるおそれがあります。'
+          '事例を使うときは、必ず出典を開いて確かめてください。誤りに気づいたら '
+          '<a href="https://github.com/ryomakom/ai-news-incidents/issues" target="_blank" rel="noopener">GitHubのIssues</a> で知らせてください。'
+          '</p></aside></div>')

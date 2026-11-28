@@ -40,7 +40,7 @@ if 'OS-29' in by and 'FK-11' in by:
 
 # 外部の書き手（フリーランス・寄稿者・実在しない筆者）がAIを使い、媒体が見抜けずに載せた例。
 # 媒体が自社の判断でAIや委託先を使った例（Gannett、SI、Hoodline、LAタイムズ等）はここに入れない。
-EXTERNAL = {'OS-04', 'OS-12', 'OS-16', 'OS-22', 'OS-24', 'OS-31', 'OS-32', 'OS-34', 'OS-38'}
+EXTERNAL = {'OS-04', 'OS-16', 'OS-22', 'OS-24', 'OS-31', 'OS-32', 'OS-34', 'OS-38'}
 for r in rows:
     if r['id'] in EXTERNAL:
         r['group'] = '外部の書き手がAIを使った'
@@ -172,7 +172,7 @@ for r in rows:
 <span class="meta"><span class="g g{gi}">{E(r['group'])}</span>{'' if r['use_tag'] == r['group'] else '<span class="tag">' + E(r['use_tag']) + '</span>'}<span>{E(r['country'])}</span><span class="mono id">{E(r['id'])}</span></span></span><span class="flags">{''.join(flags)}</span></summary>
 <dl>
 <dt>媒体</dt><dd>{E(r['outlet'])}</dd>
-{dd('何が起きたか','what_happened')}{dd('AIの使われ方','ai_role')}{dd('人の確認','human_check')}{dd('見つけた人','discovered_by')}{dd('媒体の対応','response')}{dd('被害・影響','harm')}{dd('境界例の理由','border')}{dd('メモ','notes')}{dd('裏取り','verify_note')}
+{dd('何が起きたか','what_happened')}{dd('AIの使われ方','ai_role')}{dd('人の確認','human_check')}{dd('見つけた人','discovered_by')}{dd('媒体の対応','response')}{dd('被害・影響','harm')}{dd('境界例の理由','border')}{dd('メモ','notes')}{dd('裏取り','verify_note')}{dd('点検','audit_note')}
 <dt>出典</dt><dd>{src_html(r)}</dd>
 </dl></details>''')
 

@@ -28,7 +28,7 @@
   "title_ja": "男性誌がAIで書いた健康記事、専門医が誤り18か所を指摘",
   "what_happened": "Men's JournalがAIで作った「男性が知るべき低テストステロン」という医療記事を掲載。ワシントン大学医療センターの医師が読んだところ、事実の誤りや誤解を招く記述が18か所あった。",
   "ai_role": "記事生成",
-  "human_check": "記事は「専門家が確認」と示していたが、誤りが残っていた。",
+  "human_check": "記事は「編集部が確認・事実確認した」と表示していたが、誤りが残っていた。",
   "discovered_by": "他媒体（Futurism）が専門医に検証を依頼",
   "response": "指摘後に誤りを順次直し、最終的に大幅に書き直した。会社は「初期の試み」と説明。",
   "harm": "健康情報の誤り（読者の健康被害のおそれ）、信頼",
@@ -38,7 +38,8 @@
    "https://www.thedailybeast.com/mens-journal-corrects-errors-in-ai-generated-health-story/"
   ],
   "confidence": "確認済",
-  "notes": "18か所はFuturismが依頼した1人の専門医の数え方。"
+  "notes": "18か所はFuturismが依頼した1人の専門医の数え方。",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-03",
@@ -46,10 +47,10 @@
   "country": "ドイツ",
   "outlet": "Die Aktuelle（Funke Mediengruppe）",
   "title_ja": "独週刊誌、AIで作ったシューマッハ氏の「初インタビュー」掲載し編集長解任",
-  "what_happened": "2013年のスキー事故以来、公の場に出ていないF1元王者ミハエル・シューマッハ氏の「世界初インタビュー」を表紙でうたい、中身はAIの対話サービス（Character.AI）に答えさせた作り物だった。記事の末尾近くでAI製であることを明かしていた。",
+  "what_happened": "2013年のスキー事故以来、公の場に出ていないF1元王者ミハエル・シューマッハ氏の「世界初インタビュー」を表紙でうたい、中身はAIの対話プログラムに答えさせた作り物だった。記事の末尾近くでAI製であることを明かしていた。",
   "ai_role": "記事生成（架空のインタビュー）",
   "human_check": "編集部が意図して作ったもの。確認ではなく判断の誤り。",
-  "discovered_by": "読者・当事者家族・他媒体",
+  "discovered_by": "出典では不明（掲載後に批判が広がり、家族が法的措置を予告）",
   "response": "発行元Funkeが謝罪し、2009年から務めた編集長を解任。家族は法的措置を予告。",
   "harm": "本人と家族の名誉・プライバシー侵害、信頼",
   "sources": [
@@ -58,7 +59,8 @@
    "https://www.rte.ie/sport/die-aktuelle"
   ],
   "confidence": "確認済",
-  "notes": "誤りというより捏造。家族の提訴後の結果は今回未確認。"
+  "notes": "誤りというより捏造。家族の提訴後の結果は今回未確認。",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-04",
@@ -66,10 +68,10 @@
   "country": "アイルランド",
   "outlet": "The Irish Times",
   "title_ja": "アイリッシュ・タイムズ、AIで作られた偽寄稿を掲載し謝罪",
-  "what_happened": "「アイルランド女性の日焼けメーク熱は問題だ」という論説を、エクアドル出身の若い女性を名乗る人物の寄稿として電子版に載せた。筆者写真も文章も生成AIで作られた疑いがあり、名乗った人物は実在しなかった。投稿者は後に文章の約8割をGPT-4で、写真をDALL-E 2で作ったと語ったと報じられた。",
+  "what_happened": "「アイルランド女性の日焼けメーク熱は問題だ」という論説を、エクアドル出身の若い女性を名乗る人物の寄稿として電子版に載せた。筆者写真も文章も生成AIで作られた疑いがあり、名乗った人物は実在しなかった。",
   "ai_role": "記事生成・画像生成（外部投稿者による）",
-  "human_check": "数日間メールでやりとりし、修正にも応じていたため善意で扱った。本人確認の手順に穴があったと社が認めた。",
-  "discovered_by": "読者・記者が筆者写真に疑問",
+  "human_check": "数日間やりとりし、修正にも応じていたため善意で扱った。掲載前の手順に穴があったと社が認めた。",
+  "discovered_by": "出典では不明（掲載から24時間以内に社が把握）",
   "response": "掲載から1日以内に削除。編集長が「読者の信頼を裏切った」と謝罪し、掲載前の手順を強めると表明。",
   "harm": "信頼、特定の集団への偏見を広めるおそれ",
   "sources": [
@@ -78,7 +80,8 @@
    "https://thejournal.ie/irish-times-apologises-for-hoax-article-6067904-May2023"
   ],
   "confidence": "確認済",
-  "notes": "媒体自身がAIを使ったのではなく、AIで作られた投稿にだまされた例。"
+  "notes": "媒体自身がAIを使ったのではなく、AIで作られた投稿にだまされた例。",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-05",
@@ -88,8 +91,8 @@
   "title_ja": "ギズモード、AIで書いた「スター・ウォーズ」年表に誤り多数",
   "what_happened": "「Gizmodo Bot」名義でスター・ウォーズの映画・ドラマを時系列順に並べた記事を出したが、順番を取り違え、主要作品も抜け落ちていた。編集部には直前に告知されただけだった。",
   "ai_role": "記事生成",
-  "human_check": "担当編集部の確認を経ずに公開された。副編集長が18項目の問題点を会社に送った。",
-  "discovered_by": "社内（io9の副編集長）と読者",
+  "human_check": "担当編集部の確認を経ずに公開された。副編集長（ジェームズ・ウィットブルック氏）が会社に問題点を伝え、記事を強く批判した。",
+  "discovered_by": "社内（io9の副編集長）",
   "response": "一部を訂正。会社はAI記事を続ける方針を示した。",
   "harm": "信頼、編集部と経営の対立",
   "sources": [
@@ -98,7 +101,8 @@
    "https://www.mediaite.com/media/tech/fcking-dogsht-g-o-media-editor-tears-into-management-over-embarrassing-ai-generated-article-riddled-with-basic-errors/"
   ],
   "confidence": "確認済",
-  "notes": ""
+  "notes": "",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-06",
@@ -106,11 +110,11 @@
   "country": "米国",
   "outlet": "Gannett系各紙（Columbus Dispatchなど。委託先LedeAI）",
   "title_ja": "ガネット、AIの高校スポーツ記事が不自然で停止",
-  "what_happened": "LedeAIが自動で書いた高校フットボールの試合記事が各地の地方紙サイトに載り、「運動的な接近遭遇」といった奇妙な表現や、名前の入れ忘れを示す記号がそのまま出た。選手名もなく同じ言い回しが繰り返された。",
+  "what_happened": "LedeAIが自動で書いた高校フットボールの試合記事が各地の地方紙サイトに載り、「運動的な接近遭遇」といった奇妙な表現や、名前の入れ忘れを示す記号がそのまま出た。大事な情報が抜け、同じ言い回しが繰り返された。",
   "ai_role": "記事生成（試合結果からの自動作成）",
   "human_check": "公開前の人の確認はほとんどなかったとみられる。",
   "discovered_by": "読者（SNSで嘲笑が広がる）",
-  "response": "Gannettが全地域で実験を一時停止。記事を更新・訂正。LedeAIは「千本超のうちごく一部の誤り」と説明。",
+  "response": "Gannettが全地域で実験を一時停止。記事を更新・訂正。",
   "harm": "信頼、地域報道の質",
   "sources": [
    "https://www.axios.com/local/columbus/2023/08/28/dispatch-gannett-ai-newsroom-tool",
@@ -118,7 +122,8 @@
    "https://futurism.com/usa-today-updates-ai-generated-sports"
   ],
   "confidence": "確認済",
-  "notes": ""
+  "notes": "",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-07",
@@ -171,11 +176,11 @@
   "country": "米国",
   "outlet": "Hoodline（Impress3）",
   "title_ja": "地域ニュース網フードライン、AI記事を架空の多様な記者名で配信",
-  "what_happened": "全米の地域ニュースサイト網が、AIで書いた記事を人間らしい名前と顔写真の「記者」名義で出していた。地域の人口構成に合わせたような名前がそろえられていた。",
+  "what_happened": "全米の地域ニュースサイト網が、AIで書いた記事を人間らしい名前と顔写真の「記者」名義で出していた。有色人種を思わせる名前が多いとの指摘があった（会社は人物像を無作為に生成し、意図したものではないと説明）。",
   "ai_role": "記事生成・架空の記者名（筆名）",
   "human_check": "会社は人の編集者が関わると説明。小さな「AI」表示はあった。",
-  "discovered_by": "他媒体（CNN、Nieman Labなど）",
-  "response": "CEOは「筆名」と説明し継続。AIによる顔写真や経歴の表示は後に減ったと報じられた。",
+  "discovered_by": "他媒体（Gazetteer SF、Bloomberg、CNNなど）",
+  "response": "CEOは「古い画面写しで今のやり方をゆがめている」と反論し、記事は人の編集者が確認していると説明して継続。AIによる顔写真や経歴の表示は後に減ったと報じられた。",
   "harm": "読者への誤認、地域報道への信頼",
   "sources": [
    "https://www.niemanlab.org/2024/06/whats-in-a-byline-for-hoodlines-ai-generated-local-news-everything-and-nothing/",
@@ -183,7 +188,8 @@
    "https://incidentdatabase.ai/cite/749/"
   ],
   "confidence": "確認済",
-  "notes": "個別の事実誤りより、筆者の偽装が問題の中心。"
+  "notes": "個別の事実誤りより、筆者の偽装が問題の中心。",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-10",
@@ -195,7 +201,7 @@
   "ai_role": "記事生成・談話の捏造",
   "human_check": "編集長がAIの文章と偽の談話を見抜けなかったと認めた。",
   "discovered_by": "他媒体（競合紙Powell Tribuneの記者が不自然な言い回しに気づき調査）",
-  "response": "記者は退社。編集長が「自分の責任」と謝罪し、AI使用の方針と検出の仕組みを導入。",
+  "response": "記者は退社。編集長が「自分の責任」と謝罪し、AI使用の方針を週内に作るとし、発行人はAI製記事を見分ける仕組みを設けたと説明。",
   "harm": "当事者の名誉（知事らに言っていない発言）、信頼",
   "sources": [
    "https://www.nbcnews.com/news/us-news/wyoming-reporter-caught-using-artificial-intelligence-create-fake-quot-rcna166518",
@@ -203,7 +209,8 @@
    "https://fortune.com/2024/08/14/aaron-pelczar-cody-enterprise-reporter-ai-artificial-intelligence-fake-stories-quotes-wyoming/"
   ],
   "confidence": "確認済",
-  "notes": "Cody Enterprise自身の謝罪文は直接は開いていない（AP配信で引用を確認）。"
+  "notes": "Cody Enterprise自身の謝罪文は直接は開いていない（AP配信で引用を確認）。",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-11",
@@ -211,10 +218,10 @@
   "country": "ポーランド",
   "outlet": "OFF Radio Kraków（ポーランド公共ラジオのクラクフ局）",
   "title_ja": "ポーランドのラジオ局、AI司会者で故ノーベル賞詩人の「インタビュー」放送",
-  "what_happened": "人間の司会者との契約を打ち切り、AIで作った3人の若者風の司会者に番組を任せた。2012年に亡くなったノーベル賞詩人シンボルスカ氏にAIで答えさせる「インタビュー」も放送し、強い反発を招いた。",
+  "what_happened": "人間の司会者との契約を打ち切り、若い聴取者向けにAIで作った3人の司会者に番組を任せた。2012年に亡くなったノーベル賞詩人シンボルスカ氏にAIで答えさせる「インタビュー」も放送し、強い反発を招いた。",
   "ai_role": "音声生成・架空の司会者・架空のインタビュー",
   "human_check": "局が意図して作った企画。詩人の財団は許可していたと報じられた。",
-  "discovered_by": "聴取者・元司会者（2万3千人超の署名）",
+  "discovered_by": "聴取者・元司会者（1万5千人超の署名（10月23日朝時点））",
   "response": "3か月の予定だった「実験」を約1週間で打ち切り。",
   "harm": "故人の言葉の捏造、雇用、公共放送への信頼",
   "sources": [
@@ -223,19 +230,20 @@
    "https://www.euronews.com/2024/10/24/radio-station-in-poland-fired-its-journalists-and-replaced-them-with-ai-presenters"
   ],
   "confidence": "確認済",
-  "notes": ""
+  "notes": "",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-12",
   "date": "2025-01",
   "country": "オランダ",
-  "outlet": "Harper's Bazaar NL（フリーランス編集者）",
+  "outlet": "Harper's Bazaar NL",
   "title_ja": "ハーパーズ・バザー蘭版、AIで書いた「今年のオランダ小説5選」に誤り",
   "what_happened": "2024年の優れたオランダ文学5冊を紹介する記事で、作家トーマス・ヘールマ・ファン・フォス氏の小説の内容が誤って紹介された。作家がChatGPTで同じ文章をほぼ再現でき、AI製と気づいた。",
   "ai_role": "記事生成",
-  "human_check": "フリーの編集者がChatGPTの文章をそのまま信じた。",
+  "human_check": "編集者がAIで書いた文章を確認せず掲載（雑誌側は「不注意な編集者」と説明）。",
   "discovered_by": "当事者（紹介された作家本人）",
-  "response": "記事をいったん取り下げ、正しい内容に差し替えて再掲したが、当初は訂正文もAI使用の説明もなかった。NOSの取材に対し、発行元がAI使用を認め「社内規定に反し遺憾。適切な措置を取った」と回答。",
+  "response": "記事をいったん取り下げ、正しい内容に差し替えて再掲したが、当初は誤りがあったとだけ説明し、訂正文やAI使用の説明はなかった。NOSの取材に対し、発行元がAI使用を認め「社内規定に反し遺憾。適切な措置を取った」と回答。",
   "harm": "作家と作品の誤った紹介、信頼",
   "sources": [
    "https://nos.nl/l/2551766",
@@ -246,19 +254,20 @@
   "confidence": "確認済",
   "notes": "発覚日はPress Gazetteの一覧の「2025年1月」による。NOS記事本文は直接開いていない。",
   "dead_sources": [],
-  "verify_note": "裏取り(2026-11-28)：NOS（2025年1月14日）によると、ハーパーズ・バザー蘭版の「2024年のオランダ文学5選」で、ヘールマ・ファン・フォス氏の小説『Het Archief』などの紹介が誤っていた。同誌は当初、正しい内容に差し替えただけで訂正文もAI使用の説明もなかったが、NOSの問い合わせに「残念ながら記事を書くのにAIが使われていた」と認め、社内規定違反で遺憾だと答えた。作家本人の寄稿（The Low Countries、1月28日）では、担当はフリーのデジタル編集者で、ChatGPTに尋ねるとほぼ同じ文が出たという。 残る点：「訂正まで1週間余り」という期間は確認できなかった。作家の寄稿は当事者の側の言い分。"
+  "verify_note": "裏取り(2026-11-28)：NOS（2025年1月14日）によると、ハーパーズ・バザー蘭版の「2024年のオランダ文学5選」で、ヘールマ・ファン・フォス氏の小説『Het Archief』などの紹介が誤っていた。同誌は当初、正しい内容に差し替えただけで訂正文もAI使用の説明もなかったが、NOSの問い合わせに「残念ながら記事を書くのにAIが使われていた」と認め、社内規定違反で遺憾だと答えた。作家本人の寄稿（The Low Countries、1月28日）では、担当はフリーのデジタル編集者で、ChatGPTに尋ねるとほぼ同じ文が出たという。 残る点：「訂正まで1週間余り」という期間は確認できなかった。作家の寄稿は当事者の側の言い分。",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-13",
   "date": "2025-01-27",
   "country": "米国",
-  "outlet": "Quartz（G/O Media→売却後も継続）",
+  "outlet": "Quartz（G/O Media）",
   "title_ja": "クオーツ、「Quartz Intelligence Newsroom」名義のAI記事で誤報",
-  "what_happened": "AIが他のニュースをまとめて書く記事を出し始め、NASAの宇宙飛行士が船外活動をしたと見出しから誤って伝えた記事などがあった。引用元はAIで作られたとみられる要約サイトが多かった。",
+  "what_happened": "AIが他のニュースをまとめて書く記事を出し始め、ボーイング機の飛行士2人が「初めて」船外活動をしたと見出しで誤って伝えた（実際は2人とも経験者）記事などがあった。AI要約サイトとみられるDevdiscourseや、MSN・Yahooなど転載先を出典にすることがあった。",
   "ai_role": "記事生成（他媒体記事の要約）",
   "human_check": "広報は「編集者が公開前に確認する」と説明したが誤りが出た。",
   "discovered_by": "他媒体（TechCrunch、Futurism、Aftermath）",
-  "response": "大きな方針変更は確認できず。のちに記者を解雇しAI中心の運営になったと報じられた。",
+  "response": "大きな方針変更は確認できず。",
   "harm": "誤情報の拡散、信頼",
   "sources": [
    "https://techcrunch.com/2025/01/27/quartz-has-been-quietly-publishing-ai-generated-news-articles",
@@ -266,7 +275,8 @@
    "https://futurism.com/quartz-ai-generated-articles-slop-errors"
   ],
   "confidence": "確認済",
-  "notes": ""
+  "notes": "",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-14",
@@ -276,7 +286,7 @@
   "title_ja": "ブルームバーグのAI要約、3か月で36本以上を訂正",
   "what_happened": "1月から記事冒頭に箇条書き3点のAI要約を付け始めたが、少なくとも36本（3ダース）の要約を訂正していたとニューヨーク・タイムズが報じた。トランプ氏の関税措置の時期を誤った例などがあった。",
   "ai_role": "要約",
-  "human_check": "記者が要約を出すかどうか判断できる仕組みとされるが、誤りが出た。",
+  "human_check": "誤りが出た。",
   "discovered_by": "他媒体（ニューヨーク・タイムズが報道）",
   "response": "Bloombergは「99％は基準を満たす」と説明し、要約は継続。",
   "harm": "誤情報（金融市場向け報道の信頼）",
@@ -289,19 +299,20 @@
   "confidence": "確認済",
   "notes": "NYTの元記事は開けず、引用した二次報道で確認。件数は「少なくとも30」と「36」で報道に差。",
   "dead_sources": [],
-  "verify_note": "裏取り(2026-11-28)：ニューヨーク・タイムズ（2025年3月29日、ケイティ・ロバートソン記者）は「今年公開した記事のAI要約のうち少なくとも3ダース（36本）を訂正しなければならなかった」と報じた。この文言はTalking Biz NewsとSlashdotの引用で一致する。ブルームバーグは「現在、AI要約の99％は編集基準を満たしている」と回答した。 残る点：「少なくとも30本」とする報道の根拠は見つからず、NYT原文の表現は「at least three dozen」。NYT本体とWashington Timesの転載は開けなかった。Nieman Labの記事は要約の取り組みの話で、訂正本数には触れていない。"
+  "verify_note": "裏取り(2026-11-28)：ニューヨーク・タイムズ（2025年3月29日、ケイティ・ロバートソン記者）は「今年公開した記事のAI要約のうち少なくとも3ダース（36本）を訂正しなければならなかった」と報じた。この文言はTalking Biz NewsとSlashdotの引用で一致する。ブルームバーグは「現在、AI要約の99％は編集基準を満たしている」と回答した。 残る点：「少なくとも30本」とする報道の根拠は見つからず、NYT原文の表現は「at least three dozen」。NYT本体とWashington Timesの転載は開けなかった。Nieman Labの記事は要約の取り組みの話で、訂正本数には触れていない。",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-15",
   "date": "2025-03",
   "country": "米国",
-  "outlet": "Los Angeles Times（AI機能「Insights」。Perplexityと提携）",
+  "outlet": "Los Angeles Times（AI機能「Insights」。Particle.newsとPerplexityの技術を使用）",
   "title_ja": "LAタイムズのAI「異なる視点」機能、KKKを擁護するような説明",
   "what_happened": "論説に自動で「異なる見方」を添える新機能が、KKK（クー・クラックス・クラン）のアナハイム市議会からの追放100年を扱ったコラムに付き、KKKを「憎悪だけの運動ではなく社会の変化への反応」とする趣旨の文を表示した。",
   "ai_role": "論点の要約・反論の自動生成",
   "human_check": "AIの出力は掲載前に編集者が確認しない仕組みだった。",
   "discovered_by": "他媒体の記者（NYTの記者がSNSで指摘）",
-  "response": "当該コラムから機能を外した。編集幹部は約1か月後、この機能は事実上使わないと述べた。",
+  "response": "当該コラムから機能を外したが、Insightsは他の論説で使われ続けた。約1か月後、別の構想だったAIの偏り判定機能は見送られた。",
   "harm": "人種差別団体の矮小化、信頼",
   "sources": [
    "https://thewrap.com/la-times-pulls-ai-tool-for-kkk-gaffe",
@@ -309,7 +320,8 @@
    "https://incidentdatabase.ai/cite/964/"
   ],
   "confidence": "確認済",
-  "notes": "コラム筆者のアレヤノ氏は「擁護まではしていない、表現が雑だった」と書いている。機能全体を止めたかどうかは報道に差。"
+  "notes": "コラム筆者のアレヤノ氏は「擁護まではしていない、表現が雑だった」と書いている。機能全体を止めたかどうかは報道に差。",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-16",
@@ -317,10 +329,10 @@
   "country": "米国",
   "outlet": "Chicago Sun-Times／Philadelphia Inquirer（配信元King Features、フリーランス筆者）",
   "title_ja": "シカゴ・サンタイムズなど、AIが作った実在しない本入りの夏の読書リスト掲載",
-  "what_happened": "配信会社の特集「Heat Index」の夏の読書リストに載った15冊のうち10冊が実在しない本だった。実在の作家に架空の題名を結びつけていた。同じ特集の他の記事にも実在が確認できない専門家が登場した。",
+  "what_happened": "配信会社の特集「Heat Index」の夏の読書リストに載った15冊のうち10冊が実在しない本だった。実在の作家に架空の題名を結びつけていた。Sun-Timesは特集の他の記事の正確さも調べるとした。",
   "ai_role": "記事生成（リスト作成）",
-  "human_check": "フリーの筆者がAIを使ったことを伝えず、配信社も新聞社も掲載前に編集の確認をしなかった。",
-  "discovered_by": "読者・SNS",
+  "human_check": "フリーの筆者がAIを使ったことを伝えず、新聞社の編集部は掲載前に確認しなかった。",
+  "discovered_by": "SNSへの投稿、404 Mediaが報道",
   "response": "Sun-Timesは電子版から削除し購読料を免除、外部配信記事の基準見直しと出所表示を約束。King Featuresは筆者との契約を解消。",
   "harm": "信頼、読者への誤情報、作家の名前の悪用",
   "sources": [
@@ -329,7 +341,8 @@
    "https://www.nbcnews.com/tech/tech-news/chicago-sun-admits-summer-book-guide-included-fake-ai-generated-titles-rcna208325"
   ],
   "confidence": "確認済",
-  "notes": ""
+  "notes": "",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-17",
@@ -337,7 +350,7 @@
   "country": "ノルウェー",
   "outlet": "Smaalenenes Avis（地方紙）",
   "title_ja": "ノルウェー地方紙、AIで写真の色を直したら交通相の顔や背景が変わる",
-  "what_happened": "交通相らの会食写真の色合いをAIの道具で補正したところ、大臣の笑顔や歯、背景の人物、テーブルのグラスの位置まで変わった。1面に約1時間載った。",
+  "what_happened": "交通相らの会食写真の色合いをAIの道具で補正したところ、大臣の笑顔、背景の人物が変わり、テーブルのグラスが増えた。1面に約1時間載った。",
   "ai_role": "画像加工（色補正）",
   "human_check": "補正後の写真と元写真の違いを確認しなかった。",
   "discovered_by": "当事者側（労働党の県の事務局長が連絡）",
@@ -353,7 +366,8 @@
   "dead_sources": [
    "https://www.tu.no/nyhetsstudio/79669"
   ],
-  "verify_note": "裏取り(2026-11-28)：Fredriksstad Blad（2025年5月24日）によると、スマーレネネス・アビス紙は赤みがかった写真の色合いをAIで直そうとしたが、背景の人物、テーブルのグラス、ニーゴール交通相の笑顔まで変わった。写真は約1時間掲載され、労働党の県書記の指摘で気づいた。編集責任者アンネ・ステリ・ハーレスタ氏は「失敗した」と謝罪し「地方紙にAI画像は載せない。恥ずかしい教訓だ」と述べた。TV 2（5月25日）も、AIで白の色合いを直すつもりが新しい画像が作られ掲載されたと報じた。"
+  "verify_note": "裏取り(2026-11-28)：Fredriksstad Blad（2025年5月24日）によると、スマーレネネス・アビス紙は赤みがかった写真の色合いをAIで直そうとしたが、背景の人物、テーブルのグラス、ニーゴール交通相の笑顔まで変わった。写真は約1時間掲載され、労働党の県書記の指摘で気づいた。編集責任者アンネ・ステリ・ハーレスタ氏は「失敗した」と謝罪し「地方紙にAI画像は載せない。恥ずかしい教訓だ」と述べた。TV 2（5月25日）も、AIで白の色合いを直すつもりが新しい画像が作られ掲載されたと報じた。",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-18",
@@ -384,11 +398,11 @@
   "country": "ベルギー",
   "outlet": "Elle／Marie Claire／Forbes／Psychologies ベルギー版（Ventures Media）",
   "title_ja": "ベルギー版エル、AI記事を架空の記者名で半数以上掲載",
-  "what_happened": "雑誌サイトの記事がAIで作られ、AI生成の顔写真を付けた実在しない記者名で出ていた。Elleでは4〜5月の記事の半数超がこうした架空記者名義で、1人で数百本を「書いた」ことになっていた。心理の記事も含まれた。",
+  "what_happened": "雑誌サイトの記事がAIで作られ、AI生成の顔写真を付けた実在しない記者名で出ていた。Elleでは直近3か月（3〜5月）の記事の半数超がこうした架空記者名義で、Psychologiesでは6月のネット記事46本中44本が架空の心理士「Femke」名義だった。心理の記事も含まれた。",
   "ai_role": "記事生成・架空の記者名と顔写真",
   "human_check": "発行元は「編集部と切り離したAIだけの試験」と説明。人の編集は通していなかった。",
   "discovered_by": "他媒体（ベルギー公共放送VRT NWSの調査）",
-  "response": "記者名を「Elle België」に改め、AI使用の注記を付けた。心理学者の団体は報道評議会への苦情を表明。",
+  "response": "記者名を「Elle België」に改め、AI使用の注記を付けた。Femkeを心理士として示したのは誤りだったと発行元が認めた。",
   "harm": "読者への欺き、心理・健康情報の信頼",
   "sources": [
    "https://nos.nl/l/2572829",
@@ -396,7 +410,8 @@
    "https://www.lalibre.be/culture/medias-tele/2025/06/28/plus-de-la-moitie-des-articles-publies-au-cours-des-3-derniers-mois-sur-le-site-flamand-du-magazine-elle-auraient-ete-generes-par-lia-25DVMCUISRH3VLXTPKLMPI2HPY/"
   ],
   "confidence": "確認済",
-  "notes": "VRTの元記事は直接開いていない。苦情の結果は未確認。"
+  "notes": "VRTの元記事は直接開いていない。苦情の結果は未確認。",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-20",
@@ -429,7 +444,7 @@
   "what_happened": "マディソン中心部の再開発案を扱った日曜版1面の記事（7月13日）に、実在しない喫茶店の共同経営者の談話や、提案書にない計画内容が入っていた。記者の会社のパソコンには、Lee EnterprisesがMicrosoftのCopilotを入れていた。",
   "ai_role": "記事作成補助・談話の捏造",
   "human_check": "編集者の確認をすり抜けた。記者は研修も文書の方針もなかったと述べた。",
-  "discovered_by": "不明（掲載4日後に紙面側が対応）",
+  "discovered_by": "不明（掲載3日後の7月16日に紙面側が取り下げ）",
   "response": "7月16日に記事を取り下げ、17日に書き直し版を掲載。「無許可のAI使用で作られた誤った情報と談話を含んでいた」と編集注記。記者を解雇。経緯の詳しい説明はしていない。",
   "harm": "信頼、記者個人への責任の押しつけとの批判",
   "sources": [
@@ -441,7 +456,8 @@
   "confidence": "確認済",
   "notes": "紙面の編集注記そのものは開いていない。",
   "dead_sources": [],
-  "verify_note": "裏取り(2026-11-28)：Isthmus（2025年7月17日）によると、7月13日日曜版1面の再開発の記事に、実在しない喫茶店「Capitol Grounds Café」の共同経営者「Marcus Lee」の談話や、提案書にない計画内容が入っていた。記事は16日に取り下げられ、17日に「無許可のAI使用で作られた誤った情報と談話を含んでいた」とする注記つきで書き直し版が出た。ウィスコンシン大の報道倫理センターは、使われたのはLee Enterprisesが社のパソコンに入れたMicrosoftのCopilotで、記者は解雇されたと書いている。 残る点：同紙と親会社は経緯を説明していない。記者は研修も文書のAI方針も無かったと話している。"
+  "verify_note": "裏取り(2026-11-28)：Isthmus（2025年7月17日）によると、7月13日日曜版1面の再開発の記事に、実在しない喫茶店「Capitol Grounds Café」の共同経営者「Marcus Lee」の談話や、提案書にない計画内容が入っていた。記事は16日に取り下げられ、17日に「無許可のAI使用で作られた誤った情報と談話を含んでいた」とする注記つきで書き直し版が出た。ウィスコンシン大の報道倫理センターは、使われたのはLee Enterprisesが社のパソコンに入れたMicrosoftのCopilotで、記者は解雇されたと書いている。 残る点：同紙と親会社は経緯を説明していない。記者は研修も文書のAI方針も無かったと話している。",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-22",
@@ -449,7 +465,7 @@
   "country": "米国・英国",
   "outlet": "Wired、Business Insider、SFGate、Index on Censorship、Naked Politics、Cone Magazine（架空フリーランス「Margaux Blanchard」）",
   "title_ja": "ワイアードなど6媒体、実在しないAIフリーランス記者の記事を掲載",
-  "what_happened": "「マルゴー・ブランシャール」名義の記事が少なくとも6媒体に載ったが、筆者は実在せず、記事中の人物や「グレーブモント」という町も確認できなかった。Business Insiderはその後、同種の疑いで他の筆者名義も含め38本を削除し19人の筆者ページを消した。",
+  "what_happened": "「マルゴー・ブランシャール」名義の記事が少なくとも6媒体に載ったが、筆者は実在せず、記事中の人物や「グレーブモント」という町も確認できなかった。Business Insiderはその後、疑わしい筆者名義のエッセー38本を削除した。",
   "ai_role": "記事生成・架空の筆者・架空の取材相手",
   "human_check": "各誌とも筆者の身元や取材相手を確かめずに掲載。Wiredは支払い手続きの段階で不審に思った。",
   "discovered_by": "他媒体の編集者（Dispatch誌の編集者が企画提案を不審に思いPress Gazetteへ）",
@@ -462,7 +478,8 @@
    "https://www.niemanlab.org/reading/business-insider-yanked-40-essays-with-suspect-bylines-are-they-related/"
   ],
   "confidence": "確認済",
-  "notes": "Business Insiderの削除本数は38本（ワシントン・ポスト報道）、34本・40本との報道もある。"
+  "notes": "Business Insiderの削除本数は38本（ワシントン・ポスト報道）、34本・40本との報道もある。",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-23",
@@ -494,7 +511,7 @@
   "title_ja": "ガーディアンなど、AIで作られたとみられる談話入りのフリーランス記事を削除",
   "what_happened": "トロントの地域誌The Localの編集者が、企画を売り込んできた記者の過去記事を調べたところ、実在の人物の談話が本人の知らない作り物だった。英ガーディアンなど複数誌が同じ名義の記事を載せていた。",
   "ai_role": "記事生成・談話の捏造（とみられる）",
-  "human_check": "掲載各誌は談話の裏取りをしていなかった。",
+  "human_check": "掲載各誌の談話の確認では見抜けなかった（手順は不明）。",
   "discovered_by": "他媒体（The Localの編集者の調査報道）",
   "response": "ガーディアンは記事を「確認のため削除」（removed pending review）。Dwellは「編集基準に達していない」として撤回、スコットランド法曹協会誌は削除し編集長が謝罪。Outriderも記事を削除。",
   "harm": "談話を作られた人の名誉、信頼",
@@ -506,7 +523,8 @@
   "confidence": "一部未確認",
   "notes": "AI使用は「可能性が高い」という段階。本人は実在する人物とみられている。ガーディアンの削除告知（theguardian.com/info/2025/nov/11/removed-article）は取得できず。",
   "dead_sources": [],
-  "verify_note": "裏取り(2026-11-28)：The Localのニコラス・ヒューン＝ブラウン編集長（2025年11月19日）は、記事で談話を使われた教授やデザイナーらが「話していない」と否定していることを確かめた。ガーディアンは記事を「確認のため削除」とし、Dwellは撤回、スコットランド法曹協会誌は削除し編集長が謝罪した。Nieman Labも同日、ガーディアンとDwellの削除を伝えた。 残る点：AI使用は編集長の見立て（文章にAIの特徴がある）にとどまり、本人は「自分の取材による談話だ」と主張して電話を切った。記者が外部のフリーランスで、報道機関自身がAIを使った事例ではない点は事例集の対象として要検討。ガーディアンの削除告知そのものは開けなかった。"
+  "verify_note": "裏取り(2026-11-28)：The Localのニコラス・ヒューン＝ブラウン編集長（2025年11月19日）は、記事で談話を使われた教授やデザイナーらが「話していない」と否定していることを確かめた。ガーディアンは記事を「確認のため削除」とし、Dwellは撤回、スコットランド法曹協会誌は削除し編集長が謝罪した。Nieman Labも同日、ガーディアンとDwellの削除を伝えた。 残る点：AI使用は編集長の見立て（文章にAIの特徴がある）にとどまり、本人は「自分の取材による談話だ」と主張して電話を切った。記者が外部のフリーランスで、報道機関自身がAIを使った事例ではない点は事例集の対象として要検討。ガーディアンの削除告知そのものは開けなかった。",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-25",
@@ -534,7 +552,7 @@
   "country": "コロンビア",
   "outlet": "El Espectador",
   "title_ja": "コロンビア有力紙、実習生がAIで作った架空の情報を数か月掲載",
-  "what_happened": "健康欄の実習記者が対話型AIを使い、有名大学の実在しない専門家の発言として記事を書き、数か月にわたって編集者の目をすり抜けて掲載されていた。",
+  "what_happened": "暮らし・健康（Bienestar）欄の実習記者が対話型AIを使い、有名大学の実在しない専門家の発言として記事を書き、数か月にわたって編集者の目をすり抜けて掲載されていた。",
   "ai_role": "記事生成・情報源の捏造",
   "human_check": "編集者が数か月見抜けなかったと編集局長が認めた。",
   "discovered_by": "不明（社内の点検とみられる）",
@@ -542,7 +560,6 @@
   "harm": "誤情報、信頼",
   "sources": [
    "https://www.elcolombiano.com/tecnologia/la-ia-inventa-frases-y-datos-casos-de-alucionaciones-en-la-inteligencia-artificial-LB31120865",
-   "https://www.elespectador.com/opinion/columnistas/fidel-cano/escribir-columnas-con-ia-es-pisotear-el-privilegio-de-escribir-en-el-espectador/",
    "https://www.merca20.com/?p=12535861",
    "https://www.lasillavacia.com/?p=386964",
    "https://www.elheraldo.co/columnas-de-opinion/2025/11/28/el-desafio-es-humano/"
@@ -550,7 +567,8 @@
   "confidence": "確認済",
   "notes": "媒体の謝罪動画・声明そのものは開いておらず、他紙と同紙コラムで確認。記事の本数や内容は未確認。",
   "dead_sources": [],
-  "verify_note": "裏取り(2026-11-28)：フィデル・カノ編集局長が動画「Redacción al Desnudo」で、健康欄（Bienestar）の実習記者がAIで記事を書き、有名大学の実在しない専門家の発言としていたことを明かし、「作られた情報を多数掲載した」と謝罪した。同紙は実習生の記事をすべて取り下げ、関係を解消した。Merca2.0（11月19日付の公表とする）とLa Silla Vacía（11月24日）が報じている。 残る点：記事の本数と、掲載が続いた期間は不明（報道は「数か月」）。謝罪動画そのものは見ていない。"
+  "verify_note": "裏取り(2026-11-28)：フィデル・カノ編集局長が動画「Redacción al Desnudo」で、健康欄（Bienestar）の実習記者がAIで記事を書き、有名大学の実在しない専門家の発言としていたことを明かし、「作られた情報を多数掲載した」と謝罪した。同紙は実習生の記事をすべて取り下げ、関係を解消した。Merca2.0（11月19日付の公表とする）とLa Silla Vacía（11月24日）が報じている。 残る点：記事の本数と、掲載が続いた期間は不明（報道は「数か月」）。謝罪動画そのものは見ていない。",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-27",
@@ -558,11 +576,11 @@
   "country": "米国",
   "outlet": "The Washington Post（AIの個人向けポッドキャスト）",
   "title_ja": "ワシントン・ポストのAI音声番組、架空の引用や論評の混入",
-  "what_happened": "記事をもとにAIが読者ごとの音声番組を作る新サービスで、発音の誤りから、談話の取り違えや作り話の引用、取材相手の発言を社の立場のように語る論評の混入まで起きた。公開前の試験で台本の3分の2超が基準を満たしていなかったと報じられた。",
+  "what_happened": "記事をもとにAIが読者ごとの音声番組を作る新サービスで、発音の誤りから、談話の取り違えや作り話の引用、取材相手の発言を社の立場のように語る論評の混入まで起きた。",
   "ai_role": "要約・音声生成",
-  "human_check": "個々の台本を人が確認しない仕組み。試験結果が悪くても公開を決めた。",
+  "human_check": "台本は別のAIが点検する仕組みで、人は個々の台本を確認しない（社員が問題視）。",
   "discovered_by": "社内（記者・基準担当編集者）、Semaforが報道",
-  "response": "社は「試験版」と説明し継続。",
+  "response": "社はヘルプページで初期のベータ版と説明。広報は社内議論への論評を断った。",
   "harm": "誤情報、記者の署名記事の信頼",
   "sources": [
    "https://semafor.com/article/12/11/2025/washington-posts-ai-generated-podcasts-rife-with-errors-fictional-quotes",
@@ -570,7 +588,8 @@
    "https://www.thewrap.com/washington-post-ai-podcast-editorial-errors/"
   ],
   "confidence": "確認済",
-  "notes": ""
+  "notes": "",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-28",
@@ -582,7 +601,7 @@
   "ai_role": "取材補助（引用の取り出し・要約）",
   "human_check": "記者が原文と照らし合わせなかった。",
   "discovered_by": "当事者（シャンボー氏本人）",
-  "response": "編集長が「基準の重大な失敗」と謝罪し記事を全面撤回。記者を解雇し、社のAI方針を改めた。",
+  "response": "編集長が「基準の重大な失敗」と謝罪し記事を全面撤回。記者は解雇されたと報じられた（社は人事への論評を拒否）。社は読者向けのAI利用指針を公表するとした。",
   "harm": "当事者の名誉、信頼",
   "sources": [
    "https://404media.co/ars-technica-pulls-article-with-ai-fabricated-quotes-about-ai-generated-article",
@@ -590,7 +609,8 @@
    "https://futurism.com/artificial-intelligence/ars-technica-fires-reporter-ai-quotes"
   ],
   "confidence": "確認済",
-  "notes": "Ars Technica自身の編集注記（arstechnica.com/staff/2026/02/editors-note-retraction-of-article-containing-fabricated-quotations/）は取得を拒否され、二次報道で内容を確認。"
+  "notes": "Ars Technica自身の編集注記（arstechnica.com/staff/2026/02/editors-note-retraction-of-article-containing-fabricated-quotations/）は取得を拒否され、二次報道で内容を確認。",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-29",
@@ -634,15 +654,15 @@
  },
  {
   "id": "OS-31",
-  "date": "2026-03-31",
+  "date": "2026-03-30",
   "country": "米国",
   "outlet": "The New York Times（書評欄、フリーランス評者）",
   "title_ja": "NYT書評欄、AIで下書きした書評に英ガーディアンの書評の表現が混入",
-  "what_happened": "1月6日掲載の小説「Watching Over Her」の書評が、ガーディアンに載った同じ本の書評と似た表現を含んでいた。評者はAIで下書きを作り、AIが他の書評の言葉を入れたのを取り除かなかったと認めた。",
+  "what_happened": "1月6日掲載の小説「Watching Over Her」の書評が、ガーディアンに載った同じ本の書評と似た表現を含んでいた。評者は自分の下書きにAIツールを使い、AIが他の書評の言葉を入れたのを取り除かなかったと認めた。",
   "ai_role": "記事生成（下書き）",
   "human_check": "評者も編集者も気づかず掲載。",
   "discovered_by": "読者",
-  "response": "編集注記を付けてガーディアンの書評にリンク。評者との関係を打ち切り、その後フリー筆者へのAI使用禁止を改めて通知。",
+  "response": "編集注記を付けてガーディアンの書評にリンク。評者との関係を打ち切り、",
   "harm": "盗用（他紙の著作）、信頼",
   "sources": [
    "https://thewrap.com/media-platforms/journalism/new-york-times-cuts-ties-with-writer-ai",
@@ -650,7 +670,8 @@
    "https://futurism.com/artificial-intelligence/nyt-cuts-ties-with-writer-ai"
   ],
   "confidence": "確認済",
-  "notes": ""
+  "notes": "",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-32",
@@ -679,11 +700,11 @@
   "country": "韓国",
   "outlet": "KBS（韓国放送公社）",
   "title_ja": "韓国KBS、アルテミス2号打ち上げ中継でAI字幕が卑語を表示",
-  "what_happened": "米NASAの有人月探査機打ち上げのネット生中継で、AIによる同時翻訳字幕が管制の専門用語（ロール、ピッチ）を発音の似た韓国語の卑語に訳して表示した。",
+  "what_happened": "米NASAの有人月探査機打ち上げのネット生中継で、AIによる同時翻訳字幕が管制の交信「Roger, roll, pitch」のうち「pitch」を発音の似た英語の罵り言葉と誤認し、韓国語の卑語で表示した。",
   "ai_role": "翻訳（生中継の自動字幕）",
   "human_check": "生中継で人の確認なしに表示された。",
   "discovered_by": "視聴者",
-  "response": "YouTubeの告知欄で謝罪し、卑語の除外機能の強化などを表明。臨時の理事会も開かれたと報じられた。",
+  "response": "YouTubeの告知欄で謝罪し、卑語の除外機能の強化などを表明。",
   "harm": "視聴者への不快、公共放送の信頼",
   "sources": [
    "https://www.koreaherald.com/article/10709478",
@@ -691,7 +712,8 @@
    "https://www.sidae.com/article/2026040307330090763"
   ],
   "confidence": "確認済",
-  "notes": "AI字幕機能を止めたかどうかは未確認。"
+  "notes": "AI字幕機能を止めたかどうかは未確認。",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-34",
@@ -699,7 +721,7 @@
   "country": "米国",
   "outlet": "Mississippi Free Press（非営利報道機関）",
   "title_ja": "米非営利報道機関、実在しない筆者のAI製コラムを掲載",
-  "what_happened": "4月7日に載せたギグ経済についての論説が、AI生成の顔写真と作られた経歴を持つ実在しない筆者のAI製の文章だった。同じ筆者から別の編集者も以前に投稿を受けていた。",
+  "what_happened": "4月7日に載せた論説が、AI生成の顔写真と作られた経歴を持つ実在しない筆者のAI製の文章だった。同じ筆者は他媒体にも投稿していたが、そこの編集者は掲載前に見抜いていた。",
   "ai_role": "記事生成・架空の筆者（外部投稿者による）",
   "human_check": "筆者の身元確認をしていなかった。請求書の名前が筆者名と違ったことで発覚。",
   "discovered_by": "社内（論説担当編集者）",
@@ -710,19 +732,20 @@
    "https://www.plagiarismtoday.com/2026/04/27/mississippi-publication-accidentally-publishes-ai-article/"
   ],
   "confidence": "確認済",
-  "notes": ""
+  "notes": "",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-35",
-  "date": "2026-05-01",
+  "date": "2026-05",
   "country": "米国（カナダ報道）",
   "outlet": "The New York Times（カナダ支局）",
   "title_ja": "NYT、カナダ保守党党首の「発言」がAIの要約だったと訂正",
   "what_happened": "4月14日のカナダ政治の記事で、保守党のポワリエーヴル党首の発言として引用した文が、実際はAIが同氏の考えを要約し引用の形にしたものだった。",
   "ai_role": "取材補助（要約）",
   "human_check": "記者がAIの出力を確かめなかったと編集注記が認めた。",
-  "discovered_by": "読者（翌日にSNSで指摘）",
-  "response": "2週間以上後の5月1日に編集注記を付け、実際の演説の言葉に差し替え。その後フリーの寄稿者にAI生成物の提出を禁じると通知。",
+  "discovered_by": "出典では不明",
+  "response": "編集注記を付け、実際の演説の言葉に差し替え。その後フリーの寄稿者にAI生成物の提出を禁じると通知。",
   "harm": "政治家の発言の捏造、信頼",
   "sources": [
    "https://simonwillison.net/2026/May/10/new-york-times-editors-note/",
@@ -730,7 +753,8 @@
    "https://futurism.com/artificial-intelligence/new-york-times-freelancers-ai-rules"
   ],
   "confidence": "確認済",
-  "notes": "NYTの記事本体（nytimes.com/2026/04/14/world/canada/election-carney-liberal-party.html）は開いておらず、注記の文言は引用で確認。"
+  "notes": "NYTの記事本体（nytimes.com/2026/04/14/world/canada/election-carney-liberal-party.html）は開いておらず、注記の文言は引用で確認。",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-36",
@@ -741,7 +765,7 @@
   "what_happened": "飲み水を守るための農薬禁止をめぐる経済評議会の報告を扱った記事で、引用した教授3人のうち2人（オーフス大と工科大学の「教授」）が実在せず、3人目の実在の研究者も同紙と話していないと否定した。社内のAIツールに以前の記事の専門家発言をまとめさせたが、その記事が読み込まれていなかった。競合紙Informationが見つけた。",
   "ai_role": "取材補助（社内AIによる要約）",
   "human_check": "掲載前に誰も専門家の実在を確かめなかった。",
-  "discovered_by": "不明",
+  "discovered_by": "他媒体（競合紙Information）",
   "response": "記事を訂正し、記者を自宅待機として調査。トム・イェンセン編集長は社のAI指針違反と認め「信頼を損なう」と述べた。AI利用は続けると表明。",
   "harm": "誤情報、専門家の名誉、信頼",
   "sources": [
@@ -753,7 +777,8 @@
   "confidence": "確認済",
   "notes": "Berlingske自身の記事（berlingske.dk/business/berlingske-hjemsender-medarbejder-paa-grund-af-ai-opdigtede-citater-og-kilder）は取得を拒否された。架空の専門家の人数などは二次まとめによる。",
   "dead_sources": [],
-  "verify_note": "裏取り(2026-11-28)：デンマークの業界誌Journalistenとvidenskab.dk（ともに2026年5月27日）によると、ベルリンスケの農薬禁止の記事に引用された教授3人のうち、オーフス大の「ラース・モーエンセン教授」と工科大学（DTU）の「アンネ・ケア・ニールセン教授」は実在せず、3人目はDTUではなくオーフス大の上席研究員で、同紙と話していないと否定した。記者は社内のAIツールで以前の記事の専門家発言をまとめようとしたが、その記事が読み込まれておらず、AIが人物と談話を作った。見つけたのは競合紙Information。トム・イェンセン編集長は記者を自宅待機とし、「信頼を損なう」と認めた。 残る点：「7段落を削除し談話2件を訂正」「外部の調査」はPress Gazetteの記述のみで、デンマーク語の報道では確かめられなかった。ベルリンスケ自身の記事は開けなかった。"
+  "verify_note": "裏取り(2026-11-28)：デンマークの業界誌Journalistenとvidenskab.dk（ともに2026年5月27日）によると、ベルリンスケの農薬禁止の記事に引用された教授3人のうち、オーフス大の「ラース・モーエンセン教授」と工科大学（DTU）の「アンネ・ケア・ニールセン教授」は実在せず、3人目はDTUではなくオーフス大の上席研究員で、同紙と話していないと否定した。記者は社内のAIツールで以前の記事の専門家発言をまとめようとしたが、その記事が読み込まれておらず、AIが人物と談話を作った。見つけたのは競合紙Information。トム・イェンセン編集長は記者を自宅待機とし、「信頼を損なう」と認めた。 残る点：「7段落を削除し談話2件を訂正」「外部の調査」はPress Gazetteの記述のみで、デンマーク語の報道では確かめられなかった。ベルリンスケ自身の記事は開けなかった。",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-37",
@@ -779,13 +804,13 @@
   "id": "OS-38",
   "date": "2026-09",
   "country": "カナダ",
-  "outlet": "Ottawa Citizen、Montreal Gazette、Western Standard、The Hub、Open Canada、Policy Options（筆者「Daniel Robson」）",
-  "title_ja": "カナダ6媒体、実在不明のAI筆者の論説を20本以上掲載",
-  "what_happened": "「サイバー犯罪の専門家」を名乗る筆者が2025年夏から約1年、6媒体に20本以上の論説を載せていたが、顔写真はAI生成とみられ、身元が確認できなかった。モロッコの反体制派などを攻撃する内容も含まれていたとトルコの媒体が報じた。",
+  "outlet": "Ottawa Citizen、Western Standard、The Hub、Open Canada、Policy Options（筆者「Daniel Robson」）",
+  "title_ja": "カナダの複数媒体、実在不明のAI筆者の論説を20本以上掲載",
+  "what_happened": "過激主義やサイバー犯罪を扱う独立系記者を名乗る筆者が、少なくとも2025年8月から2026年9月まで、6媒体に20本以上の論説を載せていたが、顔写真はAI生成とみられ、身元が確認できなかった。モロッコの反体制派などを攻撃する内容も含まれていたとトルコの媒体が報じた。",
   "ai_role": "記事生成・架空の筆者（外部投稿者による）",
-  "human_check": "電話や対面での本人確認をしていなかった（筆者は歯の病気を理由に通話を拒否）。",
-  "discovered_by": "他媒体（トルコのTürkiye Today）",
-  "response": "各媒体が記事を削除・撤回。Ottawa Citizenは注記なしで削除し、のちに本人確認の規則を追加。",
+  "human_check": "掲載前に本人確認をしていなかった。筆者は歯の病気を理由にビデオ通話を拒み、経歴の確認にも応じなかった。",
+  "discovered_by": "トルコのTürkiye Todayの編集者の問い合わせを受けたPolicy Options編集長が9月24日に公表",
+  "response": "各媒体が記事を削除・撤回。Ottawa Citizenは注記なしで削除。The Hubは6本を削除し、新しい筆者の本人確認の手順を加えた。",
   "harm": "読者への欺き、情報工作に悪用されたおそれ",
   "sources": [
    "https://policyoptions.irpp.org/2026/09/daniel-robson-article-withdrawn/",
@@ -798,7 +823,8 @@
   "confidence": "一部未確認",
   "notes": "誰が背後にいるかは不明。AIで書かれたかは「とみられる」段階。",
   "dead_sources": [],
-  "verify_note": "裏取り(2026-11-28)：Policy Optionsのレ・ペロー編集長は2026年9月24日、「ダニエル・ロブソン」の身元を確かめられないとして2025年10月の記事を撤回した。ビデオ通話や経歴の確認を拒まれ、メールや未掲載の原稿にAIの痕跡があり、顔写真にも画像解析で疑いが出たという。The Hubは9月29日に6本を削除した。カナダ通信の配信（CP24など）も、各媒体が実在しないとみられるとして記事を外したと報じた。 残る点：「20本以上」「6媒体」の数は確かめられず、Türkiye Todayは「数十本」としている。Policy Optionsは本文自体には問題が見当たらなかったとしており、記事の中身に誤報があったかは不明。モロッコの反体制派への攻撃はTürkiye Todayの報道のみ。外部の投稿者の事例で、報道機関自身がAIを使った事例ではない点は要検討。"
+  "verify_note": "裏取り(2026-11-28)：Policy Optionsのレ・ペロー編集長は2026年9月24日、「ダニエル・ロブソン」の身元を確かめられないとして2025年10月の記事を撤回した。ビデオ通話や経歴の確認を拒まれ、メールや未掲載の原稿にAIの痕跡があり、顔写真にも画像解析で疑いが出たという。The Hubは9月29日に6本を削除した。カナダ通信の配信（CP24など）も、各媒体が実在しないとみられるとして記事を外したと報じた。 残る点：「20本以上」「6媒体」の数は確かめられず、Türkiye Todayは「数十本」としている。Policy Optionsは本文自体には問題が見当たらなかったとしており、記事の中身に誤報があったかは不明。モロッコの反体制派への攻撃はTürkiye Todayの報道のみ。外部の投稿者の事例で、報道機関自身がAIを使った事例ではない点は要検討。",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  },
  {
   "id": "OS-39",
@@ -809,7 +835,7 @@
   "what_happened": "詩人の作品集の出版を伝える記事に、「本を主役に構成し直す」「見出しで『全集』という言葉は避ける」など、AIが下書きに出した編集の提案文がそのまま載った。",
   "ai_role": "編集（記事の手直し）",
   "human_check": "社の方針ではAIの出力は明示し人が確認することになっていたが、どちらも行われなかった。",
-  "discovered_by": "読者",
+  "discovered_by": "出典では不明（声明に記載なし）",
   "response": "記事を削除し読者に謝罪、編集責任を認めた。編集・公開の手順とAI方針の運用を見直し、記者研修を行うと発表。",
   "harm": "信頼",
   "sources": [
@@ -818,6 +844,7 @@
   "confidence": "確認済",
   "notes": "媒体自身の説明文のみで、独立した報道は未確認。",
   "dead_sources": [],
-  "verify_note": "裏取り(2026-11-28)：El Comercio自身の説明（2026年10月20日）によると、詩人エルキ・ブルゴス氏の作品集を伝える記事に、「このほうがうまくいくと思う」で始まり、見出しで「全集」などの言葉を避けるよう勧める編集の助言のような段落が残っていた。記者が社の規則に反してAIを使い、人による確認もなかったと認め、記事を削除して謝罪し、手順の見直しと研修を約束した。 残る点：独立した報道は見つからなかった（ペルーの他紙の検索でも出ず）。"
+  "verify_note": "裏取り(2026-11-28)：El Comercio自身の説明（2026年10月20日）によると、詩人エルキ・ブルゴス氏の作品集を伝える記事に、「このほうがうまくいくと思う」で始まり、見出しで「全集」などの言葉を避けるよう勧める編集の助言のような段落が残っていた。記者が社の規則に反してAIを使い、人による確認もなかったと認め、記事を削除して謝罪し、手順の見直しと研修を約束した。 残る点：独立した報道は見つからなかった（ペルーの他紙の検索でも出ず）。",
+  "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。"
  }
 ]
