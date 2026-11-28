@@ -203,6 +203,7 @@ CSS_I = """
 .st1 .n.g0,.st1 .n.g1,.st1 .n.g2,.st1 .n.g3{border:0}
 .filters{background:var(--paper);padding-block:14px 10px;border-bottom:1px solid var(--rule);margin-top:24px}
 @media (min-width:900px) and (min-height:700px){.filters{position:sticky;top:env(safe-area-inset-top,0px);z-index:5}}
+@media (min-width:900px) and (max-width:1500px){.filters .search{width:calc(100% - 240px)}}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
 .search{width:100%;padding:9px 12px;border:1px solid var(--rule);border-radius:4px;background:var(--sheet);color:var(--ink);font:inherit;font-size:14px}
 .frow{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px;align-items:center;margin-top:8px}
