@@ -1,0 +1,240 @@
+<title>AI報道事故の確認デスク</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@700&display=swap">
+<style>
+/* スマホで片手。上に進み具合と絞り込み、下に事例の札。札を押すと記入画面に切り替わる */
+:root{
+  --paper:#f3f4f6; --sheet:#ffffff; --ink:#151d27; --ink2:#4b5665; --ink3:#7b8592; --rule:#dfe3e8;
+  --accent:#23467a; --accent-rgb:35,70,122; --tint:rgba(35,70,122,.07);
+  --ok:#1f7a4d; --fix:#9a5b00; --drop:#b8322a; --hold:#5a4f9c;
+  --f-disp:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic UI",sans-serif;
+  --f-body:"Noto Sans JP","Hiragino Sans","Yu Gothic UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#0f141a; --sheet:#161d26; --ink:#e5e9ee; --ink2:#a3adba; --ink3:#77828f; --rule:#27313c;
+  --accent:#8eb0e8; --accent-rgb:142,176,232; --tint:rgba(142,176,232,.10);
+  --ok:#5cc28f; --fix:#e2a24a; --drop:#f08174; --hold:#b3a8f2; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#0f141a; --sheet:#161d26; --ink:#e5e9ee; --ink2:#a3adba; --ink3:#77828f; --rule:#27313c;
+  --accent:#8eb0e8; --accent-rgb:142,176,232; --tint:rgba(142,176,232,.10);
+  --ok:#5cc28f; --fix:#e2a24a; --drop:#f08174; --hold:#b3a8f2; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.7 var(--f-body);-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--sheet)}
+.wrap{max-width:720px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+button{font:inherit;color:inherit}
+button:focus-visible,a:focus-visible,textarea:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--sheet);border-bottom:1px solid var(--rule)}
+header.top .wrap{padding-block:12px 10px}
+.row1{display:flex;align-items:baseline;gap:10px}
+h1{font:700 18px/1.3 var(--f-disp);margin:0}
+.prog{margin-left:auto;font-size:13px;color:var(--ink2);white-space:nowrap}
+.prog b{font:500 17px/1 var(--f-mono);color:var(--accent)}
+.bar{height:4px;background:var(--rule);border-radius:2px;margin:8px 0 10px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+.segs{display:flex;gap:6px;flex-wrap:wrap}
+.seg{border:1px solid var(--rule);background:var(--sheet);color:var(--ink2);border-radius:999px;padding:4px 12px;font-size:13px;cursor:pointer;min-height:32px}
+.seg[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--sheet)}
+.note{font-size:13px;color:var(--ink2);background:var(--tint);border-radius:6px;padding:8px 12px;margin:12px 0 0}
+.note[hidden]{display:none}
+
+main{padding-block:12px 40px}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.card{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:4px 10px;width:100%;text-align:left;background:var(--sheet);border:1px solid var(--rule);border-radius:8px;padding:12px;cursor:pointer}
+.card:active{background:var(--tint)}
+.rk{font:500 13px/1.6 var(--f-mono);color:var(--ink3);text-align:right}
+.ttl{font-weight:700;line-height:1.5}
+.meta{grid-column:2;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:12px;color:var(--ink3)}
+.pri{font:700 11px/1.6 var(--f-mono);border:1px solid currentColor;border-radius:3px;padding:0 5px}
+.pA{color:var(--drop)}.pB{color:var(--fix)}.pC{color:var(--ink3)}
+.st{font-size:12px;font-weight:500;border-radius:999px;padding:1px 9px;white-space:nowrap}
+.st.none{color:var(--ink3);border:1px dashed var(--rule)}
+.st.r0{background:var(--ok);color:var(--sheet)}.st.r1{background:var(--fix);color:var(--sheet)}.st.r2{background:var(--drop);color:var(--sheet)}.st.r3{background:var(--hold);color:var(--sheet)}
+.empty{color:var(--ink2);text-align:center;padding:32px 0}
+
+/* 記入画面 */
+.back{display:inline-flex;align-items:center;gap:6px;background:none;border:0;color:var(--accent);padding:8px 0;cursor:pointer;font-size:14px}
+.dt h2{font:700 19px/1.45 var(--f-disp);margin:6px 0 6px;text-wrap:balance}
+.dt .meta{margin-bottom:12px}
+.why{font-size:13px;color:var(--ink2);margin:0 0 14px}
+.claims{background:var(--sheet);border:1px solid var(--rule);border-radius:8px;padding:4px 14px;margin:0 0 14px}
+.claims div{padding:10px 0;border-top:1px solid var(--rule)}.claims div:first-child{border-top:0}
+.claims dt{font-size:12px;color:var(--ink3)}.claims dd{margin:2px 0 0;line-height:1.75}
+.label{font:500 12px/1.2 var(--f-mono);letter-spacing:.06em;color:var(--ink3);margin:18px 0 8px}
+.srcs{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.srcs a{display:block;background:var(--sheet);border:1px solid var(--rule);border-radius:8px;padding:10px 12px;color:var(--accent);text-decoration:none;word-break:break-all;font-size:13px;min-height:44px}
+.srcs a b{display:block;color:var(--ink);font-weight:500;font-size:14px}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.rb{border:1.5px solid var(--rule);background:var(--sheet);border-radius:8px;padding:12px 8px;font-weight:700;cursor:pointer;min-height:48px}
+.rb[aria-pressed="true"].r0{background:var(--ok);border-color:var(--ok);color:var(--sheet)}
+.rb[aria-pressed="true"].r1{background:var(--fix);border-color:var(--fix);color:var(--sheet)}
+.rb[aria-pressed="true"].r2{background:var(--drop);border-color:var(--drop);color:var(--sheet)}
+.rb[aria-pressed="true"].r3{background:var(--hold);border-color:var(--hold);color:var(--sheet)}
+textarea,input[type=text]{width:100%;border:1px solid var(--rule);border-radius:8px;background:var(--sheet);color:var(--ink);font:inherit;font-size:16px;padding:10px 12px}
+textarea{min-height:96px;resize:vertical}
+.actions{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.save{flex:1 1 60%;background:var(--accent);color:var(--sheet);border:0;border-radius:8px;padding:14px;font-weight:700;cursor:pointer;min-height:50px}
+.save:disabled{opacity:.45;cursor:default}
+.undo{flex:1 1 30%;background:none;border:1px solid var(--rule);border-radius:8px;padding:14px;color:var(--ink2);cursor:pointer}
+.saved{font-size:13px;color:var(--ink2);margin-top:10px}
+.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 20px);transform:translateX(-50%);background:var(--ink);color:var(--sheet);padding:10px 16px;border-radius:999px;font-size:14px;z-index:20;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<header class="top"><div class="wrap">
+  <div class="row1"><h1>確認デスク</h1><span class="prog"><b id="nDone">0</b>／<span id="nAll">0</span>件 確認済み</span></div>
+  <div class="bar"><i id="barFill"></i></div>
+  <div class="segs" role="group" aria-label="絞り込み">
+    <button type="button" class="seg" data-f="todo" aria-pressed="true">まだ</button>
+    <button type="button" class="seg" data-f="done" aria-pressed="false">確認済み</button>
+    <button type="button" class="seg" data-f="all" aria-pressed="false">すべて</button>
+    <button type="button" class="seg" data-p="A" aria-pressed="false">優先度Aだけ</button>
+  </div>
+  <p class="note" id="note">記録を読み込んでいます…</p>
+</div></header>
+
+<main class="wrap">
+  <section id="listView"><ul class="list" id="list"></ul></section>
+  <section id="detailView" class="dt" hidden></section>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const RESULTS = ['問題なし', '要修正', '掲載取りやめ', '判断保留'];
+const state = { cases: [], reviews: {}, filter: 'todo', onlyA: false, db: null, canWrite: true, current: null };
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const today = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0'); };
+function toast(t){ const el = $('#toast'); el.textContent = t; el.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('on'), 1800); }
+function note(t){ const el = $('#note'); if (t) { el.textContent = t; el.hidden = false; } else el.hidden = true; }
+function isDone(id){ const r = state.reviews[id]; return !!(r && r.status === '済'); }
+function stChip(id){
+  const r = state.reviews[id];
+  if (!r || r.status !== '済') return '<span class="st none">まだ</span>';
+  const i = RESULTS.indexOf(r.result);
+  return `<span class="st r${i < 0 ? 3 : i}">${esc(r.result || '済')}</span>`;
+}
+function host(u){ try { return new URL(u).hostname.replace(/^www\./,''); } catch(e){ return u; } }
+
+function renderList(){
+  const all = state.cases;
+  const done = all.filter(c => isDone(c.id)).length;
+  $('#nDone').textContent = done; $('#nAll').textContent = all.length;
+  $('#barFill').style.width = (all.length ? done / all.length * 100 : 0) + '%';
+  let rows = all.filter(c => state.filter === 'all' || (state.filter === 'done') === isDone(c.id));
+  if (state.onlyA) rows = rows.filter(c => c.pri === 'A');
+  $('#list').innerHTML = rows.length ? rows.map(c => `
+    <li><button type="button" class="card" data-id="${esc(c.id)}">
+      <span class="rk">${c.rank}</span><span class="ttl">${esc(c.title)}</span>
+      <span class="meta"><span class="pri p${esc(c.pri)}">${esc(c.pri)}</span>${stChip(c.id)}<span>${esc(c.date.slice(0,7))}</span><span>${esc(c.country)}</span></span>
+    </button></li>`).join('') : `<li class="empty">${state.filter === 'todo' ? 'まだの事例はありません' : '該当する事例はありません'}</li>`;
+}
+
+function showDetail(id, push = true){
+  const c = state.cases.find(x => x.id === id); if (!c) return showList(false);
+  state.current = id;
+  const r = state.reviews[id] || {};
+  const pick = { result: r.status === '済' ? r.result : '' };
+  const field = (k, v) => v ? `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>` : '';
+  $('#detailView').innerHTML = `
+    <button type="button" class="back" id="back">← 一覧へ</button>
+    <div class="meta"><span class="pri p${esc(c.pri)}">優先度${esc(c.pri)}</span><span class="mono">${c.rank}番</span><span>${esc(c.date)}</span><span>${esc(c.country)}</span><span class="mono">${esc(c.id)}</span>${c.conf === '争いあり' ? '<span>争いあり</span>' : ''}</div>
+    <h2>${esc(c.title)}</h2>
+    <p class="why">優先の理由：${esc(c.why)}</p>
+    <p class="label">出典を開いて、下の記述と照らす</p>
+    <ul class="srcs">${c.sources.filter(u => /^https:\/\//.test(u)).map(u => `<li><a href="${esc(u)}" target="_blank" rel="noopener"><b>${esc(host(u))}</b>${esc(u)}</a></li>`).join('')}</ul>
+    <p class="label">確かめる記述</p>
+    <dl class="claims">${field('媒体', c.outlet)}${field('何が起きたか', c.what)}${field('AIの使われ方', c.ai)}${field('人の確認', c.check)}${field('見つけた人', c.found)}${field('媒体の対応', c.resp)}${field('被害・影響', c.harm)}</dl>
+    <p class="label">結果</p>
+    <div class="res" role="group" aria-label="結果">${RESULTS.map((t,i) => `<button type="button" class="rb r${i}" data-r="${t}" aria-pressed="${pick.result === t}">${t}</button>`).join('')}</div>
+    <p class="label"><label for="memo">直した点・メモ</label></p>
+    <textarea id="memo" placeholder="出典と違った点、直すべき記述など">${esc(r.memo || '')}</textarea>
+    <p class="label"><label for="who">確認した人（公開されます。頭文字など）</label></p>
+    <input type="text" id="who" autocomplete="off" value="${esc(r.who ?? remembered())}">
+    <div class="actions">
+      <button type="button" class="save" id="save" ${pick.result ? '' : 'disabled'}>${state.canWrite ? '保存して次へ' : '保存できません'}</button>
+      ${r.status === '済' ? '<button type="button" class="undo" id="undo">まだに戻す</button>' : ''}
+    </div>
+    <p class="saved">${r.status === '済' ? '前回の保存：' + esc(r.date || '') : ''}</p>`;
+  $('#listView').hidden = true; $('#detailView').hidden = false; scrollTo(0, 0);
+  if (push) location.hash = id;
+  $('#back').onclick = () => showList();
+  $('#detailView').querySelectorAll('.rb').forEach(b => b.onclick = () => {
+    pick.result = b.dataset.r;
+    $('#detailView').querySelectorAll('.rb').forEach(x => x.setAttribute('aria-pressed', x === b));
+    $('#save').disabled = !state.canWrite;
+  });
+  $('#save').onclick = () => save(c, pick.result);
+  if ($('#undo')) $('#undo').onclick = () => undo(c);
+}
+function showList(push = true){
+  state.current = null;
+  $('#detailView').hidden = true; $('#listView').hidden = false;
+  if (push && location.hash) history.replaceState(null, '', location.pathname + location.search);
+  renderList();
+}
+function remembered(){ try { return localStorage.getItem('who') || ''; } catch(e){ return ''; } }
+function remember(v){ try { localStorage.setItem('who', v); } catch(e){} }
+
+async function save(c, result){
+  if (!state.db || !result) return;
+  const who = $('#who').value.trim(); remember(who);
+  const body = { status: '済', result, memo: $('#memo').value.trim(), who, date: today(), savedAt: new Date().toISOString() };
+  const btn = $('#save'); btn.disabled = true; btn.textContent = '保存しています…';
+  try {
+    await state.db.doc('reviews/' + c.id).set(body);
+    state.reviews[c.id] = body;
+    toast('保存しました');
+    const next = state.cases.find(x => !isDone(x.id) && x.rank > c.rank) || state.cases.find(x => !isDone(x.id));
+    if (next) showDetail(next.id); else showList();
+  } catch (e) {
+    btn.disabled = false; btn.textContent = '保存して次へ';
+    toast(e && e.code === 'invalid_argument' ? 'この画面からは保存できません' : '保存できませんでした。通信を確かめて、もう一度押してください');
+    if (e && e.code === 'invalid_argument') state.canWrite = false;
+  }
+}
+async function undo(c){
+  if (!state.db) return;
+  try { await state.db.doc('reviews/' + c.id).delete(); delete state.reviews[c.id]; toast('まだに戻しました'); showDetail(c.id, false); }
+  catch (e) { toast('戻せませんでした。もう一度押してください'); }
+}
+
+document.querySelectorAll('.seg').forEach(b => b.addEventListener('click', () => {
+  if (b.dataset.p) { state.onlyA = !state.onlyA; b.setAttribute('aria-pressed', state.onlyA); }
+  else { state.filter = b.dataset.f; document.querySelectorAll('.seg[data-f]').forEach(x => x.setAttribute('aria-pressed', x === b)); }
+  if (state.current) showList(); else renderList();
+}));
+$('#list').addEventListener('click', e => { const b = e.target.closest('.card'); if (b) showDetail(b.dataset.id); });
+addEventListener('hashchange', () => { const id = decodeURIComponent(location.hash.slice(1)); if (id && id !== state.current) showDetail(id, false); else if (!id && state.current) showList(false); });
+
+(async function start(){
+  try {
+    const res = await fetch('cases.json');
+    state.cases = (await res.json()).sort((a, b) => a.rank - b.rank);
+  } catch (e) { note('事例の一覧を読み込めませんでした。ページを開き直してください。'); return; }
+  renderList();
+  const id = decodeURIComponent(location.hash.slice(1)); if (id) showDetail(id, false);
+
+  const db = window.claude && claude.use ? await claude.use('db') : null;
+  if (!db) { state.canWrite = false; note('記入は、claude.ai にサインインしてこのページを開くと使えます。今は一覧を見ることだけできます。'); return; }
+  state.db = db;
+  const user = await claude.use('user');
+  const can = user ? await user.can('data.write') : null;
+  if (can === false) { state.canWrite = false; note('このページへの書き込み権限がないため、記入はできません。'); }
+  let first = true;
+  const timer = setTimeout(() => note('記録をまだ読み込めていません。通信がつながると表示されます。'), 10000);
+  db.collection('reviews').onSnapshot(snap => {
+    const m = {}; snap.docs.forEach(d => { if (d.exists) m[d.id] = d.data(); });
+    state.reviews = m;
+    if (!snap.metadata.fromCache) { clearTimeout(timer); if (state.canWrite) note(''); }
+    if (first || !state.current) renderList();
+    first = false;
+  }, err => { clearTimeout(timer); note('記録を読み込めませんでした。ページを開き直してください。'); });
+})();
+</script>
