@@ -1249,7 +1249,7 @@
   "id": "FK-06",
   "date": "2025-05-30",
   "country": "米国・英国ほか（中国の映像）",
-  "outlet": "NBCニュース（CNN、NYTの記事は当時残っていた）。映像の出所は中国国営CCTV、ロイターが配信",
+  "outlet": "中国国営CCTV、ロイター",
   "title_ja": "「パラグライダーで高度8千メートルまで」映像、一部がAI製と判明 NBCなど削除",
   "what_happened": "中国のパラグライダー愛好家が上昇気流で高度8千メートル超まで運ばれたとする映像を、CCTVが提供しロイターが配信、各国の報道機関が使った。映像の一部がAI製と判断され、NBCは「一部がAIで作られていた」として映像を削除した。",
   "ai_role": "偽物の取り違え（一部AI生成の映像）",
@@ -1265,14 +1265,16 @@
   "audit_note": "2026-11-28 独立した点検で出典と照合し、出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "偽物の取り違え",
-  "edited_from": {},
+  "edited_from": {
+   "outlet": "NBCニュース（CNN、NYTの記事は当時残っていた）。映像の出所は中国国営CCTV、ロイターが配信"
+  },
   "border": "",
   "use_tag": "偽物の取り違え",
   "source_status": [
    "200"
   ],
   "all_sources_closed": false,
-  "published": true
+  "published": false
  },
  {
   "id": "OS-18",
