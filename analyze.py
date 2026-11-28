@@ -37,7 +37,7 @@ bc = Counter(v['breach'] for v in cd.values())
 q_trust = ids(lambda k, v: v.get('assist_quote'))  # AIに要約・抜き出しを任せ、元と照らさず引用にした例
 q_all = ids(lambda k, v: v['form'] == 'Q')
 
-# 処分の向き・決まりの有無：coding.json の person / system / policy_broken から数える（根拠は各事例の「媒体の対応」）
+# 処分の向き・決まりの有無：coding.json の person / system / policy_broken から数える（事例の記述から振ったもの。媒体の対応の欄は2026-11-28に削除）
 person_out = ids(lambda k, v: v.get('person'))
 system_kept = ids(lambda k, v: v.get('system') == 'continued')
 system_stop = ids(lambda k, v: v.get('system') == 'stopped')
@@ -239,17 +239,6 @@ body = f'''
 <section class="sec"><h2>パターン別の教訓</h2>
 <p class="note">パターンは誤りの形と確認が破れた場所の両方から立てたので、1件が複数のパターンに入る。副次的に振った形も含めるので、合計は{N}件を超える。事例の題を押すと一覧のその事例が開く。</p>
 <div class="layout"><nav class="toc" aria-label="パターン"><ol>{"".join(toc)}</ol></nav><div>{"".join(secs)}</div></div></section>
-
-<section class="sec"><h2>処分の向き</h2>
-<p class="note">配る側のAIを除く報道機関の事例について、各事例の「媒体の対応」から拾った一覧で、傾向を示すものではない。個人の誤りでも書き手が外されなかった例や、報じられていない処分はありうる。</p>
-<div class="three">
-<div class="box"><span class="k">{len(person_out)}</span><h3>書き手・担当者が辞めた・外された・職務停止・自宅待機・召還</h3>{caselist(ids(lambda k,v:k in person_out))}</div>
-<div class="box"><span class="k">{len(system_kept)}</span><h3>会社の仕組みを続けた</h3>{caselist(ids(lambda k,v:k in system_kept))}</div>
-<div class="box"><span class="k">{len(system_stop)}</span><h3>会社の仕組みを止めた・やめた</h3>{caselist(ids(lambda k,v:k in system_stop))}</div>
-</div>
-<div class="box wide"><span class="k">{len(policy_broken)}</span><h3>社内の決まりがあったのに破れた</h3>{caselist(ids(lambda k,v:k in policy_broken))}</div>
-</section>
-
 <section class="sec"><h2>この分析の限界</h2><ul class="limits">
 <li>集めたのは、見つかって報じられた事例だけ。見つからなかった誤りや、黙って直された誤りは入っていない。社内で出す前に止めた例は表に出にくいので、「社内で見つけたのは{fin_media["社内"]}件」はその分を割り引いて読む。</li>
 <li>英語圏の事例が多い。海外の既存の一覧（Press Gazetteなど）に頼った部分がある。日本は確かめられた事例が{sum(1 for k in inc if k.startswith("JP"))}件にとどまる。</li>

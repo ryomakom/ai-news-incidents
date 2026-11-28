@@ -9,7 +9,7 @@ for h in csv.DictReader(open(os.path.join(BASE, 'human_review.csv'), encoding='u
     out.append({'id': r['id'], 'rank': int(h['優先順位']), 'pri': h['優先度'], 'why': h['優先の理由'],
                 'title': r['title_ja'], 'date': r['date'], 'country': r['country'], 'outlet': r['outlet'],
                 'what': r.get('what_happened', ''), 'ai': r.get('ai_role', ''), 'check': r.get('human_check', ''),
-                'found': r.get('discovered_by', ''), 'resp': r.get('response', ''), 'harm': r.get('harm', ''),
+                'found': r.get('discovered_by', ''), 'harm': r.get('harm', ''),
                 'conf': r['confidence'], 'sources': r['sources']})
 os.makedirs(os.path.join(BASE, 'review-app'), exist_ok=True)
 json.dump(out, open(os.path.join(BASE, 'review-app', 'cases.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

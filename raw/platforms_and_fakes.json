@@ -9,7 +9,6 @@
   "ai_role": "自動生成（書き換え）記事の自動配信",
   "human_check": "MSNは2020年に記事を選ぶ記者を解雇していた。Futurismは人の監視のない仕組みによるものとみている。",
   "discovered_by": "読者（SNSでの批判）、Futurismの報道",
-  "response": "マイクロソフトは記事を削除し、「提携先から載せる記事の正確さは大事」とコメント。Race Trackの記事はMSNから全て消えた。正式な謝罪は報じられていない。",
   "harm": "故人と遺族の名誉を傷つけた。誤った・不適切な記事が大手ポータルに載った。",
   "sources": [
    "https://futurism.com/msn-ai-brandon-hunter-useless"
@@ -28,7 +27,6 @@
   "ai_role": "自動編集（記事に付ける投票の自動生成）",
   "human_check": "なし。ガーディアンは以前から、自社記事に実験的なAI機能を承諾なしに付けないよう求めていた。",
   "discovered_by": "ガーディアン（最初の発見者は出典に記載なし）",
-  "response": "ガーディアンのアンナ・ベイトソンCEOがマイクロソフトのブラッド・スミス社長に抗議の書簡。マイクロソフトは投票機能を停止し、原因を調べると表明。",
   "harm": "遺族を傷つけるおそれ。ガーディアンと記者の信用に「大きな傷」（同社CEO）。",
   "sources": [
    "https://futurism.com/microsoft-ai-poll-guardian"
@@ -47,7 +45,6 @@
   "ai_role": "記事の自動生成・書き換え",
   "human_check": "掲載前の確認は働かなかった。削除まで4日かかった。",
   "discovered_by": "ブリッジトン市警（Facebookで発表）、のちにロイターが調査報道",
-  "response": "12月28日に記事を削除。会社は「誤りは情報源のサイトから来た」と説明。2024年3月、サイトに「内容に誤りがありうる」との注意書きを追加。",
   "harm": "起きていない銃撃事件が地域住民に配信された。他に地域の福祉団体などが誤記事で迷惑を受けた。",
   "sources": [
    "https://www.nbcnews.com/tech/tech-news/top-news-app-us-chinese-origins-writes-fiction-help-ai-rcna155567"
@@ -66,7 +63,6 @@
   "ai_role": "見出し・要約の自動生成（話題欄）",
   "human_check": "なし。Grokが初期段階で誤りがありうるとの注意書きのみ。",
   "discovered_by": "Mashableの調査（Computing等が後追い）",
-  "response": "Xの声明は報じられていない。翌日、Grokを有料会員全員に広げた。",
   "harm": "中東の緊張が高まる時期に、戦争の開始という重大な偽ニュースをプラットフォーム自身が見出しにして広めた。",
   "sources": [
    "https://computing.co.uk/news/4194162/musks-pushed-fake-iran-israel-headline-generated-ai-chatbot-grok",
@@ -85,7 +81,6 @@
   "ai_role": "要約・記事の自動生成（話題欄）",
   "human_check": "なし。「Grokは初期の機能で誤りがありうる」との注意書きのみ。",
   "discovered_by": "Xの利用者、Engadget等",
-  "response": "Xの反応は報じられていない。",
   "harm": "実在の人物を犯罪者のように描いた。一時は話題ランキングの上位に入った。",
   "sources": [
    "https://www.engadget.com/xs-ai-bot-is-so-dumb-it-cant-tell-the-difference-between-a-bad-game-and-vandalism-172707401.html"
@@ -104,7 +99,6 @@
   "ai_role": "回答生成（選挙情報）",
   "human_check": "なし。利用者に確認を促す注意書きのみ。",
   "discovered_by": "ミネソタ、ペンシルベニア、ワシントン、ミシガン、ニューメキシコの5州の州務長官",
-  "response": "5州の州務長官がマスク氏に公開書簡でGrokの修正を要求（TechCrunchが8月5日に報道）。誤りは7月31日に修正された。",
   "harm": "大統領選の候補者資格という基本的な選挙情報について誤った内容が数百万人に届いたと州側は指摘。",
   "sources": [
    "https://techcrunch.com/2024/08/05/secretaries-of-state-urge-x-to-stop-its-grok-chatbot-from-spreading-election-misinformation"
@@ -123,7 +117,6 @@
   "ai_role": "回答生成（速報ニュース）",
   "human_check": "事件後に「答えない」設定にしたが、誤答は防げなかった。",
   "discovered_by": "出典では明らかにされていない（トランプ氏の支持者が隠蔽だとSNSで非難）",
-  "response": "メタのジョエル・カプラン氏が7月30日に公式ブログで説明。誤答を「ハルシネーション（もっともらしい作り話）」と呼び、回答を更新したと説明し、「もっと早くすべきだった」と認めた。",
   "harm": "重大な政治暴力事件について事実を否定する回答。陰謀論を後押しするおそれ。",
   "sources": [
    "https://about.fb.com/news/2024/07/review-of-fact-checking-label-and-meta-ai-responses/",
@@ -145,7 +138,6 @@
   "ai_role": "回答生成（報道記事の誤読）",
   "human_check": "なし",
   "discovered_by": "本人（自分の名前を検索）。独SWR、英The Registerなどが報道",
-  "response": "マイクロソフトは「調査し、適切かつ即座に対処した」と声明（The Register）。この件を尋ねると「誤った情報で本人は無実」と示す自動回答を用意し、「利用者の声を取り入れ改善を続ける」とした。バイエルン州のデータ保護当局の働きかけで一時は表示されなくなったが、数日後に同じ誤りが再び出た（heise）。",
   "harm": "実在の記者の名誉を深刻に傷つけた。",
   "sources": [
    "https://niemanlab.org/2024/09/a-courts-reporter-wrote-about-a-few-trials-then-an-ai-decided-he-was-actually-the-culprit",
@@ -169,7 +161,6 @@
   "ai_role": "回答生成（記事の要約と出典表示）",
   "human_check": "なし",
   "discovered_by": "報道機関側（ダウ・ジョーンズ、ニューヨーク・ポスト）",
-  "response": "提訴前の7月に報道側が書面で問題を伝えたがPerplexityは返答しなかったと原告は主張。",
   "harm": "報道機関が書いていない内容がその報道機関の名で広まり、信用が傷つく。",
   "sources": [
    "https://www.engadget.com/ai/wall-street-journal-and-new-york-post-are-suing-perplexity-ai-for-copyright-infringement-050135219.html",
@@ -189,7 +180,6 @@
   "ai_role": "要約（通知の自動要約）",
   "human_check": "なし。端末上で自動に要約され、報道機関の通知として表示された。",
   "discovered_by": "BBC（苦情を申し立て）、利用者",
-  "response": "BBCが12月に正式に苦情。国境なき記者団（RSF）と英全国ジャーナリスト組合（NUJ）は機能の撤去を要求。アップルは2025年1月16日ごろ、試験版でニュース・娯楽アプリの要約を一時停止。今後の更新でAIの要約だと明示するとした。",
   "harm": "報道機関の名で偽の速報が届き、信用を傷つけた。",
   "sources": [
    "https://www.theregister.com/2024/12/20/apple_ai_headline_summaries/",
@@ -209,7 +199,6 @@
   "ai_role": "回答生成（検索結果の要約）",
   "human_check": "なし",
   "discovered_by": "検索利用者（Redditへの投稿）。Ars Technica等が報道",
-  "response": "グーグルは「この回答はもう表示されていない」とし、こうした事例を改善に使うとArs Technicaに説明。",
   "harm": "多数の死者を出した事故で、無関係な航空機メーカーを当事者として示した。",
   "sources": [
    "https://bgr.com/tech/google-ai-overviews-strike-again-following-the-fatal-air-india-crash"
@@ -228,7 +217,6 @@
   "ai_role": "回答生成（写真の真偽判定）",
   "human_check": "なし",
   "discovered_by": "PolitiFact（ファクトチェック団体）",
-  "response": "PolitiFactは「使い回し」との主張を最低評価（Pants on Fire）と判定。各社の訂正は確認できず。",
   "harm": "報道機関の本物の特報写真が、AIの誤答によって「偽物」扱いされた。",
   "sources": [
    "https://www.politifact.com/factchecks/2025/jun/10/social-media/Gavin-Newsom-photos-los-angeles-troops/"
@@ -247,7 +235,6 @@
   "ai_role": "回答生成（映像の真偽判定）",
   "human_check": "なし",
   "discovered_by": "DFRLab（大西洋評議会）",
-  "response": "xAIの対応は報じられていない。",
   "harm": "利用者が「事実確認役」として頼るAIが、戦時の偽映像を本物と認めることがあった。",
   "sources": [
    "https://dfrlab.org/2025/06/24/grok-struggles-with-fact-checking-amid-israel-iran-war/"
@@ -266,7 +253,6 @@
   "ai_role": "回答生成（速報ニュース・映像の真偽判定）",
   "human_check": "なし",
   "discovered_by": "利用者、Engadget、ニューヨーク・タイムズ等",
-  "response": "XとxAIはEngadgetの取材にすぐには答えず。",
   "harm": "本物の事件映像を偽物とし、無関係の人物を容疑者として広めた。",
   "sources": [
    "https://www.engadget.com/ai/grok-claimed-the-charlie-kirk-assassination-video-was-a-meme-edit-175640641.html"
@@ -285,7 +271,6 @@
   "ai_role": "見出し生成（記事見出しの置き換え）",
   "human_check": "なし",
   "discovered_by": "The Verge、Engadget、9to5Google等",
-  "response": "グーグルは当初「一部利用者向けの小さな実験」と説明。2026年1月には「利用者の満足度が高い」として実験から正式機能に格上げした。「個別記事の見出しの書き換えではなく、複数サイトの情報をまとめた見出し」とも説明。",
   "harm": "報道機関が書いていない内容が、その記事の見出しのように表示される。報道機関の信用を損なうおそれ。",
   "sources": [
    "https://www.engadget.com/ai/google-discover-is-testing-ai-generated-headlines-and-they-arent-good-234700720.html",
@@ -305,7 +290,6 @@
   "ai_role": "回答生成（速報ニュース）",
   "human_check": "なし",
   "discovered_by": "Gizmodo（Engadgetが追報）",
-  "response": "xAIは公式に説明していない（Engadget報道時点）。",
   "harm": "銃撃犯から銃を奪った男性の身元を誤り、別の銃撃事件と混同した情報を広めた。",
   "sources": [
    "https://www.engadget.com/ai/grok-is-spreading-inaccurate-info-again-this-time-about-the-bondi-beach-shooting-203946515.html"
@@ -324,7 +308,6 @@
   "ai_role": "回答生成（映像の真偽・場所の判定）",
   "human_check": "なし",
   "discovered_by": "アイルランド公共放送RTÉ（Prime Time）、ガーディアン",
-  "response": "XはRTÉの質問に答えなかった。",
   "harm": "戦争被害の本物の記録が「偽物」「別の事件」とされ、犠牲を否定する材料にされうる。",
   "sources": [
    "https://www.rte.ie/news/primetime/2026/0310/1562599-grok-iran",
@@ -347,7 +330,6 @@
   "ai_role": "偽物の取り違え（AI生成とみられる画像）",
   "human_check": "Republic TVは「公式発表はまだ」と断りつつ放送した。",
   "discovered_by": "アーリントン郡消防、国防総省、記者・利用者が画像の不自然さを指摘",
-  "response": "当局が爆発を否定。RTは数時間後に投稿を削除し、Republic TVは動画を消してXで「速報を取り下げた」と表明した（ギズモード、Newslaundry）。",
   "harm": "市場が一時動揺。報道機関が偽画像の拡散に加わった。",
   "sources": [
    "https://www.dawn.com/news/1755234",
@@ -372,7 +354,6 @@
   "ai_role": "AI生成画像を表示なしで使用（本物と誤認したかは不明）",
   "human_check": "販売サイトではAI表示があったが、使った媒体側で表示が落ちていた。",
   "discovered_by": "Crikey（オーストラリア）",
-  "response": "アドビは「AI製品には表示を義務づけ、この画像も表示していた」と説明し、来歴情報の技術を進めると表明。",
   "harm": "戦争の写真記録に作り物が紛れ込んだ。",
   "sources": [
    "https://www.theregister.com/2023/11/08/adobe_ai_israel_hamas_war_pics/",
@@ -395,7 +376,6 @@
   "ai_role": "偽物の取り違え（AI生成動画を実写として配信）",
   "human_check": "同社はAI製なら表示する方針だったが、確認をすり抜けた。",
   "discovered_by": "Press Gazetteが報道（Facebookのコメント欄でも批判）",
-  "response": "複数の動画を撤回。Facebookの動画にはAI製との注意書きを追加。CEOは確認手順を強めたと説明。",
   "harm": "報道機関に映像を供給する経路にAI偽動画が入り込んだ。",
   "sources": [
    "https://pressgazette.co.uk/publishers/wires_and_agencies/fake-ai-generated-video-newsflare-cat-in-bird-nest/"
@@ -414,7 +394,6 @@
   "ai_role": "偽物の取り違え（AI生成映像）",
   "human_check": "ネットの出所不明の映像を確認不十分のまま使った。",
   "discovered_by": "視聴者・ネット上の指摘",
-  "response": "民視は謝罪し映像を削除、3月31日に公式サイトと番組で訂正。台湾の放送当局NCCは事実確認の徹底を求めた。",
   "harm": "大災害の被害映像に作り物が混じり、視聴者を誤らせた。",
   "sources": [
    "https://www.cna.com.tw/news/afe/202503310336.aspx",
@@ -433,7 +412,6 @@
   "ai_role": "偽物の取り違え（ディープフェイク動画）",
   "human_check": "不明",
   "discovered_by": "BOOM、ベリングキャット、Alt Newsなどのファクトチェック",
-  "response": "NDTVとThe Statesmanは説明なしに記事を削除。Free Press Journalも削除し、タイムズ・オブ・インディアは見出しと中身を差し替えた。訂正やおわびは確認できない（ベリングキャット、Alt News）。",
   "harm": "武力衝突中に、敵国軍の「損失の自白」という偽情報を報道機関が広めた。",
   "sources": [
    "https://www.boomlive.in/fact-check/indian-media-misreporting-operation-sindoor-pakistan-pahalgam-kashmir-jammu-army-28517",
@@ -456,7 +434,6 @@
   "ai_role": "偽物の取り違え（一部AI生成の映像）",
   "human_check": "国営放送と大手通信社を経た映像だったため、各社は信用して使ったとみられる。",
   "discovered_by": "出典では不明（NBCニュースが自ら判断して削除）",
-  "response": "NBCは編集者注で、CCTV提供・ロイター配信の映像の一部がAI製だったとして削除し、真偽の取材を続けると説明。",
   "harm": "通信社経由の映像でも作り物が混じりうることを示した。",
   "sources": [
    "https://www.thewrap.com/nbc-news-deletes-chinese-paraglider-video-ai/"
@@ -475,7 +452,6 @@
   "ai_role": "偽物の取り違え（AI生成画像を実写として使用）",
   "human_check": "番組の差し込み映像として使われた（確認の経緯は不明）。",
   "discovered_by": "CNNが報道（最初の発見者は不明）",
-  "response": "司会者のマット・ゲーツ氏が翌日の放送で「間違いだった。画像は国防総省ではなくGrokからだ」と謝罪。",
   "harm": "政府の発表を補う映像として作り物を流した。",
   "sources": [
    "https://kesq.com/money/cnn-business-consumer/2025/08/15/a-trump-favored-maga-network-praised-an-increase-in-women-soldiers-its-images-were-fake/"
@@ -494,7 +470,6 @@
   "ai_role": "偽物の取り違え（AI生成動画）",
   "human_check": "不明",
   "discovered_by": "ニュースマックスの解説者ライアン・マクベス氏が動画で指摘（Futurismが報道）",
-  "response": "訂正は確認できず。マクベス氏は、ラディCEOが訂正を出すと述べたとしているが、Futurismは確認できていない。SNS上の動画は残っていた。",
   "harm": "受給者への偏見をあおる作り物を、事実の例として放送。",
   "sources": [
    "https://futurism.com/artificial-intelligence/newsmax-airs-ai-video-real",
@@ -517,7 +492,6 @@
   "ai_role": "偽物の取り違え（AI生成動画）",
   "human_check": "フリーランスの制作補助の署名記事。掲載前の確認が働かなかった。",
   "discovered_by": "X上の指摘（TheWrapはアンドルー・カジンスキー氏の投稿を紹介）、TheWrapが報道",
-  "response": "見出しと本文を差し替え、末尾に「AIで作られたとみられる動画を、その旨を記さずに報じていた。訂正した」との編集者注を付けた。同じURLのまま書き換えられた。",
   "harm": "受給者への偏見を強める作り物を事実として報じた。",
   "sources": [
    "https://www.thewrap.com/fox-news-falls-for-ai-videos-snap-beneficiaries-complaints-ransack-stores"
@@ -536,7 +510,6 @@
   "ai_role": "偽物の取り違え（AI加工写真）",
   "human_check": "ネットから取った画像を、加工を見抜けないまま使った。",
   "discovered_by": "ネット上の指摘（視聴者や論評者。ポッドキャスト司会者ジョー・ローガン氏も批判）",
-  "response": "親会社ヴァーサントの広報が、画像はネットから取ったもので加工を知らなかった、局が加工したのではないと説明（メディア・バイアス・ファクトチェックによる）。YouTubeの動画はサムネイルを差し替えて編集者注を付けた。",
   "harm": "事件の当事者の顔を変えた画像を報道で流した。",
   "sources": [
    "https://mediabiasfactcheck.com/fact-check-did-ms-now-share-an-ai-manipulated-photo-of-alex-pretti",
@@ -561,7 +534,6 @@
   "ai_role": "偽物の取り違え（AI生成動画）",
   "human_check": "特派員がネットの動画2本を差し込み、編集部も見落とした。2月13日の昼の番組向けの版には問題がなかった。",
   "discovered_by": "出典では不明（動画にはSoraの透かしが映っていた）",
-  "response": "当初「技術的な理由でAI表示が伝わらなかった」と説明した。2月17日に副編集長が番組で「二重の誤り」と謝罪し、全媒体から削除。2月20日にニューヨーク特派員を即時召還し、AI素材の扱いについて義務的な研修を行うとした。",
   "harm": "公共放送の信頼が揺らいだ。",
   "sources": [
    "https://www.zdfheute.de/politik/ausland/falsche-bilder-zdf-heute-journal-ice-usa-100.html",
@@ -582,7 +554,6 @@
   "ai_role": "偽物の取り違え（AI加工写真）",
   "human_check": "警察の公式アカウントの投稿で、サンは「警察提供の写真を善意で」本物として報じたと説明した。",
   "discovered_by": "タイ警察の署長が「AIで作った画像」と表明",
-  "response": "サンは「警察提供の写真を善意で使った」と記事を更新。デイリー・メールは偽物だとする新記事を出した。他紙の訂正は報じられていない。",
   "harm": "公的機関発の加工写真が、多数の媒体の確認をすり抜けた。",
   "sources": [
    "https://pressgazette.co.uk/news/thai-police-in-drag/"
