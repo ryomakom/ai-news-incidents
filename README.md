@@ -6,8 +6,19 @@
 
 公開ページ：https://ryomakom.github.io/ai-news-incidents/
 
-- **事例一覧**：`index.html`（76件。媒体・国・言葉で絞り込める）
+- **事例一覧**：`index.html`（出典で確かめられた事例だけを掲載。媒体・国・言葉で絞り込める）
+- **人の確認**：`review.html`（人が出典を開いて確かめる順番と結果）
 - **パターンと教訓**：`patterns.html`（読者に届いた誤りの形、確認が破れた場所、誰が見つけたかで振り分け）
+
+## 人の目による確認
+
+AIの点検とは別に、人が出典を開いて記述を確かめる作業を進めています。記録は `human_review.csv`（Excelで開ける）です。
+
+1. `review.html` か `human_review.csv` の上から順に、出典を開いて事例の記述と照らす。順番は `review.py` が機械的に付ける（実在の個人が名指しで不利益を受けた事例、日本の事例、AIの点検で指摘が多かった事例などが先）。
+2. `human_review.csv` の「確認した」に「済」、「確認日」、「結果」（問題なし／要修正／掲載取りやめ／判断保留）、「直した点・メモ」を書く。「確認した人」は公開されるので、書くなら頭文字などで。
+3. `python build.py raw/url_status.tsv` と `python analyze.py` を実行する。各事例の「人の確認」欄と右上の説明に反映され、「掲載取りやめ」の事例は一覧から外れる（記録は台帳に残る）。
+
+出典で確かめきれなかった事例（`一部未確認`）は一覧に載せていません。ただし作業用のデータ（`raw/`、`incidents.json`）には残っています。
 
 ## 4つの分類
 
@@ -31,7 +42,9 @@
 | `apply_verify.py` | 裏取り結果を `raw` に反映する |
 | `apply_audit.py` / `apply_audit2.py` / `apply_audit3.py` | 別のAIによる出典照合（1回目・2回目）の指摘を `raw` に反映する |
 | `analyze.py` | 振り分けから件数を数え、`patterns.html` を作る |
-| `theme.py` | 2ページ共通の見た目 |
+| `review.py` | 確認の優先順位を付けて `human_review.csv` と `review.html` を作る |
+| `human_review.csv` | 人の確認の記録 |
+| `theme.py` | ページ共通の見た目 |
 
 作り直すとき：
 

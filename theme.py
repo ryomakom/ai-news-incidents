@@ -52,7 +52,7 @@ h2{font:700 20px/1.4 var(--f-disp);margin:0 0 6px;text-wrap:balance}
 /* 状態の印 */
 .flag{display:inline-flex;align-items:center;gap:5px;font:500 12px/1.6 var(--f-body);color:var(--ink2);white-space:nowrap}
 .flag::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
-.flag.unc{color:var(--warn)} .flag.bad{color:var(--alert)} .flag.bd{color:var(--note)}
+.flag.ok{color:var(--accent)} .flag.unc{color:var(--warn)} .flag.bad{color:var(--alert)} .flag.bd{color:var(--note)}
 .tag{font-size:12px;color:var(--ink2);background:var(--tint);padding:1px 8px;border-radius:3px;white-space:nowrap}
 
 .aibadge{position:fixed;z-index:20;right:max(16px,calc(env(safe-area-inset-right,0px) + 12px));top:calc(env(safe-area-inset-top,0px) + 12px);}
@@ -74,20 +74,23 @@ def head(title):
             f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
             f'<meta name="claude:viewport-fit-sides" content="cover"><title>{title}</title>{FONTS}<style>{CSS}')
 
-def mast(current, h1, lede):
-    tabs = [('index.html', '事例一覧'), ('patterns.html', 'パターンと教訓')]
+def mast(current, h1, lede, human=None):
+    tabs = [('index.html', '事例一覧'), ('patterns.html', 'パターンと教訓'), ('review.html', '人の確認')]
     cur = ' aria-current="page"'
     t = ''.join(f'<a href="{h}"{cur if h == current else ""}>{n}</a>' for h, n in tabs)
     return (f'<header class="mast"><div class="wrap"><p class="eyebrow">AI報道事故の事例集 ／ 2023–2026</p>'
-            f'<h1>{h1}</h1><p class="lede">{lede}</p><nav class="tabs" aria-label="ページ">{t}</nav></div></header>' + NOTICE)
+            f'<h1>{h1}</h1><p class="lede">{lede}</p><nav class="tabs" aria-label="ページ">{t}</nav></div></header>' + NOTICE.replace('{HUMAN}', HUMAN.format(*human) if human else ''))
 
 NOTICE = ('<details class="aibadge" id="aibadge"><summary>このサイトはAIが作りました</summary><div class="panel" role="note">'
           '<b>このサイトはAIが作りました</b>'
           '<p>事例の収集と裏取り、分類、教訓の文章、ページの作成まで、AI（AnthropicのClaude）が行いました。人が出したのは、何を集めてどう分けるかの指示です。</p>'
           '<p>公開後、作成に関わっていない別のAIの担当に、各事例の出典を開いて記述と照らし合わせる点検を3回させ、出典に無い記述や言い過ぎなど1回目で114か所、2回目で44か所、3回目で28か所を直しました。それでも、個々の事例の出典を人が一本ずつ確かめたものではありません。</p>'
+          '{HUMAN}'
           '<p>AIの事故を扱うこのサイト自体が、ここに挙げたのと同じ種類の誤り（実在しない出典、ゆがんだ要約、取り違え）を含んでいるおそれがあります。事例を使うときは、必ず出典を開いて確かめてください。誤りに気づいたら '
           '<a href="https://github.com/ryomakom/ai-news-incidents/issues" target="_blank" rel="noopener">GitHubのIssues</a> で知らせてください。</p>'
           '</div></details>'
           '<script>(function(){var d=document.getElementById("aibadge");'
           'document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus();}});'
           'document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false;});})();</script>')
+
+HUMAN = '<p>このため、人が出典を開いて記述を確かめる作業を、優先順位を付けて進めています。現在、掲載{1}件のうち{0}件を人が確認しました。各事例の「人の確認」の欄に、確認したかどうかと結果を示しています。出典で確かめきれなかった事例は載せていません。</p>'

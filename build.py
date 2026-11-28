@@ -99,7 +99,35 @@ for r in rows:
     r['all_sources_closed'] = bool(r['source_status']) and all(c and c not in ('200','308') for c in r['source_status'])
 
 rows.sort(key=lambda r: r['date'])
-json.dump(rows, open(os.path.join(BASE, 'incidents.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+# 掲載するのは、出典で確かめられた事例（確認済・争いあり）のうち、人の確認で「掲載取りやめ」になっていないもの
+import csv
+HR_PATH = os.path.join(BASE, 'human_review.csv')
+def load_hr():
+    if not os.path.exists(HR_PATH):
+        return {}
+    return {r['ID']: r for r in csv.DictReader(open(HR_PATH, encoding='utf-8-sig'))}
+hr = load_hr()
+for r in rows:
+    r['published'] = r['confidence'] in ('確認済', '争いあり') and hr.get(r['id'], {}).get('結果', '') != '掲載取りやめ'
+for r in excluded:
+    r['published'] = False
+json.dump(sorted(rows + excluded, key=lambda r: r['date']), open(os.path.join(BASE, 'incidents.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+withheld = [r for r in rows if not r['published']]
+rows = [r for r in rows if r['published']]
+import review
+review.main()
+hr = load_hr()
+for r in rows:
+    h = hr.get(r['id'], {})
+    r['human_done'] = h.get('確認した', '') == '済'
+    if r['human_done']:
+        t = f"確認済み（{h.get('確認日', '')}）：{h.get('結果', '')}"
+        if h.get('直した点・メモ'):
+            t += f"。{h['直した点・メモ']}"
+    else:
+        t = f"まだ（確認の優先順位 {h.get('優先順位', '')}番、優先度{h.get('優先度', '')}）"
+    r['human_text'] = t
 
 # ---------- HTML ----------
 studies = [
@@ -136,6 +164,7 @@ rc = Counter(r['region'] for r in rows)
 uc = Counter(r['use_tag'] for r in rows)
 yc = Counter(r['date'][:4] for r in rows)
 n_unc = sum(1 for r in rows if r['confidence'] != '確認済')
+n_human = sum(1 for r in rows if r['human_done'])
 n_closed = sum(1 for r in rows if r['all_sources_closed'])
 
 
@@ -162,17 +191,19 @@ for r in rows:
         flags.append(f'<span class="flag bd" title="{E(r["border"])}">境界例</span>')
     if r['all_sources_closed']:
         flags.append('<span class="flag bad">出典が開けず</span>')
+    if r['human_done']:
+        flags.append('<span class="flag ok">人が確認済み</span>')
     search = ' '.join(str(r.get(k, '')) for k in ['id', 'outlet', 'title_ja', 'what_happened', 'country', 'ai_role', 'notes'])
     def dd(label, key):
         v = r.get(key) or ''
         return f'<dt>{label}</dt><dd>{E(v)}</dd>' if v else ''
     gi = groups.index(r['group'])
-    cards.append(f'''<details class="case" id="{E(r['id'])}" data-group="{E(r['group'])}" data-region="{E(r['region'])}" data-use="{E(r['use_tag'])}" data-unc="{int(r['confidence']!='確認済')}" data-q="{E(search.lower())}">
+    cards.append(f'''<details class="case" id="{E(r['id'])}" data-group="{E(r['group'])}" data-region="{E(r['region'])}" data-use="{E(r['use_tag'])}" data-human="{int(r['human_done'])}" data-q="{E(search.lower())}">
 <summary><span class="date mono">{E(r['date'])}</span><span class="body"><span class="title">{E(r['title_ja'])}</span>
 <span class="meta"><span class="g g{gi}">{E(r['group'])}</span>{'' if r['use_tag'] == r['group'] else '<span class="tag">' + E(r['use_tag']) + '</span>'}<span>{E(r['country'])}</span><span class="mono id">{E(r['id'])}</span></span></span><span class="flags">{''.join(flags)}</span></summary>
 <dl>
 <dt>媒体</dt><dd>{E(r['outlet'])}</dd>
-{dd('何が起きたか','what_happened')}{dd('AIの使われ方','ai_role')}{dd('人の確認','human_check')}{dd('見つけた人','discovered_by')}{dd('媒体の対応','response')}{dd('被害・影響','harm')}{dd('境界例の理由','border')}{dd('メモ','notes')}{dd('裏取り','verify_note')}{dd('点検','audit_note')}
+{dd('何が起きたか','what_happened')}{dd('AIの使われ方','ai_role')}{dd('人の確認','human_check')}{dd('見つけた人','discovered_by')}{dd('媒体の対応','response')}{dd('被害・影響','harm')}{dd('境界例の理由','border')}{dd('メモ','notes')}{dd('裏取り','verify_note')}{dd('点検','audit_note')}{dd('人の確認','human_text')}
 <dt>出典</dt><dd>{src_html(r)}</dd>
 </dl></details>''')
 
@@ -253,7 +284,7 @@ exc = ''.join(f'<li><span class="mono">{E(r["id"])}</span> {E(r["title_ja"])}：
 body = f'''
 <main class="wrap">
 <section class="top">
-<div><div class="total"><span class="n">{len(rows)}</span><span>件の事例　うち日本{rc["日本"]}件、一部未確認・争いあり{n_unc}件</span></div>
+<div><div class="total"><span class="n">{len(rows)}</span><span>件の事例　うち日本{rc["日本"]}件、人が確認済み{n_human}件</span></div>
 <div class="strip">{strip}</div></div>
 <div class="years" role="img" aria-label="年別の件数">{years}</div>
 </section>
@@ -263,7 +294,7 @@ body = f'''
 {chips('group', '分類', [(g, gc[g]) for g in groups])}
 {chips('region', '地域', rc.most_common())}
 {chips('use', 'AIの使われ方', uc.most_common())}
-<div class="frow"><span class="label">確かさ</span><div class="chips"><button type="button" class="chip" id="unc" aria-pressed="false">未確認・争いありだけ</button></div></div>
+<div class="frow"><span class="label">人の確認</span><div class="chips"><button type="button" class="chip" id="unc" aria-pressed="false">人が確認済みだけ</button></div></div>
 </div>
 <p class="count" id="cnt"></p>
 <div class="list" id="list">{''.join(cards)}</div>
@@ -274,10 +305,10 @@ body = f'''
 
 <section class="sec"><div class="side">
 <div class="box"><h3>既にある事例集</h3><table class="t">{table_cat}</table></div>
-<div class="box"><h3>まだ台帳に入れていない候補</h3><ul class="plain">{''.join(f'<li>{E(x)}</li>' for x in pending)}</ul></div>
-<div class="box"><h3>裏取りの結果、外した事例</h3><ul class="plain">{exc}</ul></div>
+<div class="box"><h3>掲載を見合わせた事例</h3><ul class="plain"><li>出典で確かめきれなかった{len(withheld) + len(excluded)}件は、この一覧に載せていない。確認が取れれば載せる。</li></ul></div>
 <div class="box"><h3>この台帳の注意</h3><ul class="plain">
-<li>「一部未確認」は一次の訂正文が取れないなどの事例、「争いあり」はAIを使ったかどうかで当事者の言い分が食い違う事例。記事に使う前に出典を開き直す。</li>
+<li>「人の確認」は、人が出典を開いて記述を確かめたかどうか。確認の進み具合と結果は、リポジトリの human_review.csv に記録している。まだの事例は、記事に使う前に出典を開き直す。</li>
+<li>「争いあり」は、AIを使ったかどうかで当事者の言い分が食い違う事例。</li>
 <li>出典の横の数字は、こちらの環境からURLを開いた時の応答。403は取得を断られただけで、記事が無いとは限らない。</li>
 <li>「外部の書き手がAIを使った」は、フリーランス・寄稿者・実在しない筆者がAIで書いたものを媒体が見抜けずに載せた例。媒体が自社の判断でAIや委託先を使った例は「媒体が自分でAIを使った」に入れた。</li>
 <li>「AIの使われ方」は機械的に振った仮の分類。パターン分けは別ページ。</li>
@@ -289,7 +320,7 @@ body = f'''
 <script>
 const st={{group:'',region:'',use:'',unc:false,q:''}};
 const cases=[...document.querySelectorAll('.case')];
-function apply(){{let n=0;for(const c of cases){{const ok=(!st.group||c.dataset.group===st.group)&&(!st.region||c.dataset.region===st.region)&&(!st.use||c.dataset.use===st.use)&&(!st.unc||c.dataset.unc==='1')&&(!st.q||c.dataset.q.includes(st.q));c.hidden=!ok;if(ok)n++;}}document.getElementById('cnt').textContent=n+' 件を表示';}}
+function apply(){{let n=0;for(const c of cases){{const ok=(!st.group||c.dataset.group===st.group)&&(!st.region||c.dataset.region===st.region)&&(!st.use||c.dataset.use===st.use)&&(!st.unc||c.dataset.human==='1')&&(!st.q||c.dataset.q.includes(st.q));c.hidden=!ok;if(ok)n++;}}document.getElementById('cnt').textContent=n+' 件を表示';}}
 document.querySelectorAll('.chip[data-f]').forEach(b=>b.addEventListener('click',()=>{{const f=b.dataset.f;st[f]=b.dataset.v;document.querySelectorAll('.chip[data-f="'+f+'"]').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));apply();}}));
 document.getElementById('unc').addEventListener('click',e=>{{st.unc=!st.unc;e.currentTarget.setAttribute('aria-pressed',st.unc?'true':'false');apply();}});
 document.getElementById('q').addEventListener('input',e=>{{st.q=e.target.value.trim().toLowerCase();apply();}});
@@ -300,7 +331,7 @@ if(location.hash){{const d=document.getElementById(decodeURIComponent(location.h
 
 doc = (head('AI報道事故の事例集') + CSS_I + '</style></head><body>'
        + mast('index.html', 'AIを使った報道が招いた事故',
-              '2023年から2026年11月までに、AIが関わって誤った内容や作り話が報道として世に出た事例の台帳。媒体が自分で使った例、外部の書き手が持ち込んだ例、ニュースを配る側のAIの例、AI製の偽物を本物と取り違えた例の4つに分けた。')
+              '2023年から2026年11月までに、AIが関わって誤った内容や作り話が報道として世に出た事例の台帳。媒体が自分で使った例、外部の書き手が持ち込んだ例、ニュースを配る側のAIの例、AI製の偽物を本物と取り違えた例の4つに分けた。', human=(n_human, len(rows)))
        + body)
 open(os.path.join(BASE, 'index.html'), 'w', encoding='utf-8').write(doc)
-print('rows', len(rows), 'excluded', len(excluded), dict(gc), 'unc', n_unc, 'closed', n_closed)
+print('rows', len(rows), 'withheld', len(withheld), 'excluded', len(excluded), 'human', n_human, dict(gc), 'unc', n_unc, 'closed', n_closed)

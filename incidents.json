@@ -29,7 +29,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-02",
@@ -60,7 +61,8 @@
    "403",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-03",
@@ -91,7 +93,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-04",
@@ -122,7 +125,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "FK-01",
@@ -159,7 +163,8 @@
    "",
    ""
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "JP-01",
@@ -186,7 +191,8 @@
   "source_status": [
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-05",
@@ -217,7 +223,8 @@
    "200",
    "403"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "JP-02",
@@ -244,7 +251,8 @@
   "source_status": [
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-06",
@@ -275,7 +283,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "PF-01",
@@ -302,7 +311,8 @@
   "source_status": [
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "PF-02",
@@ -329,7 +339,8 @@
   "source_status": [
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "FK-02",
@@ -363,7 +374,8 @@
    "",
    ""
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": false
  },
  {
   "id": "JP-03",
@@ -392,7 +404,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-07",
@@ -424,7 +437,8 @@
    "200",
    "406"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "PF-03",
@@ -451,7 +465,8 @@
   "source_status": [
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-08",
@@ -486,7 +501,8 @@
    "403",
    ""
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "PF-04",
@@ -514,7 +530,8 @@
    "403",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "PF-05",
@@ -541,7 +558,8 @@
   "source_status": [
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-09",
@@ -572,7 +590,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "PF-07",
@@ -603,7 +622,8 @@
    "200",
    ""
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "PF-08",
@@ -638,7 +658,8 @@
    "",
    ""
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "PF-06",
@@ -665,7 +686,8 @@
   "source_status": [
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-10",
@@ -696,7 +718,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-11",
@@ -727,7 +750,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "PF-09",
@@ -756,7 +780,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "JP-04",
@@ -783,7 +808,8 @@
   "source_status": [
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "PF-10",
@@ -812,7 +838,8 @@
    "200",
    "308"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-12",
@@ -847,7 +874,8 @@
    "200",
    ""
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-13",
@@ -878,7 +906,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "JP-05",
@@ -909,7 +938,8 @@
    "200",
    "404"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-15",
@@ -940,7 +970,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "FK-03",
@@ -967,7 +998,8 @@
   "source_status": [
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-14",
@@ -1002,7 +1034,8 @@
    "403",
    ""
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "FK-04",
@@ -1030,7 +1063,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-17",
@@ -1065,7 +1099,8 @@
    "",
    ""
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "FK-05",
@@ -1098,7 +1133,8 @@
    "",
    ""
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-16",
@@ -1129,7 +1165,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "FK-06",
@@ -1156,7 +1193,8 @@
   "source_status": [
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-18",
@@ -1190,7 +1228,8 @@
    "200",
    ""
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "PF-12",
@@ -1217,7 +1256,8 @@
   "source_status": [
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "PF-11",
@@ -1244,7 +1284,8 @@
   "source_status": [
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "PF-13",
@@ -1271,7 +1312,8 @@
   "source_status": [
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-19",
@@ -1302,7 +1344,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-20",
@@ -1334,7 +1377,8 @@
    "200",
    ""
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": false
  },
  {
   "id": "OS-21",
@@ -1369,7 +1413,8 @@
    "",
    ""
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "FK-07",
@@ -1396,7 +1441,8 @@
   "source_status": [
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-22",
@@ -1429,7 +1475,8 @@
    "200",
    "403"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "PF-14",
@@ -1456,7 +1503,8 @@
   "source_status": [
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-23",
@@ -1488,7 +1536,8 @@
    "200",
    ""
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "FK-08",
@@ -1521,7 +1570,8 @@
    "",
    ""
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": false
  },
  {
   "id": "OS-24",
@@ -1554,7 +1604,8 @@
    "200",
    "403"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": false
  },
  {
   "id": "JP-06",
@@ -1583,7 +1634,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "FK-09",
@@ -1610,7 +1662,8 @@
   "source_status": [
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-25",
@@ -1640,7 +1693,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-26",
@@ -1675,7 +1729,8 @@
    "",
    ""
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "JP-07",
@@ -1704,7 +1759,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "PF-15",
@@ -1733,7 +1789,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-27",
@@ -1764,7 +1821,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "PF-16",
@@ -1791,7 +1849,8 @@
   "source_status": [
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "FK-10",
@@ -1828,7 +1887,8 @@
    "",
    ""
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-28",
@@ -1859,7 +1919,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "FK-11",
@@ -1892,7 +1953,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "PF-17",
@@ -1925,7 +1987,8 @@
    "200",
    ""
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-30",
@@ -1956,7 +2019,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-32",
@@ -1986,7 +2050,8 @@
    "200",
    ""
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-31",
@@ -2017,7 +2082,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-33",
@@ -2048,7 +2114,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-34",
@@ -2077,7 +2144,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-35",
@@ -2108,7 +2176,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-36",
@@ -2143,7 +2212,8 @@
    "",
    ""
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "FK-12",
@@ -2170,7 +2240,8 @@
   "source_status": [
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "JP-08",
@@ -2203,7 +2274,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-37",
@@ -2234,7 +2306,8 @@
    "200",
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-38",
@@ -2273,7 +2346,8 @@
    "",
    ""
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": false
  },
  {
   "id": "JP-09",
@@ -2300,7 +2374,8 @@
   "source_status": [
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
  },
  {
   "id": "OS-39",
@@ -2329,6 +2404,33 @@
   "source_status": [
    "200"
   ],
-  "all_sources_closed": false
+  "all_sources_closed": false,
+  "published": true
+ },
+ {
+  "id": "JP-10",
+  "date": "2026-11-04",
+  "country": "日本",
+  "outlet": "テレビ朝日「徹子＆純次＆良純 世界のニュース衝撃映像の会」",
+  "title_ja": "テレ朝特番、生成AIで作られたとみられる「世界最大のニワトリ」画像を本物として紹介",
+  "what_happened": "2026年11月4日夜にテレビ朝日系24局で放送した特番のコーナーで、人の背丈に迫る巨大なニワトリを「ブラジルに生息する世界最大のニワトリ」として紹介した。ブラジル原産の大型品種インディオ・ギガンテ自体は実在するが、放送の画像は生成AIで作られた偽物だと愛好家が指摘した。",
+  "ai_role": "偽物の取り違え",
+  "human_check": "放送内でAI映像との説明はなく本物として扱った。局の確認過程は不明。",
+  "discovered_by": "ニワトリの愛好家が11月5日にXで指摘",
+  "response": "11月6日時点でテレビ朝日の訂正・おわびは確認されていない（その後も未確認）。",
+  "harm": "AI生成画像を海外の珍しい動物として放送した。",
+  "sources": [
+   "https://www.paurach.com/2026110615813/",
+   "https://hamusoku.com/archives/11054497.html",
+   "https://post.tv-asahi.co.jp/post-887306/"
+  ],
+  "confidence": "外す",
+  "notes": "出典は芸能系サイト・まとめサイトのみで、大手報道機関の報道や局の説明は見つからなかった。画像がAI製だという判定も愛好家の指摘に基づく。扱いには注意。",
+  "dead_sources": [],
+  "excluded": "放送した画像がAI製だという根拠は愛好家1人のX投稿だけで、報じたのはまとめサイト2つ。大手の報道も局の説明も見つからなかった。まとめサイトが引く同じ愛好家の投稿には「AI画像ではなく本物」とする投稿もあり、主張が一貫していない。報道番組ではなくバラエティー特番でもある。",
+  "verify_note": "裏取り(2026-11-28)：テレビ朝日の公式サイト「テレ朝POST」で、11月4日（水）午後7〜9時にテレビ朝日系24局で特番を放送し、「ブラジルに生息するスマートな世界最大のニワトリ」を紹介すると予告していたことは確認した。 残る点：放送した画像がAI製だという根拠は愛好家1人のX投稿だけで、報じたのはまとめサイト2つ。大手の報道も局の説明も見つからなかった。まとめサイトが引く同じ愛好家の投稿には「AI画像ではなく本物」とする投稿もあり、主張が一貫していない。報道番組ではなくバラエティー特番でもある。",
+  "region": "日本",
+  "group": "偽物の取り違え",
+  "published": false
  }
 ]

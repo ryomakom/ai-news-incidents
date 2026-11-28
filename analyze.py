@@ -7,9 +7,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from theme import head, mast
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-inc = {r['id']: r for r in json.load(open(os.path.join(BASE, 'incidents.json'), encoding='utf-8'))}
+inc = {r['id']: r for r in json.load(open(os.path.join(BASE, 'incidents.json'), encoding='utf-8')) if r.get('published')}
+import csv
+HR = {r['ID']: r for r in csv.DictReader(open(os.path.join(BASE, 'human_review.csv'), encoding='utf-8-sig'))}
+N_HUMAN = sum(1 for k in inc if HR.get(k, {}).get('確認した') == '済')
 C = json.load(open(os.path.join(BASE, 'coding.json'), encoding='utf-8'))
-cd, FL, BL = C['cases'], C['form_labels'], C['breach_labels']
+cd, FL, BL = {k: v for k, v in C['cases'].items() if k in inc}, C['form_labels'], C['breach_labels']
 assert set(cd) == set(inc), (set(inc) - set(cd), set(cd) - set(inc))
 E = html.escape
 
@@ -67,8 +70,7 @@ PATTERNS = [
   pred=lambda k, v: v['form'] == 'W',
   what='AIが書いた記事に、実在しない記者の名前とAIの顔写真を付ける（スポーツ・イラストレイテッドは本文のAI使用を否定）。書いてもいない記者の署名を付ける。外部から実在しない筆者が売り込んでくる。署名で責任の所在を示す、という約束が崩れる。',
   lessons=['AIが書いた記事に人の名前を付けない。付けるなら書いた仕組みと確認した人を示す。',
-           '記者本人が見ていない記事にその記者の署名を付けない（cleveland.com）。',
-           '実在しない筆者は、偽情報を流す入り口にもなりうる。カナダの複数の媒体に載った論説には、トルコの媒体によれば反体制派を攻撃する内容も含まれていた。']),
+           '記者本人が見ていない記事にその記者の署名を付けない（cleveland.com）。']),
  dict(key='P', title='「補正」で写真の中身が変わる',
   pred=lambda k, v: v['form'] == 'P',
   what='鮮明にする、色を直す、画面に合わせて広げる。AIが写っていないものを描き足し、表情、脚の位置、背景の人物まで変わった。豪Nine Newsの写真では服や体形が変わった（局は自動処理と説明、Adobeは人の操作が要ったと反論）。',
@@ -77,7 +79,7 @@ PATTERNS = [
            '暗い・粗い元の写真しかなければ、そのまま使うか、使わない。']),
  dict(key='F', title='AI製の偽物を本物として伝える',
   pred=lambda k, v: v['form'] == 'F',
-  what='戦争、災害、政治の争点で、ネットに流れるAI製の画像や動画を本物として放送・掲載する。食料支援の受給者を悪く描くAI動画を、米のケーブル局とテレビ局の電子版が使った例のように、伝えたい筋書きに合う映像が確かめられないまま流れた例もある。表示なしで使われただけで、本物と思い込んだかどうか分からない例も含む。',
+  what='戦争、災害、政治の争点で、ネットに流れるAI製の画像や動画を本物として放送・掲載する。食料支援の受給者を悪く描くAI動画をフォックス・ニュースの電子版が使った例のように、伝えたい筋書きに合う映像が確かめられないまま流れた例もある。',
   lessons=['速報、戦争、災害のときほど、出どころの分からない映像は使わない。',
            '筋書きに合いすぎる映像を疑う。',
            '訂正は同じ場所で、分かるように出す。フォックスは見出しと本文を差し替え、注記は末尾に置いた。インドではNDTVなど3社が記事を消し、訂正やおわびは確認できなかった。']),
@@ -260,7 +262,7 @@ body = f'''
 
 doc = (head('AI報道事故のパターン') + CSS2 + '</style></head><body>'
        + mast('patterns.html', 'AIを使った報道の事故　10のパターンと教訓',
-              f'事例集の{N}件を、読者に届いた誤りの形、確認が破れた場所、誰が見つけたかの3つで振り分けた。件数は振り分け（coding.json）から数え直している。')
+              f'事例集の{N}件を、読者に届いた誤りの形、確認が破れた場所、誰が見つけたかの3つで振り分けた。件数は振り分け（coding.json）から数え直している。', human=(N_HUMAN, N))
        + body)
 open(os.path.join(BASE, 'patterns.html'), 'w', encoding='utf-8').write(doc)
 print('ok', N, nm)
