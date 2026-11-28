@@ -9,6 +9,7 @@
   "ai_role": "記事生成",
   "human_check": "編集者が目を通した上で公開していたとされるが、計算の誤りや盗用に近い表現を見逃した。盗用チェックの道具も「正しく使われていなかった」と社側が説明。",
   "discovered_by": "他媒体（Futurismなど）の指摘",
+  "response": "全77本を見直し41本に訂正を付けた。編集長が説明文を出し、AIによる記事作成を一時停止。",
   "harm": "読者の金銭判断を誤らせるおそれ、媒体への信頼の低下",
   "sources": [
    "https://futurism.com/the-byte/cnet-ai-errors",
@@ -29,6 +30,7 @@
   "ai_role": "記事生成",
   "human_check": "記事は「編集部が確認・事実確認した」と表示していたが、誤りが残っていた。",
   "discovered_by": "他媒体（Futurism）が専門医に検証を依頼",
+  "response": "指摘後に誤りを順次直し、最終的に大幅に書き直した。会社は「初期の試み」と説明。",
   "harm": "健康情報の誤り（読者の健康被害のおそれ）、信頼",
   "sources": [
    "https://futurism.com/neoscope/magazine-mens-journal-errors-ai-health-article",
@@ -49,6 +51,7 @@
   "ai_role": "記事生成（架空のインタビュー）",
   "human_check": "編集部が意図して作ったもの。確認ではなく判断の誤り。",
   "discovered_by": "出典では不明（掲載後に批判が広がり、家族が法的措置を予告）",
+  "response": "発行元Funkeが謝罪し、2009年から務めた編集長を解任。家族は法的措置を予告。",
   "harm": "本人と家族の名誉・プライバシー侵害、信頼",
   "sources": [
    "https://africa.espn.com/f1/story/_/id/36278209/editor-sacked-fake-michael-schumacher-article",
@@ -69,6 +72,7 @@
   "ai_role": "記事生成・画像生成（外部投稿者による）",
   "human_check": "数日間やりとりし、修正にも応じていたため善意で扱った。掲載前の手順に穴があったと社が認めた。",
   "discovered_by": "出典では不明（掲載から24時間以内に社が把握）",
+  "response": "掲載から1日以内に削除。編集長が「読者の信頼を裏切った」と謝罪し、掲載前の手順を強めると表明。",
   "harm": "信頼、特定の集団への偏見を広めるおそれ",
   "sources": [
    "https://www.irishtimes.com/ireland/2023/05/14/a-message-from-the-editor",
@@ -89,6 +93,7 @@
   "ai_role": "記事生成",
   "human_check": "担当編集部の確認を経ずに公開された。副編集長（ジェームズ・ウィットブルック氏）が会社に問題点を伝え、記事を強く批判した。",
   "discovered_by": "社内（io9の副編集長）",
+  "response": "一部を訂正したが、残る誤りについて会社は質問に答えなかった。",
   "harm": "信頼、編集部と経営の対立",
   "sources": [
    "https://www.thewrap.com/ai-gizmodo-io9-star-wars-article-retraction",
@@ -109,6 +114,7 @@
   "ai_role": "記事生成（試合結果からの自動作成）",
   "human_check": "Gannettは公開前に人が確認したかを明らかにしなかった（Futurismは確認は行われていなかったとみる）。",
   "discovered_by": "読者（SNSで嘲笑が広がる）",
+  "response": "Gannettが全地域で実験を一時停止。記事を更新・訂正。",
   "harm": "信頼、地域報道の質",
   "sources": [
    "https://www.axios.com/local/columbus/2023/08/28/dispatch-gannett-ai-newsroom-tool",
@@ -129,6 +135,7 @@
   "ai_role": "記事生成（とされる）・架空の記者名と顔写真",
   "human_check": "外部委託の記事で、社内の確認は不十分。会社は委託先の「人が書いた」との説明に頼った。",
   "discovered_by": "他媒体（Futurism）",
+  "response": "Arena Groupは「報道は正確でない」とし、委託先AdVonから「人が書き編集した」との説明を受けたとしたが、筆者の一部が仮名だったことは認め、委託先の記事を削除して契約を解除。労組は「ぞっとした」として経営陣に説明を要求。",
   "harm": "読者への欺き、信頼、記者の雇用",
   "sources": [
    "https://futurism.com/sports-illustrated-ai-generated-writers",
@@ -150,6 +157,7 @@
   "ai_role": "画像加工（画面に合わせて写真を広げる際の自動生成とされる）",
   "human_check": "局は「人は関わっていない、自動処理の結果」と説明したが、ソフト会社のAdobeは人の操作と承認が必要だと疑問を示した。",
   "discovered_by": "当事者（議員本人）",
+  "response": "Nine Newsメルボルンのヒュー・ネイロン報道責任者が「Photoshopの自動処理で元と違う画像ができた」と説明し、「編集基準に達していなかった」と無条件で謝罪。Adobeは「変更には人の操作と承認が必要だったはず」と反論。",
   "harm": "本人の名誉、性的な扱い、信頼",
   "sources": [
    "https://www.cbsnews.com/news/georgie-purcell-altered-image-9news-melbourne-apology",
@@ -173,6 +181,7 @@
   "ai_role": "記事生成・架空の記者名（筆名）",
   "human_check": "会社は人の編集者が掲載前に確認すると説明。小さな「AI」表示は、地元紙Gazetteer SFの問い合わせを受けた後に付けられた。",
   "discovered_by": "他媒体（Gazetteer SF、Bloomberg、CNNなど）",
+  "response": "CEOは「古い画面写しで今のやり方をゆがめている」と反論し、記事は人の編集者が確認していると説明して継続。AIで作った顔写真や経歴はサイトから消され、署名の横に小さな「AI」表示を付ける形に変わった。会社はネット保存サイトに残る古い画面の削除も求めた。",
   "harm": "読者への誤認、地域報道への信頼",
   "sources": [
    "https://www.niemanlab.org/2024/06/whats-in-a-byline-for-hoodlines-ai-generated-local-news-everything-and-nothing/",
@@ -193,6 +202,7 @@
   "ai_role": "記事生成・談話の捏造",
   "human_check": "編集長がAIの文章と偽の談話を見抜けなかったと認めた。",
   "discovered_by": "他媒体（競合紙Powell Tribuneの記者が不自然な言い回しに気づき調査）",
+  "response": "記者は退社。編集長が「見抜くのが自分の仕事だった」と謝罪し、AI使用の方針を週内に作るとし、発行人はAI製記事を見分ける仕組みを設けたと説明。",
   "harm": "当事者の名誉（知事らに言っていない発言）、信頼",
   "sources": [
    "https://www.nbcnews.com/news/us-news/wyoming-reporter-caught-using-artificial-intelligence-create-fake-quot-rcna166518",
@@ -213,6 +223,7 @@
   "ai_role": "音声生成・架空の司会者・架空のインタビュー",
   "human_check": "局が意図して作った企画。詩人の財団は許可していたと報じられた。",
   "discovered_by": "聴取者・元司会者（1万5千人超の署名（10月23日朝時点））",
+  "response": "3か月の予定だった「実験」を約1週間で打ち切り。",
   "harm": "故人の言葉の捏造、雇用、公共放送への信頼",
   "sources": [
    "https://abcnews.go.com/Technology/wireStory/polish-radio-station-abandons-ai-presenters-outcry-115234983",
@@ -233,6 +244,7 @@
   "ai_role": "記事生成",
   "human_check": "雑誌側は当初、AIには触れず「編集者の一人が調べもので不注意だった」と説明。確認の手順は出典に無い。",
   "discovered_by": "当事者（紹介された作家本人）",
+  "response": "記事をいったん取り下げ、正しい内容に差し替えて再掲したが、当初は誤りがあったとだけ説明し、訂正文やAI使用の説明はなかった。NOSの取材に対し、発行元がAI使用を認め「社内規定に反し遺憾。適切な措置を取った」と回答。",
   "harm": "作家と作品の誤った紹介、信頼",
   "sources": [
    "https://nos.nl/l/2551766",
@@ -256,6 +268,7 @@
   "ai_role": "記事生成（他媒体記事の要約）",
   "human_check": "広報は「編集者が公開前に確認する」と説明したが誤りが出た。",
   "discovered_by": "他媒体（TechCrunch、Futurism、Aftermath）",
+  "response": "大きな方針変更は確認できず。",
   "harm": "誤情報の拡散、信頼",
   "sources": [
    "https://techcrunch.com/2025/01/27/quartz-has-been-quietly-publishing-ai-generated-news-articles",
@@ -276,6 +289,7 @@
   "ai_role": "要約",
   "human_check": "誤りが出た。",
   "discovered_by": "他媒体（ニューヨーク・タイムズが報道）",
+  "response": "Bloombergは「99％は基準を満たす」と説明し、要約は継続。",
   "harm": "誤情報（金融市場向け報道の信頼）",
   "sources": [
    "https://talkingbiznews.com/media-news/bloomberg-has-a-rocky-start-with-ai-summaries/",
@@ -299,6 +313,7 @@
   "ai_role": "論点の要約・反論の自動生成",
   "human_check": "AIの出力は掲載前に編集者が確認しない仕組みだった。",
   "discovered_by": "他媒体の記者（NYTの記者がSNSで指摘）",
+  "response": "当該コラムから機能を外したが、Insightsは他の論説で使われ続けた。約1か月後、編集局長は、別の構想だったAIの偏り判定機能について「もう先に進んだ」と述べ、導入しないことを明らかにした。",
   "harm": "人種差別団体の矮小化、信頼",
   "sources": [
    "https://thewrap.com/la-times-pulls-ai-tool-for-kkk-gaffe",
@@ -319,6 +334,7 @@
   "ai_role": "記事生成（リスト作成）",
   "human_check": "フリーの筆者がAIを使ったことを伝えず、新聞社の編集部は掲載前に確認しなかった。",
   "discovered_by": "SNSへの投稿、404 Mediaが報道",
+  "response": "Sun-Timesは電子版から削除し、この特別版の代金を購読者に請求しないとした。外部配信記事の基準見直しと出所表示を約束。King Featuresは筆者との契約を解消。",
   "harm": "信頼、読者への誤情報、作家の名前の悪用",
   "sources": [
    "https://chicago.suntimes.com/press-room/2025/05/20/chicago-sun-times-response-to-may-18-special-section",
@@ -339,6 +355,7 @@
   "ai_role": "画像加工（色補正）",
   "human_check": "補正後の写真と元写真の違いを確認しなかった。",
   "discovered_by": "当事者側（労働党の県の事務局長が連絡）",
+  "response": "写真を削除。編集責任者が謝罪し、今後はAIで作った画像を使わないと表明。",
   "harm": "写真報道の信頼",
   "sources": [
    "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/",
@@ -363,6 +380,7 @@
   "ai_role": "要約・報告書の自動生成",
   "human_check": "編集の確認なしで出力されていたと労組が主張。",
   "discovered_by": "社内（記者労組）、Semaforが報道",
+  "response": "2025年11月26日の仲裁判断で労働協約違反と認定された。経営陣は「判断を尊重する」と表明。その後の協議で、会社は2つのAI機能（Capitol AIの報告書作成機能と速報要約）の停止に同意し、労組が2026年5月22日に発表した。",
   "harm": "誤情報、記者の署名記事の信頼",
   "sources": [
    "https://www.semafor.com/article/06/08/2025/politicos-ai-tool-spits-out-made-up-slop-union-says",
@@ -385,6 +403,7 @@
   "ai_role": "記事生成・架空の記者名と顔写真",
   "human_check": "発行元は「編集部と切り離したAIだけの試験」と説明。人の編集は通していなかった。",
   "discovered_by": "他媒体（ベルギー公共放送VRT NWSの調査）",
+  "response": "記者名を「Elle België」に改め、AI使用の注記を付けた。Femkeを心理士として示したのは誤りだったと発行元が認めた。",
   "harm": "読者への欺き、心理・健康情報の信頼",
   "sources": [
    "https://nos.nl/l/2572829",
@@ -405,6 +424,7 @@
   "ai_role": "記事生成（とみられる）・談話の捏造",
   "human_check": "不明。",
   "discovered_by": "当事者（本人がSNSで指摘）",
+  "response": "更新版で引用を削除したが、訂正や謝罪の表示はなかったと報じられた。",
   "harm": "当事者の名誉、AIを介した誤情報の連鎖",
   "sources": [
    "https://www.newslaundry.com/2025/08/08/why-this-indian-newsroom-ai-story-scandal-should-terrify-readers",
@@ -426,6 +446,7 @@
   "ai_role": "記事作成補助・談話の捏造",
   "human_check": "編集者の確認をすり抜けた。記者は研修も文書の方針もなかったと述べた。",
   "discovered_by": "不明（掲載3日後の7月16日に紙面側が取り下げ）",
+  "response": "7月16日に記事を取り下げ、17日に書き直し版を掲載。「無許可のAI使用で作られた誤った情報と談話を含んでいた」と編集注記。記者を解雇。経緯の詳しい説明はしていない。",
   "harm": "信頼、記者個人への責任の押しつけとの批判",
   "sources": [
    "https://isthmus.com/opinion/from-the-editor/this-column-was-not-written-by-ai/",
@@ -449,6 +470,7 @@
   "ai_role": "記事生成・架空の筆者・架空の取材相手",
   "human_check": "各誌とも筆者の身元や取材相手を確かめずに掲載。Wiredは支払い手続きの段階で不審に思った。",
   "discovered_by": "他媒体の編集者（Dispatch誌の編集者が企画提案を不審に思いPress Gazetteへ）",
+  "response": "各誌が記事を削除・編集注記。Wiredは経緯を自ら記事にした。Business Insiderは本人確認を強化。",
   "harm": "読者への欺き、原稿料の詐取、信頼",
   "sources": [
    "https://pressgazette.co.uk/publishers/digital-journalism/wired-and-business-insider-remove-ai-written-freelance-articles/",
@@ -470,6 +492,7 @@
   "ai_role": "記事作成補助（社が定めた以外のAIツールを使用）",
   "human_check": "配信前に見抜けなかった。",
   "discovered_by": "当事者（テレノールの広報が通信社に連絡）",
+  "response": "記事を撤回し差し替え。ニュース編集長がAIの誤用を認め謝罪し、他の配信を点検（他に例は見つからず）。",
   "harm": "当事者企業の信頼、通信社の配信先全体への誤情報",
   "sources": [
    "https://incidentdatabase.ai/cite/1265/",
@@ -491,6 +514,7 @@
   "ai_role": "記事生成・談話の捏造（とみられる）",
   "human_check": "掲載各誌の談話の確認では見抜けなかった（手順は不明）。",
   "discovered_by": "他媒体（The Localの編集者の調査報道）",
+  "response": "ガーディアンは記事を「確認のため削除」（removed pending review）。Dwellは「編集基準に達していない」として撤回、スコットランド法曹協会誌は削除し編集長が謝罪。Outriderも記事を削除。",
   "harm": "談話を作られた人の名誉、信頼",
   "sources": [
    "https://thelocal.to/investigating-scam-journalism-ai/",
@@ -513,6 +537,7 @@
   "ai_role": "編集（記事の手直し）",
   "human_check": "紙面化までに誰も気づかなかった。",
   "discovered_by": "読者（SNSで拡散）",
+  "response": "電子版に編集注記を付け、AIで編集したのは社のAI方針違反だと認めて謝罪。調査を表明。",
   "harm": "信頼",
   "sources": [
    "https://www.campaignasia.com/article/pakistan-english-daily-dawn-accidentally-prints-chatgpt-prompt-in-business-report/505932",
@@ -532,6 +557,7 @@
   "ai_role": "記事生成・情報源の捏造",
   "human_check": "編集者が数か月見抜けなかったと編集局長が認めた。",
   "discovered_by": "不明（社内の点検とみられる）",
+  "response": "編集局長が動画で「作られた情報を多数掲載した」と謝罪。該当記事をすべて取り下げ、実習生との関係を解消。",
   "harm": "誤情報、信頼",
   "sources": [
    "https://www.elcolombiano.com/tecnologia/la-ia-inventa-frases-y-datos-casos-de-alucionaciones-en-la-inteligencia-artificial-LB31120865",
@@ -555,6 +581,7 @@
   "ai_role": "要約・音声生成",
   "human_check": "台本は別のAI（大規模言語モデル）が正確さを点検する仕組み（NPR）。社員の一人は人の監督がないことを問題視した（Semafor）。",
   "discovered_by": "社内（社員がSlackで指摘し、基準担当編集者も問題を認めた）、Semaforが報道",
+  "response": "社はヘルプページで初期のベータ版と説明。広報は社内議論への論評を断った。",
   "harm": "誤情報、記者の署名記事の信頼",
   "sources": [
    "https://semafor.com/article/12/11/2025/washington-posts-ai-generated-podcasts-rife-with-errors-fictional-quotes",
@@ -575,6 +602,7 @@
   "ai_role": "取材補助（引用の取り出し・要約）",
   "human_check": "記者が原文と照らし合わせなかった。",
   "discovered_by": "当事者（シャンボー氏本人）",
+  "response": "編集長が「基準の重大な失敗」と謝罪し記事を全面撤回。記者は解雇されたと報じられた（社は人事への論評を拒否）。社は読者向けのAI利用指針を公表するとした。",
   "harm": "当事者の名誉、信頼",
   "sources": [
    "https://404media.co/ars-technica-pulls-article-with-ai-fabricated-quotes-about-ai-generated-article",
@@ -595,6 +623,7 @@
   "ai_role": "画像・動画（第三者がAIで作った映像を素材として使用）",
   "human_check": "素材の出どころ確認が不十分だった。",
   "discovered_by": "視聴者・他媒体",
+  "response": "番組内と声明で謝罪し、該当映像を除いた版に差し替え。ニューヨーク特派員を即時呼び戻した。",
   "harm": "誤情報、公共放送への信頼",
   "sources": [
    "https://www.zdfheute.de/politik/ausland/falsche-bilder-zdf-heute-journal-ice-usa-100.html",
@@ -614,6 +643,7 @@
   "ai_role": "要約（談話の捏造につながった）",
   "human_check": "本人がAIの要約をそのまま信じた。",
   "discovered_by": "フリーランス記者（米CJRの特集を伝える記事の誤りに気づき、NRCで報道）",
+  "response": "本人がニュースレターで謝罪。Mediahuisはフェローの職務を一時停止。",
   "harm": "引用された人の名誉、報道界の幹部による失態としての信頼低下",
   "sources": [
    "https://www.cjr.org/tow_center/did-i-really-say-that-dutch-journalist-ai-fabricate-quotes-vandermeersch-mediahuis.php",
@@ -634,6 +664,7 @@
   "ai_role": "記事生成（下書き）",
   "human_check": "評者はAIが入れた他の書評の言葉に気づかなかったと認めた。掲載後、読者の指摘まで発覚しなかった。",
   "discovered_by": "読者",
+  "response": "社内で調べてガーディアンに通知。3月30日に編集注記を付けてAI使用を明かし、ガーディアンの書評にリンク。評者との関係を打ち切った。",
   "harm": "盗用（他紙の著作）、信頼",
   "sources": [
    "https://thewrap.com/media-platforms/journalism/new-york-times-cuts-ties-with-writer-ai",
@@ -654,6 +685,7 @@
   "ai_role": "記事作成補助・見出し",
   "human_check": "編集部が寄稿者に指針を事前に渡していなかったと認めた。",
   "discovered_by": "外部の専門家（AI研究者トビー・ウォルシュ氏）",
+  "response": "当該記事と同じ連載の過去記事を削除。The Saturday PaperはAI使用の注記を追加。",
   "harm": "信頼",
   "sources": [
    "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/",
@@ -674,6 +706,7 @@
   "ai_role": "翻訳（生中継の自動字幕）",
   "human_check": "生中継で人の確認なしに表示された。",
   "discovered_by": "視聴者",
+  "response": "YouTubeの告知欄で謝罪し、卑語の除外機能の強化などを表明。",
   "harm": "視聴者への不快、公共放送の信頼",
   "sources": [
    "https://www.koreaherald.com/article/10709478",
@@ -694,6 +727,7 @@
   "ai_role": "記事生成・架空の筆者（外部投稿者による）",
   "human_check": "掲載前に偽の筆者だと気づかなかった。請求書の名前が筆者名と違ったことで発覚。",
   "discovered_by": "社内（論説担当編集者）",
+  "response": "コラムを編集注記に差し替え、掲載予定だった同様のコラム3本を取りやめた。AI方針の作成と職員研修を表明。",
   "harm": "読者への欺き、信頼",
   "sources": [
    "https://www.mississippifreepress.org/editors-note-we-unknowingly-published-an-ai-column-by-a-fake-author-heres-what-happened/",
@@ -713,6 +747,7 @@
   "ai_role": "取材補助（要約）",
   "human_check": "記者がAIの出力を確かめなかったと編集注記が認めた。",
   "discovered_by": "出典では不明",
+  "response": "編集注記を付け、実際の演説の言葉に差し替え。その後フリーの寄稿者にAI生成物の提出を禁じると通知。",
   "harm": "政治家の発言の捏造、信頼",
   "sources": [
    "https://simonwillison.net/2026/May/10/new-york-times-editors-note/",
@@ -733,6 +768,7 @@
   "ai_role": "取材補助（社内AIによる要約）",
   "human_check": "掲載前に誰も専門家の実在を確かめなかった。",
   "discovered_by": "他媒体（競合紙Information）",
+  "response": "記事を訂正し、記者を自宅待機として調査。トム・イェンセン編集長は社のAI指針違反と認め「この件が同紙の評判と信頼性を弱めることを認めないのは自己欺瞞だ」と述べた。AI利用は続けると表明。",
   "harm": "誤情報、専門家の名誉、信頼",
   "sources": [
    "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/",
@@ -756,6 +792,7 @@
   "ai_role": "記事生成（AIによる書き直し）",
   "human_check": "記者本人の確認なしに署名が付けられた。",
   "discovered_by": "当事者（記者本人がSNSで抗議）",
+  "response": "記者名を外して訂正を付け、署名を専門部署名に変更。",
   "harm": "記者の名誉、読者への誤認",
   "sources": [
    "https://futurism.com/artificial-intelligence/journalist-accuses-local-newspaper-ai-article",
@@ -776,6 +813,7 @@
   "ai_role": "記事生成・架空の筆者（外部投稿者による）",
   "human_check": "掲載前に本人確認をしていなかった。筆者はPolicy Optionsにビデオ通話や履歴書・推薦者の提出を断り、Türkiye Todayには歯の手術を理由にビデオ通話を拒んだ。",
   "discovered_by": "トルコのTürkiye Todayの編集者の問い合わせを受けたPolicy Options編集長が9月24日に公表",
+  "response": "各媒体が記事を削除・撤回。Ottawa Citizenは注記なしで削除。The Hubは6本を削除し、新しい筆者の本人確認の手順を加えた。",
   "harm": "読者への欺き、情報工作に悪用されたおそれ",
   "sources": [
    "https://policyoptions.irpp.org/2026/09/daniel-robson-article-withdrawn/",
@@ -801,6 +839,7 @@
   "ai_role": "編集（記事の手直し）",
   "human_check": "社の方針ではAIの出力は明示し人が確認することになっていたが、どちらも行われなかった。",
   "discovered_by": "出典では不明（声明に記載なし）",
+  "response": "記事を削除し読者に謝罪、編集責任を認めた。編集・公開の手順とAI方針の運用を見直し、記者研修を行うと発表。",
   "harm": "信頼",
   "sources": [
    "https://elcomercio.pe/desde-la-redaccion/sobre-uso-de-inteligencia-artificial-en-una-nota-de-el-comercio-noticia/"

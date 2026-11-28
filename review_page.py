@@ -19,7 +19,7 @@ def render(base, csv_path):
         cases.append({'id': r['id'], 'rank': int(h['優先順位']), 'pri': h['優先度'], 'why': h['優先の理由'],
                       'title': r['title_ja'], 'date': r['date'], 'country': r['country'], 'outlet': r['outlet'],
                       'what': r.get('what_happened', ''), 'ai': r.get('ai_role', ''), 'check': r.get('human_check', ''),
-                      'found': r.get('discovered_by', ''), 'harm': r.get('harm', ''),
+                      'found': r.get('discovered_by', ''), 'resp': r.get('response', ''), 'harm': r.get('harm', ''),
                       'conf': r['confidence'], 'sources': [u for u in r['sources'] if u.startswith('https://')],
                       'h': {k: h[k] for k in ['確認した', '確認した人', '確認日', '結果', '直した点・メモ']}})
     done = sum(1 for h in rows if h['確認した'] == '済')
@@ -208,7 +208,7 @@ function showDetail(id, push){
     '<div class="cmeta"><span class="pri p' + esc(c.pri) + '">優先度' + esc(c.pri) + '</span><span class="mono">' + c.rank + '番</span><span>' + esc(c.date) + '</span><span>' + esc(c.country) + '</span><span class="mono">' + esc(c.id) + '</span>' + (c.conf === '争いあり' ? '<span>争いあり</span>' : '') + '</div>' +
     '<h3>' + esc(c.title) + '</h3><p class="why">優先の理由：' + esc(c.why) + '</p>' +
     '<p class="label">出典を開いて、下の記述と照らす</p><ul class="srcs">' + c.sources.map(u => '<li><a href="' + esc(u) + '" target="_blank" rel="noopener"><b>' + esc(host(u)) + '</b>' + esc(u) + '</a></li>').join('') + '</ul>' +
-    '<p class="label">確かめる記述</p><dl class="claims">' + field('媒体', c.outlet) + field('何が起きたか', c.what) + field('AIの使われ方', c.ai) + field('媒体側の確認', c.check) + field('見つけた人', c.found) + field('被害・影響', c.harm) + '</dl>' +
+    '<p class="label">確かめる記述</p><dl class="claims">' + field('媒体', c.outlet) + field('何が起きたか', c.what) + field('AIの使われ方', c.ai) + field('媒体側の確認', c.check) + field('見つけた人', c.found) + field('媒体の対応', c.resp) + field('被害・影響', c.harm) + '</dl>' +
     '<p class="label">結果</p><div class="res" role="group" aria-label="結果">' + RESULTS.map((t, i) => '<button type="button" class="rb r' + i + '" data-r="' + t + '" aria-pressed="' + (pick.result === t) + '">' + t + '</button>').join('') + '</div>' +
     '<p class="label"><label for="memo">直した点・メモ</label></p><textarea id="memo" placeholder="出典と違った点、直すべき記述など">' + esc(h['直した点・メモ'] || '') + '</textarea>' +
     '<p class="label"><label for="who">確認した人（公開されます。頭文字など）</label></p><input type="text" id="who" autocomplete="off" value="' + esc(h['確認した人'] || store.get('checker') || 'ryomakom') + '">' +

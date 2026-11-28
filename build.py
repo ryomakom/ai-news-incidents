@@ -203,7 +203,7 @@ for r in rows:
 <span class="meta"><span class="g g{gi}">{E(r['group'])}</span>{'' if r['use_tag'] == r['group'] else '<span class="tag">' + E(r['use_tag']) + '</span>'}<span>{E(r['country'])}</span><span class="mono id">{E(r['id'])}</span></span></span><span class="flags">{''.join(flags)}</span></summary>
 <dl>
 <dt>媒体</dt><dd>{E(r['outlet'])}</dd>
-{dd('何が起きたか','what_happened')}{dd('AIの使われ方','ai_role')}{dd('媒体側の確認','human_check')}{dd('見つけた人','discovered_by')}{dd('被害・影響','harm')}{dd('境界例の理由','border')}{dd('メモ','notes')}{dd('裏取り','verify_note')}{dd('点検','audit_note')}{dd('人の確認','human_text')}
+{dd('何が起きたか','what_happened')}{dd('AIの使われ方','ai_role')}{dd('媒体側の確認','human_check')}{dd('見つけた人','discovered_by')}{dd('媒体の対応','response')}{dd('被害・影響','harm')}{dd('境界例の理由','border')}{dd('メモ','notes')}{dd('裏取り','verify_note')}{dd('点検','audit_note')}{dd('人の確認','human_text')}
 <dt>出典</dt><dd>{src_html(r)}</dd>
 </dl></details>''')
 
