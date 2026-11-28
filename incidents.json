@@ -1175,13 +1175,13 @@
   "id": "FK-05",
   "date": "2025-05-08",
   "country": "インド",
-  "outlet": "インドのNDTV（ウェブ）、The Statesman、Free Press Journal、Firstpost、タイムズ・オブ・インディア、News18 Bangla（テレビ）など",
-  "title_ja": "印パ衝突で、パキスタン軍報道官の偽動画をインドの報道機関が本物として報道",
-  "what_happened": "インド軍の対パキスタン作戦（オペレーション・シンドール）の最中、パキスタン軍の報道官が「戦闘機2機を失った」と認める動画が広まった。2024年の記者会見の映像にAIで作ったとみられる音声を重ねた偽動画だったが、NDTVなどが本物の発言として報じた。期間中、インドのテレビ各局は古い映像や作り物の映像も流した。",
+  "outlet": "インドの新聞やテレビなど複数のメディア",
+  "title_ja": "パキスタン軍報道官の偽動画をインドの報道機関が本物として報道",
+  "what_happened": "インド軍の対パキスタン作戦の最中、パキスタン軍の報道官が「戦闘機2機を失った」と認める動画が広まった。実際の記者会見の映像にAIで作ったとみられる音声を重ねた偽動画だったが、インドのテレビや新聞などが2025年5月、本物の発言として報じた。",
   "ai_role": "偽物の取り違え（ディープフェイク動画）",
   "human_check": "不明",
-  "discovered_by": "BOOM、ベリングキャット、Alt Newsなどのファクトチェック",
-  "response": "NDTVとThe Statesmanは説明なしに記事を削除。Free Press Journalも削除し、タイムズ・オブ・インディアは見出しと中身を差し替えた。訂正やおわびは確認できない（ベリングキャット、Alt News）。",
+  "discovered_by": "ベリングキャットなどのファクトチェック",
+  "response": "複数のメディアが絶対なしに削除",
   "harm": "武力衝突中に、敵国軍の「損失の自白」という偽情報を報道機関が広めた。",
   "sources": [
    "https://www.boomlive.in/fact-check/indian-media-misreporting-operation-sindoor-pakistan-pahalgam-kashmir-jammu-army-28517",
@@ -1195,7 +1195,13 @@
   "audit_note": "2026-11-28 独立した点検を3回行い、出典と照合して出典に無い記述を削るか弱めた。",
   "region": "海外",
   "group": "偽物の取り違え",
-  "edited_from": {},
+  "edited_from": {
+   "title_ja": "印パ衝突で、パキスタン軍報道官の偽動画をインドの報道機関が本物として報道",
+   "outlet": "インドのNDTV（ウェブ）、The Statesman、Free Press Journal、Firstpost、タイムズ・オブ・インディア、News18 Bangla（テレビ）など",
+   "what_happened": "インド軍の対パキスタン作戦（オペレーション・シンドール）の最中、パキスタン軍の報道官が「戦闘機2機を失った」と認める動画が広まった。2024年の記者会見の映像にAIで作ったとみられる音声を重ねた偽動画だったが、NDTVなどが本物の発言として報じた。期間中、インドのテレビ各局は古い映像や作り物の映像も流した。",
+   "discovered_by": "BOOM、ベリングキャット、Alt Newsなどのファクトチェック",
+   "response": "NDTVとThe Statesmanは説明なしに記事を削除。Free Press Journalも削除し、タイムズ・オブ・インディアは見出しと中身を差し替えた。訂正やおわびは確認できない（ベリングキャット、Alt News）。"
+  },
   "border": "",
   "use_tag": "偽物の取り違え",
   "source_status": [
