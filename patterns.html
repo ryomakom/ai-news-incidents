@@ -46,9 +46,15 @@ h2{font:700 20px/1.4 var(--f-disp);margin:0 0 6px;text-wrap:balance}
 .flag.unc{color:var(--warn)} .flag.bad{color:var(--alert)} .flag.bd{color:var(--note)}
 .tag{font-size:12px;color:var(--ink2);background:var(--tint);padding:1px 8px;border-radius:3px;white-space:nowrap}
 
-.notice{background:var(--sheet);border:1px solid var(--rule);border-left:3px solid var(--warn);border-radius:4px;padding:14px 18px;margin-top:24px;font-size:14px;line-height:1.75;color:var(--ink2);max-width:60em}
-.notice b{color:var(--ink);font-family:var(--f-disp);font-size:15px;display:block;margin-bottom:2px}
-.notice p{margin:0}
+.aibadge{position:fixed;z-index:20;right:max(16px,calc(env(safe-area-inset-right,0px) + 12px));bottom:calc(env(safe-area-inset-bottom,0px) + 16px);}
+.aibadge summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;background:var(--sheet);color:var(--ink2);border:1px solid var(--rule);border-radius:999px;padding:6px 12px 6px 9px;font:500 12px/1.4 var(--f-body);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.aibadge summary::-webkit-details-marker{display:none}
+.aibadge summary::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--warn)}
+.aibadge summary:hover,.aibadge[open] summary{color:var(--ink);border-color:var(--warn)}
+.aibadge .panel{position:absolute;right:0;bottom:calc(100% + 8px);width:min(420px,calc(100vw - 32px));background:var(--sheet);border:1px solid var(--rule);border-top:3px solid var(--warn);border-radius:6px;padding:14px 16px;font-size:13px;line-height:1.75;color:var(--ink2);box-shadow:0 6px 24px rgba(0,0,0,.14);max-height:min(60vh,520px);overflow:auto}
+.aibadge .panel b{display:block;color:var(--ink);font:700 14px/1.5 var(--f-disp);margin-bottom:4px}
+.aibadge .panel p{margin:0 0 8px}.aibadge .panel p:last-child{margin:0}
+@media print{.aibadge{display:none}}
 footer.foot{padding-block:40px 60px;color:var(--ink3);font-size:13px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
@@ -105,7 +111,7 @@ ul.cases a{color:var(--ink);text-decoration:none}ul.cases a:hover{color:var(--ac
 ul.limits{margin:0;padding-left:1.2em;max-width:46em;color:var(--ink2)}ul.limits li{margin:6px 0}
 @media (max-width:860px){.layout{grid-template-columns:1fr}.toc{display:none}.hero{grid-template-columns:1fr;gap:8px}.two{grid-template-columns:1fr;gap:20px}}
 @media (max-width:480px){.pat{padding:18px 16px}.finds li{grid-template-columns:1fr;gap:4px}}
-</style></head><body><header class="mast"><div class="wrap"><p class="eyebrow">AI報道事故の事例集 ／ 2023–2026</p><h1>AIを使った報道の事故　10のパターンと教訓</h1><p class="lede">事例集の76件を、読者に届いた誤りの形、確認が破れた場所、誰が見つけたかの3つで振り分けた。件数は振り分け（coding.json）から数え直している。</p><nav class="tabs" aria-label="ページ"><a href="index.html">事例一覧</a><a href="patterns.html" aria-current="page">パターンと教訓</a></nav></div></header><div class="wrap"><aside class="notice" role="note"><b>このサイトはAIが作りました</b><p>事例の収集と裏取り、分類、教訓の文章、ページの作成まで、AI（AnthropicのClaude）が行いました。人が出したのは、何を集めてどう分けるかの指示です。公開後、作成に関わっていない別のAIの担当に、各事例の出典を開いて記述と照らし合わせる点検を3回させ、出典に無い記述や言い過ぎなど1回目で114か所、2回目で44か所、3回目で28か所を直しました。それでも、個々の事例の出典を人が一本ずつ確かめたものではありません。AIの事故を扱うこのサイト自体が、ここに挙げたのと同じ種類の誤り（実在しない出典、ゆがんだ要約、取り違え）を含んでいるおそれがあります。事例を使うときは、必ず出典を開いて確かめてください。誤りに気づいたら <a href="https://github.com/ryomakom/ai-news-incidents/issues" target="_blank" rel="noopener">GitHubのIssues</a> で知らせてください。</p></aside></div>
+</style></head><body><header class="mast"><div class="wrap"><p class="eyebrow">AI報道事故の事例集 ／ 2023–2026</p><h1>AIを使った報道の事故　10のパターンと教訓</h1><p class="lede">事例集の76件を、読者に届いた誤りの形、確認が破れた場所、誰が見つけたかの3つで振り分けた。件数は振り分け（coding.json）から数え直している。</p><nav class="tabs" aria-label="ページ"><a href="index.html">事例一覧</a><a href="patterns.html" aria-current="page">パターンと教訓</a></nav></div></header><details class="aibadge" id="aibadge"><summary>このサイトはAIが作りました</summary><div class="panel" role="note"><b>このサイトはAIが作りました</b><p>事例の収集と裏取り、分類、教訓の文章、ページの作成まで、AI（AnthropicのClaude）が行いました。人が出したのは、何を集めてどう分けるかの指示です。</p><p>公開後、作成に関わっていない別のAIの担当に、各事例の出典を開いて記述と照らし合わせる点検を3回させ、出典に無い記述や言い過ぎなど1回目で114か所、2回目で44か所、3回目で28か所を直しました。それでも、個々の事例の出典を人が一本ずつ確かめたものではありません。</p><p>AIの事故を扱うこのサイト自体が、ここに挙げたのと同じ種類の誤り（実在しない出典、ゆがんだ要約、取り違え）を含んでいるおそれがあります。事例を使うときは、必ず出典を開いて確かめてください。誤りに気づいたら <a href="https://github.com/ryomakom/ai-news-incidents/issues" target="_blank" rel="noopener">GitHubのIssues</a> で知らせてください。</p></div></details><script>(function(){var d=document.getElementById("aibadge");document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus();}});document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false;});})();</script>
 <main class="wrap">
 <section class="hero">
 <p class="big">4<small>／59</small></p>
