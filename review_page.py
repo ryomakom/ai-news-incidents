@@ -83,7 +83,9 @@ main.rv{padding-block:12px 60px}
 .rb[aria-pressed="true"].r3{background:var(--note);border-color:var(--note);color:var(--sheet)}
 .dt textarea,.rv input[type=text],.rv input[type=password]{width:100%;border:1px solid var(--rule);border-radius:8px;background:var(--sheet);color:var(--ink);font:16px var(--f-body);padding:10px 12px}
 .dt textarea{resize:vertical;line-height:1.7;overflow-y:hidden}
-#memo{min-height:max(220px,38vh)}
+#memo{min-height:5em;transition:min-height .15s}
+#memo:focus{min-height:max(200px,35vh);outline:2px solid var(--accent);outline-offset:1px}
+.memohint{font-size:12px;color:var(--ink2);margin:-4px 0 8px}
 .claimhead{display:flex;align-items:baseline;gap:8px;margin:18px 0 8px}
 .claimhead .label{margin:0}
 .editbtn{margin-left:auto;background:var(--sheet);border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:5px 14px;font:13px var(--f-body);cursor:pointer;min-height:34px}
@@ -239,7 +241,7 @@ function showDetail(id, push){
     '<dl class="claims" id="claimsView">' + claimsView + '</dl>' +
     '<div class="eds" id="claimsEdit" hidden><p class="edhint">直したい欄を書き換えて、下の「保存」を押すと、サイトの記述が置き換わります。元の記述は消えずに残ります。</p>' + claimsEdit + '</div>' +
     '<p class="label">結果</p><div class="res" role="group" aria-label="結果">' + RESULTS.map((t, i) => '<button type="button" class="rb r' + i + '" data-r="' + t + '" aria-pressed="' + (pick.result === t) + '">' + t + '</button>').join('') + '</div>' +
-    '<p class="label"><label for="memo">直した点・メモ</label></p><textarea id="memo" placeholder="出典と違った点、直すべき記述など">' + esc(h['直した点・メモ'] || '') + '</textarea>' +
+    '<p class="label"><label for="memo">直した理由・覚え書き</label></p><p class="memohint">記述そのものを直すときは、上の「直接書き換える」で。ここには、直した理由や根拠、気づいたことを残す。</p><textarea id="memo" placeholder="例：J-CASTの記事では発覚は外部からの指摘。出典のURLが切れていた">' + esc(h['直した点・メモ'] || '') + '</textarea>' +
     '<p class="label"><label for="who">確認した人（公開されます。頭文字など）</label></p><input type="text" id="who" autocomplete="off" value="' + esc(h['確認した人'] || store.get('checker') || 'ryomakom') + '">' +
     '<div class="actions"><button type="button" class="save" id="save"' + (pick.result ? '' : ' disabled') + '>' + (token() ? '保存して次へ' : '保存には鍵が要ります') + '</button>' +
     (h['確認した'] === '済' ? '<button type="button" class="undo" id="undo">まだに戻す</button>' : '') + '</div>' +
