@@ -928,9 +928,7 @@
   "harm": "小説の誤った紹介、信頼",
   "sources": [
    "https://nos.nl/l/2551766",
-   "https://the-low-countries.com/article/artificial-intelligence",
-   "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/",
-   "https://nos.nl/artikel/2551766-ai-gebruiken-voor-artikelen-belangrijk-dat-redacties-transparant-zijn"
+   "https://the-low-countries.com/article/artificial-intelligence"
   ],
   "confidence": "確認済",
   "notes": "発覚日はPress Gazetteの一覧の「2025年1月」による。NOS記事本文は直接開いていない。",
@@ -951,9 +949,7 @@
   "use_tag": "記事の生成",
   "source_status": [
    "308",
-   "200",
-   "200",
-   ""
+   "200"
   ],
   "all_sources_closed": false,
   "published": true
@@ -2373,7 +2369,6 @@
   "response": "記事を訂正し、記者を自宅待機として調査",
   "harm": "誤情報、信頼",
   "sources": [
-   "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/",
    "https://vibegraveyard.ai/story/berlingske-ai-fabricated-quotes-fake-professor/",
    "https://journalisten.dk/berlingske-hjemsender-journalist-for-forkerte-og-opdigtede-ai-citater/",
    "https://videnskab.dk/kultur-samfund/berlingske-citerede-fiktive-eksperter-og-brugte-ai-i-artikel-om-sproejteforbud/"
@@ -2395,7 +2390,6 @@
   "border": "",
   "use_tag": "要約・取材の補助",
   "source_status": [
-   "200",
    "200",
    "",
    ""

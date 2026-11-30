@@ -248,9 +248,7 @@
   "harm": "作家と作品の誤った紹介、信頼",
   "sources": [
    "https://nos.nl/l/2551766",
-   "https://the-low-countries.com/article/artificial-intelligence",
-   "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/",
-   "https://nos.nl/artikel/2551766-ai-gebruiken-voor-artikelen-belangrijk-dat-redacties-transparant-zijn"
+   "https://the-low-countries.com/article/artificial-intelligence"
   ],
   "confidence": "確認済",
   "notes": "発覚日はPress Gazetteの一覧の「2025年1月」による。NOS記事本文は直接開いていない。",
@@ -771,7 +769,6 @@
   "response": "記事を訂正し、記者を自宅待機として調査。トム・イェンセン編集長は社のAI指針違反と認め「この件が同紙の評判と信頼性を弱めることを認めないのは自己欺瞞だ」と述べた。AI利用は続けると表明。",
   "harm": "誤情報、専門家の名誉、信頼",
   "sources": [
-   "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/",
    "https://vibegraveyard.ai/story/berlingske-ai-fabricated-quotes-fake-professor/",
    "https://journalisten.dk/berlingske-hjemsender-journalist-for-forkerte-og-opdigtede-ai-citater/",
    "https://videnskab.dk/kultur-samfund/berlingske-citerede-fiktive-eksperter-og-brugte-ai-i-artikel-om-sproejteforbud/"
