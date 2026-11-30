@@ -239,7 +239,7 @@ function showDetail(id, push){
     '<p class="label">出典を開いて、下の記述と照らす</p><ul class="srcs">' + c.sources.map(u => '<li><a href="' + esc(u) + '" target="_blank" rel="noopener"><b>' + esc(host(u)) + '</b>' + esc(u) + '</a></li>').join('') + '</ul>' +
     '<div class="claimhead"><p class="label">確かめる記述</p><button type="button" class="editbtn" id="editBtn" aria-pressed="false">直接書き換える</button></div>' +
     '<dl class="claims" id="claimsView">' + claimsView + '</dl>' +
-    '<div class="eds" id="claimsEdit" hidden><p class="edhint">直したい欄を書き換えて、下の「保存」を押すと、サイトの記述が置き換わります。元の記述は消えずに残ります。</p>' + claimsEdit + '</div>' +
+    '<div class="eds" id="claimsEdit" hidden>' + claimsEdit + '</div>' +
     '<p class="label">結果</p><div class="res" role="group" aria-label="結果">' + RESULTS.map((t, i) => '<button type="button" class="rb r' + i + '" data-r="' + t + '" aria-pressed="' + (pick.result === t) + '">' + t + '</button>').join('') + '</div>' +
     '<p class="label"><label for="memo">直した理由・覚え書き</label></p><p class="memohint">記述そのものを直すときは、上の「直接書き換える」で。ここには、直した理由や根拠、気づいたことを残す。</p><textarea id="memo" placeholder="例：J-CASTの記事では発覚は外部からの指摘。出典のURLが切れていた">' + esc(h['直した点・メモ'] || '') + '</textarea>' +
     '<p class="label"><label for="who">確認した人（公開されます。頭文字など）</label></p><input type="text" id="who" autocomplete="off" value="' + esc(h['確認した人'] || store.get('checker') || 'ryomakom') + '">' +
