@@ -247,7 +247,6 @@
   "response": "記事をいったん取り下げ、正しい内容に差し替えて再掲したが、当初は誤りがあったとだけ説明し、訂正文やAI使用の説明はなかった。NOSの取材に対し、発行元がAI使用を認め「社内規定に反し遺憾。適切な措置を取った」と回答。",
   "harm": "作家と作品の誤った紹介、信頼",
   "sources": [
-   "https://nos.nl/l/2551766",
    "https://the-low-countries.com/article/artificial-intelligence"
   ],
   "confidence": "確認済",

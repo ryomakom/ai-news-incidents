@@ -927,7 +927,6 @@
   "response": "誤った記事を非公開にした",
   "harm": "小説の誤った紹介、信頼",
   "sources": [
-   "https://nos.nl/l/2551766",
    "https://the-low-countries.com/article/artificial-intelligence"
   ],
   "confidence": "確認済",
@@ -948,7 +947,6 @@
   "border": "",
   "use_tag": "記事の生成",
   "source_status": [
-   "308",
    "200"
   ],
   "all_sources_closed": false,
