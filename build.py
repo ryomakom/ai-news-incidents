@@ -136,8 +136,6 @@ for r in rows:
     r['human_done'] = h.get('確認した', '') == '済'
     if r['human_done']:
         t = f"{h.get('結果', '')}（{h.get('確認日', '')}）"
-        if h.get('直した点・メモ'):
-            t += f"。{h['直した点・メモ']}"
     else:
         t = f"まだ（確認の優先順位 {h.get('優先順位', '')}番、優先度{h.get('優先度', '')}）"
     if r['edited_from']:
