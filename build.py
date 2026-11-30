@@ -113,7 +113,7 @@ for r in rows:
 
 rows.sort(key=lambda r: r['date'])
 
-# 掲載するのは、出典で確かめられた事例（確認済・争いあり）のうち、人の確認で「掲載取りやめ」になっていないもの
+# 掲載するのは、出典で確かめられた事例（確認済・争いあり）のうち、人の確認で「掲載見送り」になっていないもの
 import csv
 HR_PATH = os.path.join(BASE, 'human_review.csv')
 def load_hr():
@@ -122,7 +122,7 @@ def load_hr():
     return {r['ID']: r for r in csv.DictReader(open(HR_PATH, encoding='utf-8-sig'))}
 hr = load_hr()
 for r in rows:
-    r['published'] = r['confidence'] in ('確認済', '争いあり') and hr.get(r['id'], {}).get('結果', '') != '掲載取りやめ'
+    r['published'] = r['confidence'] in ('確認済', '争いあり') and hr.get(r['id'], {}).get('結果', '') not in ('掲載見送り', '掲載取りやめ')
 for r in excluded:
     r['published'] = False
 json.dump(sorted(rows + excluded, key=lambda r: r['date']), open(os.path.join(BASE, 'incidents.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -135,7 +135,7 @@ for r in rows:
     h = hr.get(r['id'], {})
     r['human_done'] = h.get('確認した', '') == '済'
     if r['human_done']:
-        t = f"確認済み（{h.get('確認日', '')}）：{h.get('結果', '')}"
+        t = f"{h.get('結果', '')}（{h.get('確認日', '')}）"
         if h.get('直した点・メモ'):
             t += f"。{h['直した点・メモ']}"
     else:
@@ -207,7 +207,7 @@ for r in rows:
     if r['all_sources_closed']:
         flags.append('<span class="flag bad">出典が開けず</span>')
     if r['human_done']:
-        flags.append('<span class="flag ok">人が確認済み</span>')
+        flags.append('<span class="flag ok">人が確認・修正済み</span>')
     search = ' '.join(str(r.get(k, '')) for k in ['id', 'outlet', 'title_ja', 'what_happened', 'country', 'ai_role', 'notes'])
     def dd(label, key):
         v = r.get(key) or ''
@@ -299,7 +299,7 @@ exc = ''.join(f'<li><span class="mono">{E(r["id"])}</span> {E(r["title_ja"])}：
 body = f'''
 <main class="wrap">
 <section class="top">
-<div><div class="total"><span class="n">{len(rows)}</span><span>件の事例　うち日本{rc["日本"]}件、人が確認済み{n_human}件</span></div>
+<div><div class="total"><span class="n">{len(rows)}</span><span>件の事例　うち日本{rc["日本"]}件、人が確認・修正済み{n_human}件</span></div>
 <div class="strip">{strip}</div></div>
 <div class="years" role="img" aria-label="年別の件数">{years}</div>
 </section>
@@ -309,7 +309,7 @@ body = f'''
 {chips('group', '分類', [(g, gc[g]) for g in groups])}
 {chips('region', '地域', rc.most_common())}
 {chips('use', 'AIの使われ方', uc.most_common())}
-<div class="frow"><span class="label">人の確認</span><div class="chips"><button type="button" class="chip" id="unc" aria-pressed="false">人が確認済みだけ</button></div></div>
+<div class="frow"><span class="label">人の確認</span><div class="chips"><button type="button" class="chip" id="unc" aria-pressed="false">人が確認・修正済みだけ</button></div></div>
 </div>
 <p class="count" id="cnt"></p>
 <div class="list" id="list">{''.join(cards)}</div>

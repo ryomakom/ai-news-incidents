@@ -93,4 +93,4 @@ NOTICE = ('<details class="aibadge" id="aibadge"><summary>このサイトはAI�
           'document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus();}});'
           'document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false;});})();</script>')
 
-HUMAN = '<p>このため、人が出典を開いて記述を確かめる作業を、優先順位を付けて進めています。現在、掲載{1}件のうち{0}件を人が確認しました。各事例の「人の確認」の欄に、確認したかどうかと結果を示しています。出典で確かめきれなかった事例は載せていません。</p>'
+HUMAN = '<p>このため、人が出典を開いて記述を確かめる作業を、優先順位を付けて進めています。現在、掲載{1}件のうち{0}件を人が確認し、必要な所を直しました。各事例の「人の確認」の欄に、確認したかどうかと結果を示しています。出典で確かめきれなかった事例は載せていません。</p>'

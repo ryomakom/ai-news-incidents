@@ -62,7 +62,7 @@ main.rv{padding-block:12px 60px}
 .pA{color:var(--alert)}.pB{color:var(--warn)}.pC{color:var(--ink3)}
 .st{font-size:12px;font-weight:500;border-radius:999px;padding:1px 9px;white-space:nowrap}
 .st.none{color:var(--ink3);border:1px dashed var(--rule)}
-.st.r0{background:var(--accent);color:var(--sheet)}.st.r1{background:var(--warn);color:var(--sheet)}.st.r2{background:var(--alert);color:var(--sheet)}.st.r3{background:var(--note);color:var(--sheet)}
+.st.r0{background:var(--accent);color:var(--sheet)}.st.r1{background:var(--alert);color:var(--sheet)}.st.r2{background:var(--alert);color:var(--sheet)}.st.r3{background:var(--note);color:var(--sheet)}
 .empty{color:var(--ink2);text-align:center;padding:32px 0}
 .back{display:inline-flex;align-items:center;gap:6px;background:none;border:0;color:var(--accent);padding:8px 0;cursor:pointer;font:14px var(--f-body)}
 .dt h3{font:700 19px/1.45 var(--f-disp);margin:6px 0 6px;text-wrap:balance}
@@ -78,7 +78,7 @@ main.rv{padding-block:12px 60px}
 .res{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .rb{border:1.5px solid var(--rule);background:var(--sheet);color:var(--ink);border-radius:8px;padding:12px 8px;font:700 15px var(--f-body);cursor:pointer;min-height:48px}
 .rb[aria-pressed="true"].r0{background:var(--accent);border-color:var(--accent);color:var(--sheet)}
-.rb[aria-pressed="true"].r1{background:var(--warn);border-color:var(--warn);color:var(--sheet)}
+.rb[aria-pressed="true"].r1{background:var(--alert);border-color:var(--alert);color:var(--sheet)}
 .rb[aria-pressed="true"].r2{background:var(--alert);border-color:var(--alert);color:var(--sheet)}
 .rb[aria-pressed="true"].r3{background:var(--note);border-color:var(--note);color:var(--sheet)}
 .dt textarea,.rv input[type=text],.rv input[type=password]{width:100%;border:1px solid var(--rule);border-radius:8px;background:var(--sheet);color:var(--ink);font:16px var(--f-body);padding:10px 12px}
@@ -116,7 +116,7 @@ BODY = r"""
   <div class="pbar"><i id="barFill"></i></div>
   <div class="segs" role="group" aria-label="絞り込み">
     <button type="button" class="seg" data-f="todo" aria-pressed="true">まだ</button>
-    <button type="button" class="seg" data-f="done" aria-pressed="false">確認済み</button>
+    <button type="button" class="seg" data-f="done" aria-pressed="false">記入済み</button>
     <button type="button" class="seg" data-f="all" aria-pressed="false">すべて</button>
     <button type="button" class="seg" data-p="A" aria-pressed="false">優先度Aだけ</button>
     <button type="button" class="seg keybtn" id="keyBtn" aria-expanded="false">保存の鍵</button>
@@ -146,7 +146,7 @@ BODY = r"""
 <script>
 (function(){
 const CFG = {CFG};
-const RESULTS = ['問題なし', '要修正', '掲載取りやめ', '判断保留'];
+const RESULTS = ['確認・修正済み', '掲載見送り'];
 const HCOLS = ['確認した', '確認した人', '確認日', '結果', '直した点・メモ'];
 const S = { cases: JSON.parse(document.getElementById('cases').textContent), h: {}, filter: 'todo', onlyA: false, current: null, busy: false };
 S.cases.sort((a, b) => a.rank - b.rank);
