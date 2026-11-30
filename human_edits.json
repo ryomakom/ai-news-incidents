@@ -103,11 +103,16 @@
  },
  "OS-12": {
   "title_ja": "ハーパーズ・バザー、AIで書いた「2024年のオランダの本5選」に誤り",
-  "what_happened": "ハーパース・バザーが2024年末、この年に出た優れたオランダ文学5冊を紹介するとの記事で、要約された小説の内容が誤っていた。ChatGPTで同じ文章をほぼ再現できることに、この小説の作者が気づき、編集部に問い合わせた。",
+  "what_happened": "オランダ版のファッション誌ハーパース・バザーが2024年末、この年に出た優れたオランダ文学5冊について記事を出したが、紹介された小説の内容が誤っていた。誤りに気づいた小説の著者がChatGPTにこの本の内容をたずねると、記事での紹介と似た誤りが生成されたため、AIが使われたことを疑って編集部に問い合わせた。",
   "human_check": "不明",
-  "discovered_by": "当事者",
+  "discovered_by": "記事で紹介された小説の著者",
   "response": "誤った記事を非公開にした",
-  "harm": "小説の誤った紹介、信頼"
+  "harm": "小説の誤った紹介、信頼に傷",
+  "sources": [
+   "https://the-low-countries.com/article/artificial-intelligence",
+   "https://nos.nl/artikel/2551766-ai-gebruiken-voor-artikelen-belangrijk-dat-redacties-transparant-zijn"
+  ],
+  "outlet": "オランダ版ハーパース・バザー"
  },
  "OS-16": {
   "title_ja": "全米各地の新聞、おすすめの「読書リスト」で実在しない本を紹介",
