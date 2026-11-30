@@ -47,7 +47,7 @@ for r in rows:
 
 # 人の確認で書き換えた記述。確認ページ review.html から human_edits.json に保存される。
 # raw/ の元の記述は残し、ここで上書きする。元の記述は edited_from に持たせる。
-EDITABLE = {'title_ja': '題', 'outlet': '媒体', 'what_happened': '何が起きたか', 'ai_role': 'AIの使われ方',
+EDITABLE = {'title_ja': '題', 'sources': '出典', 'outlet': '媒体', 'what_happened': '何が起きたか', 'ai_role': 'AIの使われ方',
             'human_check': '媒体側の確認', 'discovered_by': '見つけた人', 'response': '媒体の対応', 'harm': '被害・影響'}
 EDIT_PATH = os.path.join(BASE, 'human_edits.json')
 edits = json.load(open(EDIT_PATH, encoding='utf-8-sig')) if os.path.exists(EDIT_PATH) else {}

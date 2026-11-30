@@ -7,7 +7,12 @@ human_review.csv を直接書き換える。書き換わると GitHub Actions �
 import csv, json, os, html
 
 OWNER, REPO, BRANCH = 'ryomakom', 'ai-news-incidents', 'main'
-EDITABLE = ['title_ja', 'outlet', 'what_happened', 'ai_role', 'human_check', 'discovered_by', 'response', 'harm']
+def joined(v):
+    """出典（URLの並び）は1行に1本の文字にして画面に渡す"""
+    return '\n'.join(v) if isinstance(v, list) else (v or '')
+
+
+EDITABLE = ['title_ja', 'sources', 'outlet', 'what_happened', 'ai_role', 'human_check', 'discovered_by', 'response', 'harm']
 
 
 def render(base, csv_path):
@@ -19,7 +24,8 @@ def render(base, csv_path):
         r = inc[h['ID']]
         cases.append({'id': r['id'], 'rank': int(h['優先順位']), 'pri': h['優先度'], 'why': h['優先の理由'],
                       'title': r['title_ja'], 'date': r['date'], 'country': r['country'],
-                      'f': {k: r.get(k, '') or '' for k in EDITABLE}, 'orig': r.get('edited_from', {}),
+                      'f': {k: joined(r.get(k)) for k in EDITABLE},
+                      'orig': {k: joined(v) for k, v in r.get('edited_from', {}).items()},
                       'conf': r['confidence'], 'sources': [u for u in r['sources'] if u.startswith('https://')],
                       'h': {k: h[k] for k in ['確認した', '確認した人', '確認日', '結果', '直した点・メモ']}})
     done = sum(1 for h in rows if h['確認した'] == '済')
@@ -92,6 +98,9 @@ main.rv{padding-block:12px 60px}
 .eds label{display:block;font-size:12px;color:var(--ink3);margin-bottom:4px}
 .eds textarea{min-height:6em;font-size:16px;padding:10px 12px;transition:min-height .15s}
 .eds textarea:focus{min-height:max(240px,45vh);outline:2px solid var(--accent);outline-offset:1px}
+#ed_sources{font-size:14px;word-break:break-all}
+#memo{min-height:5em;transition:min-height .15s}
+#memo:focus{min-height:max(200px,35vh);outline:2px solid var(--accent);outline-offset:1px}
 .eds textarea.chg{border-color:var(--warn);box-shadow:0 0 0 1px var(--warn)}
 .orig{font-size:13px;color:var(--ink2);margin-top:6px}
 .orig summary{cursor:pointer;color:var(--ink3)}
@@ -196,8 +205,11 @@ function putFile(p, text, sha, message){
   return fetch(api(p), { method: 'PUT', headers: Object.assign({ 'Content-Type': 'application/json' }, headers()), body: JSON.stringify(body) });
 }
 async function fetchCSV(){ const { sha, text } = await getFile(CFG.path); return { sha, rows: parseCSV(text) }; }
-const FIELDS = [['title_ja', '題'], ['outlet', '媒体'], ['what_happened', '何が起きたか'], ['ai_role', 'AIの使われ方'], ['human_check', '媒体側の確認'], ['discovered_by', '見つけた人'], ['response', '媒体の対応'], ['harm', '被害・影響']];
+const FIELDS = [['title_ja', '題'], ['sources', '出典（1行に1本）'], ['outlet', '媒体'], ['what_happened', '何が起きたか'], ['ai_role', 'AIの使われ方'], ['human_check', '媒体側の確認'], ['discovered_by', '見つけた人'], ['response', '媒体の対応'], ['harm', '被害・影響']];
 const LABEL = Object.fromEntries(FIELDS);
+/* 出典は空行や前後の空白を除いて比べる */
+const norm = (k, v) => k === 'sources' ? v.split('\n').map(s => s.trim()).filter(Boolean).join('\n') : v.trim();
+const asStored = (k, v) => k === 'sources' ? (v ? v.split('\n') : []) : v;
 const grow = t => { t.style.height = 'auto'; t.style.height = t.scrollHeight + 2 + 'px'; };
 function applyRows(rows){
   const head = rows[0], ix = n => head.indexOf(n);
@@ -223,9 +235,7 @@ function showDetail(id, push){
   const c = S.cases.find(x => x.id === id); if (!c) return showList(false);
   S.current = id;
   const h = S.h[id] || {};
-  const pick = { result: h['確認した'] === '済' ? h['結果'] : '' };
   const tag = k => (k in c.orig) ? '<span class="edtag">人が書き換え</span>' : '';
-  const claimsView = FIELDS.slice(1).map(([k, l]) => c.f[k] ? '<div><dt>' + l + tag(k) + '</dt><dd>' + esc(c.f[k]) + '</dd></div>' : '').join('');
   const claimsEdit = FIELDS.map(([k, l]) =>
     '<div><label for="ed_' + k + '">' + l + tag(k) + '</label><textarea id="ed_' + k + '" data-k="' + k + '">' + esc(c.f[k]) + '</textarea>' +
     ((k in c.orig) ? '<details class="orig"><summary>元の記述を見る</summary><p>' + (esc(c.orig[k]) || '（空欄）') + '</p><button type="button" class="revert" data-k="' + k + '">元の記述に戻す</button></details>' : '') + '</div>').join('');
@@ -234,34 +244,24 @@ function showDetail(id, push){
     '<div class="cmeta"><span class="pri p' + esc(c.pri) + '">優先度' + esc(c.pri) + '</span><span class="mono">' + c.rank + '番</span><span>' + esc(c.date) + '</span><span>' + esc(c.country) + '</span><span class="mono">' + esc(c.id) + '</span>' + (c.conf === '争いあり' ? '<span>争いあり</span>' : '') + '</div>' +
     '<h3>' + esc(c.title) + '</h3><p class="why">優先の理由：' + esc(c.why) + '</p>' +
     '<p class="label">出典を開いて、下の記述と照らす</p><ul class="srcs">' + c.sources.map(u => '<li><a href="' + esc(u) + '" target="_blank" rel="noopener"><b>' + esc(host(u)) + '</b>' + esc(u) + '</a></li>').join('') + '</ul>' +
-    '<div class="claimhead"><p class="label">確かめる記述</p><button type="button" class="editbtn" id="editBtn" aria-pressed="false">直接書き換える</button></div>' +
-    '<dl class="claims" id="claimsView">' + claimsView + '</dl>' +
-    '<div class="eds" id="claimsEdit" hidden>' + claimsEdit + '</div>' +
-    '<p class="label">結果</p><div class="res" role="group" aria-label="結果">' + RESULTS.map((t, i) => '<button type="button" class="rb r' + i + '" data-r="' + t + '" aria-pressed="' + (pick.result === t) + '">' + t + '</button>').join('') + '</div>' +
-    '<p class="label"><label for="who">確認した人（公開されます。頭文字など）</label></p><input type="text" id="who" autocomplete="off" value="' + esc(h['確認した人'] || store.get('checker') || 'ryomakom') + '">' +
-    '<div class="actions"><button type="button" class="save" id="save"' + (pick.result ? '' : ' disabled') + '>' + (token() ? '保存して次へ' : '保存には鍵が要ります') + '</button>' +
+    '<p class="label">確かめる記述</p>' +
+    '<div class="eds" id="claimsEdit">' + claimsEdit + '</div>' +
+    '<p class="label"><label for="memo">メモ（ほかに気になること）</label></p><textarea id="memo">' + esc(h['直した点・メモ'] || '') + '</textarea>' +
+    '<div class="actions"><button type="button" class="save" id="save">' + (token() ? '確認して保存' : '保存には鍵が要ります') + '</button>' +
     (h['確認した'] === '済' ? '<button type="button" class="undo" id="undo">まだに戻す</button>' : '') + '</div>' +
-    '<p class="saved">' + (h['確認した'] === '済' ? '前回の保存：' + esc(h['確認日']) : '') + '</p>';
+    '<p class="saved">' + (h['確認した'] === '済' ? '記録：' + esc(h['結果']) + '（' + esc(h['確認日']) + '）' : '') + '</p>';
   $('#listView').hidden = true; $('#detailView').hidden = false; scrollTo(0, 0);
   if (push !== false) location.hash = id;
   $('#back').onclick = () => showList();
   const eds = $('#claimsEdit');
-  const changed = () => { const o = {}; eds.querySelectorAll('textarea').forEach(t => { const v = t.value.trim(); if (v !== c.f[t.dataset.k]) o[t.dataset.k] = v; }); return o; };
-  const mark = () => { eds.querySelectorAll('textarea').forEach(t => t.classList.toggle('chg', t.value.trim() !== c.f[t.dataset.k])); };
-  eds.querySelectorAll('textarea').forEach(t => t.addEventListener('input', () => { grow(t); mark(); }));
+  const changed = () => { const o = {}; eds.querySelectorAll('textarea').forEach(t => { const k = t.dataset.k, v = norm(k, t.value); if (v !== c.f[k]) o[k] = v; }); return o; };
+  const mark = () => { eds.querySelectorAll('textarea').forEach(t => t.classList.toggle('chg', norm(t.dataset.k, t.value) !== c.f[t.dataset.k])); };
+  eds.querySelectorAll('textarea').forEach(t => { grow(t); t.addEventListener('input', () => { grow(t); mark(); }); });
   eds.querySelectorAll('.revert').forEach(b => b.onclick = () => { const t = $('#ed_' + b.dataset.k); t.value = c.orig[b.dataset.k]; grow(t); mark(); });
-  $('#editBtn').onclick = () => {
-    const on = eds.hidden; eds.hidden = !on; $('#claimsView').hidden = on;
-    $('#editBtn').setAttribute('aria-pressed', on); $('#editBtn').textContent = on ? '書き換えをやめる' : '直接書き換える';
-    if (on) eds.querySelectorAll('textarea').forEach(grow);
-    else eds.querySelectorAll('textarea').forEach(t => { t.value = c.f[t.dataset.k]; }), mark();
-  };
-  $('#detailView').querySelectorAll('.rb').forEach(b => b.onclick = () => {
-    pick.result = b.dataset.r;
-    $('#detailView').querySelectorAll('.rb').forEach(x => x.setAttribute('aria-pressed', x === b));
-    $('#save').disabled = false;
-  });
-  $('#save').onclick = () => token() ? save(c, { '確認した': '済', '確認した人': $('#who').value.trim(), '確認日': today(), '結果': pick.result, '直した点・メモ': h['直した点・メモ'] || '' }, false, changed()) : openKey();
+  const memo = $('#memo'); grow(memo); memo.addEventListener('input', () => grow(memo));
+  /* 掲載見送りにした事例は、保存しても見送りのまま */
+  const result = h['結果'] === '掲載見送り' ? '掲載見送り' : '確認・修正済み';
+  $('#save').onclick = () => token() ? save(c, { '確認した': '済', '確認した人': store.get('checker') || 'ryomakom', '確認日': today(), '結果': result, '直した点・メモ': memo.value.trim() }, false, changed()) : openKey();
   if ($('#undo')) $('#undo').onclick = () => save(c, { '確認した': '未', '確認した人': '', '確認日': '', '結果': '', '直した点・メモ': '' }, true);
 }
 function showList(push){
@@ -276,7 +276,7 @@ async function saveEdits(c, ch){
     const { sha, text } = await getFile(CFG.edits, true);
     const all = text.trim() ? JSON.parse(text) : {};
     const e = all[c.id] || {};
-    keys.forEach(k => { const base = (k in c.orig) ? c.orig[k] : c.f[k]; if (ch[k] === base) delete e[k]; else e[k] = ch[k]; });
+    keys.forEach(k => { const base = (k in c.orig) ? c.orig[k] : c.f[k]; if (ch[k] === base) delete e[k]; else e[k] = asStored(k, ch[k]); });
     if (Object.keys(e).length) all[c.id] = e; else delete all[c.id];
     const sorted = Object.fromEntries(Object.keys(all).sort().map(id => [id, all[id]]));
     const r = await putFile(CFG.edits, JSON.stringify(sorted, null, 1) + '\n', sha, '記述の書き換え: ' + c.id + '（' + keys.map(k => LABEL[k]).join('、') + '）');
@@ -284,6 +284,7 @@ async function saveEdits(c, ch){
     if (!r.ok) throw { status: r.status };
     keys.forEach(k => { if (!(k in c.orig)) c.orig[k] = c.f[k]; c.f[k] = ch[k]; if (c.orig[k] === c.f[k]) delete c.orig[k]; });
     if ('title_ja' in ch) c.title = ch.title_ja;
+    if ('sources' in ch) c.sources = asStored('sources', ch.sources).filter(u => u.startsWith('https://'));
     return;
   }
   throw { status: 'conflict' };
