@@ -14,18 +14,16 @@
   "sources": [
    "https://futurism.com/the-byte/cnet-ai-errors",
    "https://www.engadget.com/cnet-corrected-41-of-its-77-ai-written-articles-201519489.html",
-   "https://www.theregister.com/2023/01/19/cnet_reviewing_ai_authored_stories/",
-   "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/"
+   "https://www.theregister.com/2023/01/19/cnet_reviewing_ai_authored_stories/"
   ],
   "confidence": "確認済",
-  "notes": "CNET自身の説明記事（cnet.com/tech/cnet-is-testing-an-ai-engine-heres-what-weve-learned-mistakes-and-all/）は取得できず、二次報道とPress Gazetteの一覧で確認。",
+  "notes": "CNET自身の説明記事（cnet.com/tech/cnet-is-testing-an-ai-engine-heres-what-weve-learned-mistakes-and-all/）は取得できず、二次報道（Futurism、Engadget、The Register）で確認。",
   "region": "海外",
   "group": "媒体が自分でAIを使った",
   "edited_from": {},
   "border": "",
   "use_tag": "記事の生成",
   "source_status": [
-   "200",
    "200",
    "200",
    "200"
@@ -1163,15 +1161,14 @@
   "ai_role": "画像加工（色補正）",
   "human_check": "補正後の写真と元写真の違いを確認しなかった。",
   "discovered_by": "当事者側（労働党の県の事務局長が連絡）",
-  "response": "写真を削除。編集責任者が謝罪し、今後はAIで作った画像を使わないと表明。",
+  "response": "編集責任者が謝罪し、今後はAIで作った画像を使わないと表明。",
   "harm": "写真報道の信頼",
   "sources": [
-   "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/",
    "https://www.f-b.no/ki-genererte-bilder-samferdselsminister-jon-ivar-nygard/s/5-59-3609764",
    "https://www.tv2.no/nyheter/innenriks/lokalavis-med-ki-glipp/17766106/"
   ],
   "confidence": "確認済",
-  "notes": "媒体自身の訂正ページとFredriksstad Blad記事は直接開いていない。",
+  "notes": "Fredriksstad Bladの記事で確認（2026-11-30）。写真を削除したかは同記事に無く、記述から外した。媒体自身の訂正ページとTV2の記事は開けていない。",
   "dead_sources": [
    "https://www.tu.no/nyhetsstudio/79669"
   ],
@@ -1183,7 +1180,6 @@
   "border": "",
   "use_tag": "画像・映像の加工",
   "source_status": [
-   "200",
    "",
    ""
   ],
@@ -2191,18 +2187,17 @@
   "country": "オーストラリア",
   "outlet": "Crikey（寄稿者）",
   "title_ja": "豪ネット媒体クライキー、ChatGPTを使った寄稿を4本削除",
-  "what_happened": "AI研究者がSNSで寄稿の文章にAIの痕跡を指摘。寄稿者は文章の点検や小見出しの案にChatGPTを使ったと認めた。同じ筆者の記事は週刊紙The Saturday Paperにもあった。",
+  "what_happened": "AI研究者がSNSで寄稿の文章にAIの痕跡を指摘。寄稿者は文章の点検や小見出しの案にChatGPTを使ったと認めた。",
   "ai_role": "記事作成補助・見出し",
   "human_check": "編集部が寄稿者に指針を事前に渡していなかったと認めた。",
   "discovered_by": "外部の専門家（AI研究者トビー・ウォルシュ氏）",
-  "response": "当該記事と同じ連載の過去記事を削除。The Saturday PaperはAI使用の注記を追加。",
+  "response": "当該記事と同じ連載の過去記事を削除。",
   "harm": "信頼",
   "sources": [
-   "https://pressgazette.co.uk/publishers/digital-journalism/ai-journalism-mistakes/",
    "https://www.crikey.com.au/2026/03/19/crikey-responds-to-ai-claim-about-article-published-on-march-18/"
   ],
   "confidence": "確認済",
-  "notes": "Crikeyの声明（crikey.com.au/2026/03/19/crikey-responds-to-ai-claim-about-article-published-on-march-18/）は開いていない。事実の誤りが出たかは不明で、方針違反としての削除。",
+  "notes": "Crikeyの声明で確認（2026-11-30）。週刊紙The Saturday Paperの同じ筆者の記事に注記が付いた件は、この声明に無いため外した。事実の誤りが出たかは不明で、方針違反としての削除。",
   "dead_sources": [],
   "verify_note": "裏取り(2026-11-28)：Crikey自身の説明（2026年3月19日）によると、AI研究者トビー・ウォルシュ氏の指摘を受けて筆者に確かめたところ、ChatGPTの使用を認めたため、3月18日の記事と同じ連載の過去3本、計4本を削除した。筆者は丸ごと書かせたのではなく、点検、校正、小見出しや言い回しの案に使ったと説明した。ソフィー・ブラック編集長は、寄稿前に編集方針を筆者に送るべきだったと認めた。Press Gazetteも同じ内容を報じ、The Saturday Paperの同じ筆者の記事にAI使用の注記がついたと伝えた。 残る点：削除した記事に事実の誤りがあったかは示されていない。方針違反としての削除。",
   "region": "海外",
@@ -2211,7 +2206,6 @@
   "border": "",
   "use_tag": "見出しの生成",
   "source_status": [
-   "200",
    ""
   ],
   "all_sources_closed": false,
