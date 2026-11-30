@@ -916,16 +916,17 @@
   "id": "OS-12",
   "date": "2025-01",
   "country": "オランダ",
-  "outlet": "Harper's Bazaar NL",
+  "outlet": "オランダ版ハーパース・バザー",
   "title_ja": "ハーパーズ・バザー、AIで書いた「2024年のオランダの本5選」に誤り",
-  "what_happened": "ハーパース・バザーが2024年末、この年に出た優れたオランダ文学5冊を紹介するとの記事で、要約された小説の内容が誤っていた。ChatGPTで同じ文章をほぼ再現できることに、この小説の作者が気づき、編集部に問い合わせた。",
+  "what_happened": "オランダ版のファッション誌ハーパース・バザーが2024年末、この年に出た優れたオランダ文学5冊について記事を出したが、紹介された小説の内容が誤っていた。誤りに気づいた小説の著者がChatGPTにこの本の内容をたずねると、記事での紹介と似た誤りが生成されたため、AIが使われたことを疑って編集部に問い合わせた。",
   "ai_role": "記事生成",
   "human_check": "不明",
-  "discovered_by": "当事者",
+  "discovered_by": "記事で紹介された小説の著者",
   "response": "誤った記事を非公開にした",
-  "harm": "小説の誤った紹介、信頼",
+  "harm": "小説の誤った紹介、信頼に傷",
   "sources": [
-   "https://the-low-countries.com/article/artificial-intelligence"
+   "https://the-low-countries.com/article/artificial-intelligence",
+   "https://nos.nl/artikel/2551766-ai-gebruiken-voor-artikelen-belangrijk-dat-redacties-transparant-zijn"
   ],
   "confidence": "確認済",
   "notes": "発覚日はPress Gazetteの一覧の「2025年1月」による。NOS記事本文は直接開いていない。",
@@ -940,12 +941,17 @@
    "human_check": "雑誌側は当初、AIには触れず「編集者の一人が調べもので不注意だった」と説明。確認の手順は出典に無い。",
    "discovered_by": "当事者（紹介された作家本人）",
    "response": "記事をいったん取り下げ、正しい内容に差し替えて再掲したが、当初は誤りがあったとだけ説明し、訂正文やAI使用の説明はなかった。NOSの取材に対し、発行元がAI使用を認め「社内規定に反し遺憾。適切な措置を取った」と回答。",
-   "harm": "作家と作品の誤った紹介、信頼"
+   "harm": "作家と作品の誤った紹介、信頼",
+   "sources": [
+    "https://the-low-countries.com/article/artificial-intelligence"
+   ],
+   "outlet": "Harper's Bazaar NL"
   },
   "border": "",
   "use_tag": "記事の生成",
   "source_status": [
-   "200"
+   "200",
+   ""
   ],
   "all_sources_closed": false,
   "published": true
